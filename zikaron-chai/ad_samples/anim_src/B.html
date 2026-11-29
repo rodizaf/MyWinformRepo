@@ -1,0 +1,68 @@
+<!doctype html><html lang="he" dir="ltr"><head><meta charset="utf-8"><style>
+@font-face{font-family:Heebo;src:url(Heebo-400.ttf);font-weight:400}@font-face{font-family:Heebo;src:url(Heebo-700.ttf);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:540px;height:960px;overflow:hidden;background:#FBF7F0;font-family:Heebo,sans-serif;color:#222}
+.abs{position:absolute}.h,.bub,#name,#tag,#ai{direction:rtl}
+#stage{left:0;top:0;width:1620px;height:960px}
+.h{font-weight:700;font-size:40px;text-align:center;width:540px;top:86px}
+#h1{left:1080px}#h2{left:540px}
+#print{left:1150px;top:300px;width:400px;height:326px;background:url(img/B_bw.jpg) center/cover;border:10px solid #fff;box-shadow:0 16px 34px rgba(0,0,0,.25)}
+.pr{left:1160px;top:300px;width:380px;height:300px;background-position:center;background-size:cover;border:10px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.2);opacity:0}
+#phone{left:650px;top:170px;width:320px;height:620px;border-radius:44px;border:10px solid #222;background:#ECE5DD;overflow:hidden}
+.bub{position:absolute;border-radius:14px;padding:8px;opacity:0;box-shadow:0 1px 2px rgba(0,0,0,.15)}
+#b1{left:14px;top:60px;width:200px;background:#DCF8C6}
+#b1 div{height:150px;border-radius:10px;background:url(img/B_bw.jpg) center/cover}
+#b2{right:14px;top:256px;width:230px;background:#fff;font-size:20px;line-height:1.35;padding:12px}
+#b3{right:14px;top:378px;width:220px;background:#fff}
+#b3 div{height:160px;border-radius:10px;background:url(img/B_color.jpg) center/cover;position:relative;overflow:hidden}
+#b3 div::after{content:"תצוגה מקדימה";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.8);font-weight:700;font-size:24px;transform:rotate(-18deg)}
+.orb{width:100px;height:100px;border-radius:50%;background-size:cover;background-position:center 25%;border:5px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.18);opacity:0}
+#logo{left:120px;top:250px;width:300px;height:300px;opacity:0}
+#name{left:0;width:540px;top:590px;text-align:center;font-weight:700;font-size:56px;opacity:0}
+#tag{left:0;width:540px;top:668px;text-align:center;font-size:25px;opacity:0}
+#ai{left:0;width:540px;bottom:18px;text-align:center;font-size:12px;color:rgba(0,0,0,.45);opacity:0}
+svg{position:absolute;left:0;top:0}
+</style></head><body>
+<div id="stage" class="abs">
+  <div id="h1" class="abs h">תמונה ישנה מהמגירה</div>
+  <div id="pr3" class="abs pr" style="background-image:url(img/bw_family1905.jpg)"></div><div id="pr2" class="abs pr" style="background-image:url(img/A_bw.jpg)"></div><div id="print" class="abs"></div>
+  <div id="h2" class="abs h">שולחים בוואטסאפ</div>
+  <div id="phone" class="abs"><div id="b1" class="bub"><div></div></div><div id="b2" class="bub">תוך 24 שעות: תצוגה מקדימה בחינם 🎁</div><div id="b3" class="bub"><div></div></div></div>
+  <svg width="1620" height="960" viewBox="0 0 1620 960"><path id="ln" d="M1640 900 C 1540 860, 1520 740, 1420 720 S 1170 740, 1110 600 S 1060 300, 1010 250 L 1010 780 C 1010 840, 980 850, 900 850 L 680 850 C 620 850, 610 820, 610 760 L 610 430 C 610 380, 560 370, 500 385 S 450 400, 422 400" fill="none" stroke="#E8735A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <img id="logo" class="abs" src="img/logo_icon.svg"><div id="o1" class="abs orb" style="left:40px;top:150px;background-image:url(img/a.png)"></div><div id="o2" class="abs orb" style="left:400px;top:170px;background-image:url(img/c.png)"></div><div id="o3" class="abs orb" style="left:30px;top:470px;background-image:url(img/e.png)"></div><div id="o4" class="abs orb" style="left:410px;top:480px;background-image:url(img/b.png)"></div>
+  <div id="name" class="abs">זכרון חי</div>
+  <div id="tag" class="abs">תמונות שחוזרות לחיים</div>
+</div>
+<div id="ai" class="abs">הדמיה שנוצרה בבינה מלאכותית</div>
+<script src="common.js"></script><script>
+const ln=$('ln'); const L=ln.getTotalLength();
+let f1=1,f2=1; for(let s=0;s<=1;s+=0.002){const p=ln.getPointAtLength(s*L); if(f1===1&&p.x<1080) f1=s; if(f2===1&&p.x<540) f2=s;}
+ln.style.strokeDasharray=L; 
+const lerp=(a,b,x)=>a+(b-a)*x;
+function render(t){
+  // camera
+  const c1=ease(prog(t,2.0,2.8)), c2=ease(prog(t,4.2,4.9));
+  const cx=-1080+540*c1+540*c2;
+  $('stage').style.transform=`translateX(${cx}px)`;
+  // scene 1
+  const pd=easeOut(prog(t,.25,1.05));
+  $('print').style.transform=`translateY(${(1-pd)*-60}px) rotate(${-10+6*pd}deg)`; $('print').style.opacity=prog(t,.25,.6);
+  $('h1').style.opacity=prog(t,.2,.7);
+  [['pr3',-.15,9],['pr2',-.05,-9]].forEach(([id,st,rot])=>{const q=easeOut(prog(t,st,st+.7));$(id).style.opacity=prog(t,st,st+.3);$(id).style.transform=`translateY(${(1-q)*-60}px) rotate(${rot*q}deg)`});
+  // line drawing
+  let f=0;
+  if(t<.6) f=0; else if(t<2.0) f=lerp(0,f1*0.98,ease(prog(t,.6,2.0)));
+  else if(t<2.8) f=lerp(f1*0.98,f1+0.04,prog(t,2.0,2.8));
+  else if(t<4.2) f=lerp(f1+0.04,f2,ease(prog(t,2.8,4.2)));
+  else f=lerp(f2,1,ease(prog(t,4.2,4.95)));
+  ln.style.strokeDashoffset=L*(1-f);
+  // scene 2
+  $('h2').style.opacity=prog(t,2.4,2.9);
+  [['b1',2.9],['b2',3.4],['b3',3.85]].forEach(([id,s])=>{const q=prog(t,s,s+.35);$(id).style.opacity=q;$(id).style.transform=`translateY(${(1-easeOut(q))*16}px) scale(${.9+.1*back(q)})`});
+  // scene 3
+  const pl=prog(t,4.85,5.3); $('logo').style.opacity=pl; $('logo').style.transform=`scale(${.7+.3*back(pl)}) rotate(${(1-pl)*-40}deg)`;
+  $('name').style.opacity=prog(t,5.2,5.6); $('tag').style.opacity=prog(t,5.45,5.85);
+  $('ai').style.opacity=prog(t,5.6,6.0);
+  ['o1','o2','o3','o4'].forEach((id,i)=>{const q=prog(t,5.5+i*.15,5.9+i*.15);$(id).style.opacity=q;$(id).style.transform=`scale(${.5+.5*back(q)})`});
+}
+window.render=render; render(0);
+</script></body></html>

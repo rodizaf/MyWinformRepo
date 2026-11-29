@@ -1,0 +1,85 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
+@font-face{font-family:Heebo;src:url(Heebo-400.ttf);font-weight:400}@font-face{font-family:Heebo;src:url(Heebo-700.ttf);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:540px;height:960px;overflow:hidden;background:#141414;font-family:Heebo,sans-serif}
+.abs{position:absolute}
+#bgblur{inset:-40px;background:url(img/A_bw.jpg) center/cover;filter:blur(28px) brightness(.55);opacity:0}
+#hook{top:110px;left:20px;right:20px;text-align:center;color:#fff;font-weight:700;font-size:48px;line-height:1.15}
+#ringwrap{left:270px;top:430px;width:0;height:0}
+#ring{left:-185px;top:-185px;width:370px;height:370px;border-radius:50%;background:conic-gradient(#E8735A,#E3B341,#E8735A,#E3B341,#E8735A);-webkit-mask:radial-gradient(circle,transparent 0 166px,#000 167px);mask:radial-gradient(circle,transparent 0 166px,#000 167px)}
+#stage{inset:0;clip-path:circle(160px at 270px 430px)}
+#photoBW,#photoC{left:0;width:540px;height:350px;top:255px;background-position:center;background-size:106% auto}
+#photoBW{background-image:url(img/A_bw.jpg)}
+#photoC{opacity:0}
+#bars{top:16px;left:14px;right:14px;display:flex;gap:6px;opacity:0}
+#bars i{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden;position:relative}
+#bars i b{position:absolute;inset:0 auto 0 0;width:0;background:#fff}
+#who{top:32px;right:14px;display:flex;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:16px;opacity:0}
+#who img{width:32px;height:32px;border-radius:50%;background:#FBF7F0}
+.hz{color:#E8735A;opacity:0;filter:drop-shadow(0 2px 4px rgba(0,0,0,.35))}
+#sticker{left:0;right:0;top:660px;text-align:center;opacity:0}
+#sticker span{display:inline-block;background:#fff;color:#222;font-weight:700;font-size:34px;padding:10px 24px;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.seg{inset:0;background-size:auto 112%;background-position:center top;opacity:0}.chip{position:absolute;bottom:150px;left:0;right:0;margin:auto;width:max-content;background:#fff;color:#222;font-weight:700;font-size:30px;padding:8px 20px;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+#grid{inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);opacity:0}
+#grid div{background-size:cover;background-position:center;opacity:0}
+#tint{inset:0;background:linear-gradient(160deg,rgba(232,115,90,.6),rgba(227,179,65,.5));opacity:0}
+#card{top:300px;left:60px;right:60px;background:#FBF7F0;border-radius:28px;padding:30px 24px;text-align:center;box-shadow:0 14px 40px rgba(0,0,0,.3);opacity:0}
+#card img{width:88px;height:88px}#card b{display:block;font-size:44px;margin-top:6px;color:#222}
+#card p{font-size:21px;color:#222;margin-top:4px;line-height:1.35}
+#card .btn{display:inline-block;margin-top:16px;background:#E8735A;color:#fff;font-weight:700;font-size:21px;padding:10px 24px;border-radius:999px}
+#ai{bottom:18px;left:0;right:0;text-align:center;font-size:12px;color:rgba(255,255,255,.85);opacity:0}
+</style></head><body>
+<div id="bgblur" class="abs"></div>
+<div id="grid" class="abs"></div><div id="tint" class="abs"></div>
+<div id="stage" class="abs"><div id="photoBW" class="abs"></div><div id="photoC" class="abs"></div></div>
+<div id="ringwrap" class="abs"><div id="ring" class="abs"></div></div>
+<div id="hook" class="abs">הם חיכו 100 שנה</div>
+<div id="s2" class="abs seg"><span class="chip">היא מחייכת שוב</span></div><div id="s3" class="abs seg"><span class="chip">סבא והנכדה</span></div><div id="s4" class="abs seg"><span class="chip">גם הכלב שגדל איתנו 🐾</span></div>
+<div id="bars" class="abs"><i><b id="bar1"></b></i><i><b id="bar2"></b></i><i><b id="bar3"></b></i><i><b id="bar4"></b></i></div>
+<div id="who" class="abs"><img src="img/logo_icon.svg">זכרון חי</div>
+<div class="abs hz" id="h1" style="right:26px;font-size:76px">❤</div>
+<div class="abs hz" id="h2" style="right:96px;font-size:54px">❤</div>
+<div class="abs hz" id="h3" style="right:40px;font-size:40px">❤</div>
+<div id="sticker" class="abs"><span>כדי לחייך שוב</span></div>
+<div id="card" class="abs"><img src="img/logo_icon.svg"><b>זכרון חי</b><p>שלחו תמונה בוואטסאפ<br>תצוגה מקדימה בחינם</p><span class="btn">055-281-2632</span></div>
+<div id="ai" class="abs">הדמיה שנוצרה בבינה מלאכותית</div>
+<script src="common.js"></script><script>
+const tiles=['a.png','b.png','g.png','c.png','bw_oval.jpg','d.png','e.png','f.png','bw_family1905.jpg','a.png','c.png','e.png'];
+$('grid').innerHTML=tiles.map(f=>`<div style="background-image:url(img/${f})"></div>`).join('');
+const seq=[...Array(75)].map((_,i)=>`img/A_seq/${String(i+1).padStart(3,'0')}.jpg`);
+seq.forEach(s=>{const im=new Image();im.src=s});
+const segs={s2:[...Array(29)].map((_,i)=>`img/s2/${String(i+1).padStart(3,'0')}.jpg`),s3:[...Array(29)].map((_,i)=>`img/s3/${String(i+1).padStart(3,'0')}.jpg`),s4:[...Array(29)].map((_,i)=>`img/s4/${String(i+1).padStart(3,'0')}.jpg`)};
+Object.values(segs).flat().forEach(x=>{const im=new Image();im.src=x});
+function render(t){
+  const p1=easeOut(prog(t,0,.8));
+  $('hook').style.opacity=prog(t,0,.5)*(1-prog(t,1.4,1.8));
+  $('hook').style.transform=`translateY(${(1-p1)*30}px)`;
+  const rs=.7+.3*p1; $('ring').style.transform=`scale(${rs}) rotate(${t*90}deg)`;
+  const p2=ease(prog(t,1.3,2.1));
+  $('stage').style.clipPath=`circle(${160*rs+p2*480}px at 270px 430px)`;
+  $('ring').style.opacity=1-p2;
+  $('photoBW').style.top='255px'; $('photoC').style.top='255px';
+  const p3=ease(prog(t,2.1,2.9)); $('photoC').style.opacity=p3;
+  const fi=Math.min(74,Math.max(0,Math.floor((t-2.1)*30)));
+  $('photoC').style.backgroundImage=`url(${seq[fi]})`;
+  const push=1+0.05*prog(t,2.1,4.4); $('photoBW').style.transform=`scale(${push})`; $('photoC').style.transform=`scale(${push})`;
+  [['h1',3.0],['h2',3.3],['h3',3.6]].forEach(([id,st])=>{const q=prog(t,st,st+1.2);$(id).style.opacity=(q>0&&q<1)?Math.sin(q*Math.PI):0;$(id).style.bottom=(200+q*320)+'px'});
+  const ps=prog(t,3.2,3.6); $('sticker').style.opacity=ps*(1-prog(t,4.2,4.4)); $('sticker').style.transform=`scale(${.6+.4*back(ps)})`;
+  // story segments
+  const S=[['s2',4.4,5.3],['s3',5.3,6.2],['s4',6.2,7.1]];
+  S.forEach(([id,a,b])=>{const q=prog(t,a,a+.15)*(id==='s4'?(1-prog(t,7.1,7.6)):(1-prog(t,b,b+.15)));const el=$(id);el.style.opacity=q;
+    const k=Math.min(28,Math.max(0,Math.floor((t-a)*30)));el.style.backgroundImage=`url(${segs[id][k]})`;el.style.transform=`scale(${1+.04*prog(t,a,b)})`;
+    el.querySelector('.chip').style.transform=`scale(${.7+.3*back(prog(t,a+.1,a+.4))})`;});
+  const storyOn=prog(t,1.5,1.9)*(1-prog(t,7.1,7.5));
+  $('bars').style.opacity=storyOn; $('who').style.opacity=storyOn;
+  $('bar1').style.width=(prog(t,1.5,4.4)*100)+'%';$('bar2').style.width=(prog(t,4.4,5.3)*100)+'%';$('bar3').style.width=(prog(t,5.3,6.2)*100)+'%';$('bar4').style.width=(prog(t,6.2,7.1)*100)+'%';
+  $('stage').style.opacity=1-prog(t,4.4,4.6); $('bgblur').style.opacity=p2*(1-prog(t,4.4,4.6));
+  // grid + card
+  const g0=7.1; const p5=ease(prog(t,g0,g0+.8));
+  $('grid').style.opacity=p5>0?1:0;
+  [...$('grid').children].forEach((d,i)=>{const q=prog(t,g0+i*0.04,g0+.5+i*0.04);d.style.opacity=q;d.style.transform=`scale(${.8+.2*easeOut(q)})`});
+  $('tint').style.opacity=prog(t,g0+.3,g0+.9);
+  const pc=prog(t,g0+.6,g0+1.1); $('card').style.opacity=pc; $('card').style.transform=`scale(${.85+.15*back(pc)})`;
+  $('ai').style.opacity=prog(t,g0+.8,g0+1.2);
+}
+window.render=render; render(0);
+</script></body></html>
