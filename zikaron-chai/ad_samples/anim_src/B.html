@@ -1,9 +1,10 @@
 <!doctype html><html lang="he" dir="ltr"><head><meta charset="utf-8"><style>
 @font-face{font-family:Heebo;src:url(Heebo-400.ttf);font-weight:400}@font-face{font-family:Heebo;src:url(Heebo-700.ttf);font-weight:700}
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:540px;height:960px;overflow:hidden;background:#FBF7F0;font-family:Heebo,sans-serif;color:#222}
-.abs{position:absolute}.h,.bub,#name,#tag,#ai{direction:rtl}
+.abs{position:absolute}.h,.bub,#name,#tag,#cta{left:0;width:540px;top:730px;text-align:center;opacity:0;direction:rtl}#cta span{display:block;font-size:22px;color:#444}#cta b{display:inline-block;margin-top:10px;background:#E8735A;color:#fff;font-size:26px;padding:10px 26px;border-radius:999px}
+#ai{direction:rtl}
 #stage{left:0;top:0;width:1620px;height:960px}
-.h{font-weight:700;font-size:40px;text-align:center;width:540px;top:86px}
+.h{font-weight:700;font-size:38px;text-align:center;width:540px;top:86px}
 #h1{left:1080px}#h2{left:540px}
 #print{left:1150px;top:300px;width:400px;height:326px;background:url(img/B_bw.jpg) center/cover;border:10px solid #fff;box-shadow:0 16px 34px rgba(0,0,0,.25)}
 .pr{left:1160px;top:300px;width:380px;height:300px;background-position:center;background-size:cover;border:10px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.2);opacity:0}
@@ -19,18 +20,19 @@
 #logo{left:120px;top:250px;width:300px;height:300px;opacity:0}
 #name{left:0;width:540px;top:590px;text-align:center;font-weight:700;font-size:56px;opacity:0}
 #tag{left:0;width:540px;top:668px;text-align:center;font-size:25px;opacity:0}
+#cta{left:0;width:540px;top:730px;text-align:center;opacity:0;direction:rtl}#cta span{display:block;font-size:22px;color:#444}#cta b{display:inline-block;margin-top:10px;background:#E8735A;color:#fff;font-size:26px;padding:10px 26px;border-radius:999px}
 #ai{left:0;width:540px;bottom:18px;text-align:center;font-size:12px;color:rgba(0,0,0,.45);opacity:0}
 svg{position:absolute;left:0;top:0}
 </style></head><body>
 <div id="stage" class="abs">
-  <div id="h1" class="abs h">תמונה ישנה מהמגירה</div>
+  <div id="h1" class="abs h">יש לכם תמונה כזאת במגירה?</div>
   <div id="pr3" class="abs pr" style="background-image:url(img/bw_family1905.jpg)"></div><div id="pr2" class="abs pr" style="background-image:url(img/A_bw.jpg)"></div><div id="print" class="abs"></div>
   <div id="h2" class="abs h">שולחים בוואטסאפ</div>
   <div id="phone" class="abs"><div id="b1" class="bub"><div></div></div><div id="b2" class="bub">תוך 24 שעות: תצוגה מקדימה בחינם 🎁</div><div id="b3" class="bub"><div></div></div></div>
   <svg width="1620" height="960" viewBox="0 0 1620 960"><path id="ln" d="M1640 900 C 1540 860, 1520 740, 1420 720 S 1170 740, 1110 600 S 1060 300, 1010 250 L 1010 780 C 1010 840, 980 850, 900 850 L 680 850 C 620 850, 610 820, 610 760 L 610 430 C 610 380, 560 370, 500 385 S 450 400, 422 400" fill="none" stroke="#E8735A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
   <img id="logo" class="abs" src="img/logo_icon.svg"><div id="o1" class="abs orb" style="left:40px;top:150px;background-image:url(img/a.png)"></div><div id="o2" class="abs orb" style="left:400px;top:170px;background-image:url(img/c.png)"></div><div id="o3" class="abs orb" style="left:30px;top:470px;background-image:url(img/e.png)"></div><div id="o4" class="abs orb" style="left:410px;top:480px;background-image:url(img/b.png)"></div>
   <div id="name" class="abs">זכרון חי</div>
-  <div id="tag" class="abs">תמונות שחוזרות לחיים</div>
+  <div id="tag" class="abs">תמונות שחוזרות לחיים</div><div id="cta" class="abs"><span>תצוגה מקדימה בחינם בוואטסאפ</span><b>055-281-2632</b></div>
 </div>
 <div id="ai" class="abs">הדמיה שנוצרה בבינה מלאכותית</div>
 <script src="common.js"></script><script>
@@ -61,7 +63,7 @@ function render(t){
   // scene 3
   const pl=prog(t,4.85,5.3); $('logo').style.opacity=pl; $('logo').style.transform=`scale(${.7+.3*back(pl)}) rotate(${(1-pl)*-40}deg)`;
   $('name').style.opacity=prog(t,5.2,5.6); $('tag').style.opacity=prog(t,5.45,5.85);
-  $('ai').style.opacity=prog(t,5.6,6.0);
+  $('ai').style.opacity=prog(t,5.6,6.0); {const q=prog(t,5.7,6.1);$('cta').style.opacity=q;$('cta').style.transform=`translateY(${(1-easeOut(q))*14}px)`;}
   ['o1','o2','o3','o4'].forEach((id,i)=>{const q=prog(t,5.5+i*.15,5.9+i*.15);$(id).style.opacity=q;$(id).style.transform=`scale(${.5+.5*back(q)})`});
 }
 window.render=render; render(0);

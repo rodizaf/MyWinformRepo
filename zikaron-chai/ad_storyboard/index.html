@@ -1,0 +1,153 @@
+<title>סטוריבורד זכרון חי</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap">
+<style>
+/* Layout: one card per shot in film order; each card = still + what happens + approve/fix + note */
+:root{--bg:#FBF7F0;--fg:#222;--muted:#6b625a;--card:#fff;--line:#ecdfd2;--coral:#E8735A;--ok:#2f8f5b;--fix:#c2553f;--display:"Heebo",system-ui,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1c1916;--fg:#f4ede3;--muted:#b9ada0;--card:#262220;--line:#3a332d;--ok:#5fc48c;--fix:#ef8a74;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1916;--fg:#f4ede3;--muted:#b9ada0;--card:#262220;--line:#3a332d;--ok:#5fc48c;--fix:#ef8a74;color-scheme:dark}
+html{direction:rtl}
+body{background:var(--bg);color:var(--fg);font-family:var(--display);font-size:16px;line-height:1.5}
+.wrap{max-width:900px;margin:0 auto;padding-block:26px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+h1{margin:0;font-size:clamp(26px,5vw,38px);font-weight:800;text-wrap:balance}
+.lead{margin:0;color:var(--muted);max-width:62ch}
+.how{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;color:var(--muted)}
+.how span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+.shot{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+.shot img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.meta{display:grid;gap:8px;align-content:start;min-width:0}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.n{font-weight:800;font-size:26px;color:var(--coral);font-variant-numeric:tabular-nums}
+.time{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:20px}
+.meta p{margin:0}
+.txt{font-size:14px;color:var(--muted)}
+.txt b{color:var(--fg)}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.btns button{font:inherit;font-weight:700;border-radius:999px;padding:8px 16px;border:2px solid var(--line);background:transparent;color:var(--fg);cursor:pointer}
+.btns button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.btns .ok[aria-pressed="true"]{background:var(--ok);border-color:var(--ok);color:#fff}
+.btns .fx[aria-pressed="true"]{background:var(--fix);border-color:var(--fix);color:#fff}
+textarea{font:inherit;width:100%;min-height:64px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);padding:8px 10px;resize:vertical}
+.bar{position:sticky;bottom:0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:env(safe-area-inset-bottom,0px)}
+.bar .count{font-weight:700;font-variant-numeric:tabular-nums}
+.bar button{font:inherit;font-weight:800;background:var(--coral);color:#fff;border:0;border-radius:999px;padding:10px 20px;cursor:pointer}
+#out{width:100%;min-height:120px;display:none}
+@media (max-width:600px){.shot{grid-template-columns:120px minmax(0,1fr);gap:12px}h2{font-size:18px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:10px">
+    <h1>סטוריבורד: פרסומת זכרון חי</h1>
+    <p class="lead">שילוב של סגנון א׳ ושל סגנון ב׳, בערך 20 שניות, אנכי. שש תמונות שמכסות את כל הסרטון, לפי הסדר. ליד כל תמונה מסמנים ״מאושר״ או ״לתקן״, וכשצריך כותבים הערה. בסוף לוחצים ״העתקת סיכום״ ושולחים לי. אנימציה מתחילה רק אחרי שכל התמונות מאושרות.</p>
+    <div class="how"><span>בלי מוזיקה. אתה מוסיף אותה באפליקציה</span><span>כל התמונות מהאתר</span><span>שורת AI קטנה בסוף</span></div>
+  </header>
+
+  <section class="shot" data-id="1">
+    <img src="1.jpg" alt="טבעת סטורי מסתובבת עם תמונת משפחה בשחור לבן וכותרת: הם חיכו 100 שנה">
+    <div class="meta">
+      <div class="top"><span class="n">1</span><h2>הפתיחה</h2><span class="time">0–2 שניות</span></div>
+      <p>רקע כהה. טבעת סטורי בצבעי המותג מסתובבת, ובתוכה משפחת החייל בשחור-לבן.</p>
+      <p class="txt"><b>טקסט על המסך:</b> הם חיכו 100 שנה</p>
+      <div class="btns"><button class="ok" aria-pressed="false">מאושר</button><button class="fx" aria-pressed="false">לתקן</button></div>
+      <textarea id="n1" placeholder="הערה (לא חובה)"></textarea>
+    </div>
+  </section>
+
+  <section class="shot" data-id="2">
+    <img src="2.jpg" alt="התמונה בצבע, האנשים זזים, לבבות ומדבקה: כדי לחייך שוב">
+    <div class="meta">
+      <div class="top"><span class="n">2</span><h2>התמונה מתעוררת</h2><span class="time">2–5 שניות</span></div>
+      <p>הטבעת נפתחת לסטורי. התמונה מקבלת צבע והאנשים זזים, לבבות עולים ומופיעה מדבקה.</p>
+      <p class="txt"><b>טקסט על המסך:</b> כדי לחייך שוב</p>
+      <div class="btns"><button class="ok" aria-pressed="false">מאושר</button><button class="fx" aria-pressed="false">לתקן</button></div>
+      <textarea id="n2" placeholder="הערה (לא חובה)"></textarea>
+    </div>
+  </section>
+
+  <section class="shot" data-id="3">
+    <img src="3.jpg" alt="סבא והנכדה צוחקים בתוך סטורי">
+    <div class="meta">
+      <div class="top"><span class="n">3</span><h2>עוד תמונות חוזרות לחיים</h2><span class="time">5–9 שניות</span></div>
+      <p>שלוש תמונות מהירות, כמו סטורי: הדיוקן הישן מחייך, סבא והנכדה, הכלב. כל אחת זזה כשנייה.</p>
+      <p class="txt"><b>טקסט על המסך:</b> היא מחייכת שוב · סבא והנכדה · גם הכלב שגדל איתנו 🐾</p>
+      <div class="btns"><button class="ok" aria-pressed="false">מאושר</button><button class="fx" aria-pressed="false">לתקן</button></div>
+      <textarea id="n3" placeholder="הערה (לא חובה)"></textarea>
+    </div>
+  </section>
+
+  <section class="shot" data-id="4">
+    <img src="4.jpg" alt="ערימת תמונות ישנות על רקע בהיר וקו כתום">
+    <div class="meta">
+      <div class="top"><span class="n">4</span><h2>השאלה לצופה</h2><span class="time">9–12 שניות</span></div>
+      <p>מעבר לרקע בהיר. ערימת תמונות ישנות נוחתת, וקו כתום מתחיל להוביל את ההסבר.</p>
+      <p class="txt"><b>טקסט על המסך:</b> יש לכם תמונה כזאת במגירה?</p>
+      <div class="btns"><button class="ok" aria-pressed="false">מאושר</button><button class="fx" aria-pressed="false">לתקן</button></div>
+      <textarea id="n4" placeholder="הערה (לא חובה)"></textarea>
+    </div>
+  </section>
+
+  <section class="shot" data-id="5">
+    <img src="5.jpg" alt="טלפון עם וואטסאפ: נשלחת תמונה וחוזרת תצוגה מקדימה">
+    <div class="meta">
+      <div class="top"><span class="n">5</span><h2>איך זה עובד</h2><span class="time">12–16 שניות</span></div>
+      <p>הקו מוביל לטלפון. בוואטסאפ נשלחת התמונה, מגיעה תשובה, ואחריה תצוגה מקדימה בצבע.</p>
+      <p class="txt"><b>טקסט על המסך:</b> שולחים בוואטסאפ · תוך 24 שעות: תצוגה מקדימה בחינם 🎁</p>
+      <div class="btns"><button class="ok" aria-pressed="false">מאושר</button><button class="fx" aria-pressed="false">לתקן</button></div>
+      <textarea id="n5" placeholder="הערה (לא חובה)"></textarea>
+    </div>
+  </section>
+
+  <section class="shot" data-id="6">
+    <img src="6.jpg" alt="הלוגו של זכרון חי, תמונות משוחזרות סביבו והמספר בוואטסאפ">
+    <div class="meta">
+      <div class="top"><span class="n">6</span><h2>הסיום</h2><span class="time">16–20 שניות</span></div>
+      <p>הקו נכנס לטבעת של הלוגו, וארבע תמונות משוחזרות מופיעות סביבו. אחר כך השם, המספר ושורת AI קטנה.</p>
+      <p class="txt"><b>טקסט על המסך:</b> זכרון חי · תמונות שחוזרות לחיים · תצוגה מקדימה בחינם בוואטסאפ · 055-281-2632</p>
+      <div class="btns"><button class="ok" aria-pressed="false">מאושר</button><button class="fx" aria-pressed="false">לתקן</button></div>
+      <textarea id="n6" placeholder="הערה (לא חובה)"></textarea>
+    </div>
+  </section>
+
+  <div class="bar">
+    <span class="count" id="count">0 מתוך 6 מאושרות</span>
+    <button id="copy" type="button">העתקת סיכום</button>
+    <textarea id="out" readonly aria-label="הסיכום להעתקה"></textarea>
+  </div>
+</div>
+
+<script>
+(function(){
+  const KEY='zk-storyboard-v1';
+  let st={};
+  try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){st={}}
+  const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+  const shots=[...document.querySelectorAll('.shot')];
+  function paint(){
+    let ok=0;
+    shots.forEach(s=>{const id=s.dataset.id;const v=(st[id]||{}).v;
+      s.querySelector('.ok').setAttribute('aria-pressed',v==='ok');
+      s.querySelector('.fx').setAttribute('aria-pressed',v==='fix');
+      if(v==='ok')ok++;});
+    document.getElementById('count').textContent=ok+' מתוך 6 מאושרות';
+  }
+  shots.forEach(s=>{
+    const id=s.dataset.id; st[id]=st[id]||{};
+    const ta=s.querySelector('textarea'); ta.value=st[id].note||'';
+    ta.addEventListener('input',()=>{st[id].note=ta.value;save()});
+    s.querySelector('.ok').addEventListener('click',()=>{st[id].v=st[id].v==='ok'?'':'ok';save();paint()});
+    s.querySelector('.fx').addEventListener('click',()=>{st[id].v=st[id].v==='fix'?'':'fix';save();paint()});
+  });
+  paint();
+  document.getElementById('copy').addEventListener('click',()=>{
+    const lines=['סטוריבורד זכרון חי:'];
+    shots.forEach(s=>{const id=s.dataset.id;const t=s.querySelector('h2').textContent;const v=(st[id]||{}).v;const n=((st[id]||{}).note||'').trim();
+      lines.push(`${id}. ${t}: ${v==='ok'?'מאושר':v==='fix'?'לתקן':'לא סומן'}${n?' · '+n:''}`)});
+    const text=lines.join('\n');
+    const out=document.getElementById('out');
+    const fallback=()=>{out.style.display='block';out.value=text;out.focus();out.select();document.getElementById('copy').textContent='סמן והעתק מהתיבה'};
+    try{navigator.clipboard.writeText(text).then(()=>{document.getElementById('copy').textContent='הועתק ✓'},fallback)}catch(e){fallback()}
+  });
+})();
+</script>
