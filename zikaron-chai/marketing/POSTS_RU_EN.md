@@ -7,7 +7,7 @@
 До официального запуска 10 семей получат это бесплатно (пакет «Одно мгновение»).
 Как участвовать: пришлите в личные сообщения или в WhatsApp 055-281-2632
 фото и пару предложений о человеке на нём. Выбираем по истории, это не розыгрыш.
-Запись до воскресенья 29.11, 22:00. Бесплатно, без данных карты.
+Запись до воскресенья 6.12, 22:00, результаты до вторника 8.12, как раз к ханукальным свечам. Бесплатно, без данных карты.
 Если захотите потом рассказать, что думаете, будем рады, но это не условие.
 Результат создан с помощью ИИ. Примеры: zikaronhai.higgsfield.app/ru
 (Опубликовано с разрешения администраторов группы 🙏)
@@ -35,7 +35,7 @@ restoration, color, and a few seconds of gentle motion, a smile or a glance.
 Before the official launch, 10 families will get it free ("One Moment" package).
 How to join: send a private message or WhatsApp +972 55-281-2632
 with a photo and two sentences about the person in it. Chosen by story, not a raffle.
-Open until Sunday 29 Nov, 22:00 Israel time. No payment, no card details needed.
+Open until Sunday 6 Dec, 22:00 Israel time, with results by Tuesday 8 Dec, in time for the Hanukkah candles. No payment, no card details needed.
 If you'd like to tell us what you thought afterwards, we'd love that, but it's not a condition.
 The result is an AI-generated simulation. Examples: zikaronhai.higgsfield.app/en
 (Posted with the group admins' permission 🙏)
