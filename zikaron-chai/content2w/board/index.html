@@ -32,8 +32,8 @@ h2{margin:0;font-size:24px;font-weight:800}
 .btns .fx[aria-pressed="true"]{background:var(--fix);border-color:var(--fix);color:#fff}
 textarea{font:inherit;width:100%;min-height:52px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);padding:8px 10px;resize:vertical}
 .days{display:grid;gap:10px}
-.day{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px}
-.day img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.day{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px}
+.day img,.day video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#000}
 .when{font-weight:800;color:var(--coral);font-variant-numeric:tabular-nums}
 .tag{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;margin-inline-start:6px;vertical-align:middle}
 .new{background:var(--mustard);color:#222}
@@ -42,7 +42,7 @@ textarea{font:inherit;width:100%;min-height:52px;border-radius:12px;border:1px s
 .bar .count{font-weight:700;font-variant-numeric:tabular-nums}
 .bar button{font:inherit;font-weight:800;background:var(--coral);color:#fff;border:0;border-radius:999px;padding:10px 20px;cursor:pointer}
 #out{width:100%;min-height:120px;display:none}
-@media (max-width:640px){.pair{grid-template-columns:1fr}.day{grid-template-columns:72px minmax(0,1fr)}}
+@media (max-width:640px){.pair{grid-template-columns:1fr}.day{grid-template-columns:120px minmax(0,1fr)}}
 </style>
 
 <div class="wrap">
@@ -64,7 +64,7 @@ textarea{font:inherit;width:100%;min-height:52px;border-radius:12px;border:1px s
 
   <section class="sec">
     <h2>חלק 2: לוח הפוסטים</h2>
-    <p class="lead">טיקטוק ב-18:30, פייסבוק ואינסטגרם ב-20:30, חוץ משישי ושבת. מוזיקה: אתה בוחר, או אחת מהמוזיקות המקוריות שלנו.</p>
+    <p class="lead">טיקטוק ב-18:30, פייסבוק ואינסטגרם ב-20:30, חוץ משישי ושבת. 14 סרטונים כבר מוכנים, ואפשר לצפות בהם כאן. בכולם המוזיקה שבחרת (מספר 5).</p>
     <div class="days" id="days"></div>
   </section>
 
@@ -120,7 +120,8 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const btns=id=>`<div class="btns"><button class="ok" data-id="${id}" data-v="ok" aria-pressed="false">מאושר</button><button class="fx" data-id="${id}" data-v="fix" aria-pressed="false">לתקן</button></div><textarea data-id="${id}" id="n_${id}" placeholder="הערה (לא חובה)"></textarea>`;
 document.getElementById('pairs').insertAdjacentHTML('beforeend',PAIRS.map((p,i)=>`<article class="pair"><div class="imgs"><figure><img src="b${i+1}.jpg" alt="${esc(p.t)} לפני"><figcaption>לפני</figcaption></figure><figure><img src="a${i+1}.jpg" alt="${esc(p.t)} אחרי שחזור"><figcaption>אחרי שחזור</figcaption></figure></div><div class="meta"><h3>${i+1}. ${esc(p.t)}</h3><p class="k"><b>מה יזוז:</b> ${esc(p.move)}</p><p class="k"><b>הפתיח בפוסט:</b> ${esc(p.hook)}</p>${btns(p.id)}</div></article>`).join(''));
 document.getElementById('modern').insertAdjacentHTML('beforeend',MODERN.map((m,i)=>`<article class="pair"><div class="imgs" style="grid-template-columns:1fr"><figure><img src="${m.id}.jpg" alt="${esc(m.t)}" style="max-width:260px;margin:auto"><figcaption>התמונה שתחזור לחיים</figcaption></figure></div><div class="meta"><h3>${i+7}. ${esc(m.t)}</h3><p class="k"><b>מה יזוז:</b> ${esc(m.move)}</p>${btns(m.id)}</div></article>`).join(''));
-document.getElementById('days').innerHTML=DAYS.map(d=>`<article class="day"><img src="${d.img}" alt=""><div class="meta"><div><span class="when">${esc(d.w)}</span><span class="tag ${d.tag}">${d.tag==='new'?'תמונה חדשה':'בלי עלות'}</span></div><h3>${esc(d.t)}</h3><p class="k"><b>פתיח:</b> ${esc(d.hook)}</p><p class="k"><b>רגש:</b> ${esc(d.e)}${d.note?' · '+esc(d.note):''}</p>${btns(d.id)}</div></article>`).join('');
+const VIDS={"d1": "ad", "d2": "hanukkah", "d3": "post_aliyah", "d4": "post_challah", "d6": "post_kibbutz_wedding", "d8": "post_class_photo", "d10": "post_bicycle", "d11": "post_birth", "d15": "post_bakum", "d16": "post_bat_mitzvah", "d17": "post_first_grade", "d18": "post_wedding_chairs", "d19": "post_beach", "d20": "post_big_sister"};
+document.getElementById('days').innerHTML=DAYS.map(d=>`<article class="day">${VIDS[d.id]?`<video src="v/${VIDS[d.id]}.mp4" poster="${d.img}" controls playsinline preload="none"></video>`:`<img src="${d.img}" alt="">`}<div class="meta"><div><span class="when">${esc(d.w)}</span><span class="tag ${d.tag}">${d.tag==='new'?'תמונה חדשה':'בלי עלות'}</span></div><h3>${esc(d.t)}</h3><p class="k"><b>פתיח:</b> ${esc(d.hook)}</p><p class="k"><b>רגש:</b> ${esc(d.e)}${d.note?' · '+esc(d.note):''}</p>${btns(d.id)}</div></article>`).join('');
 function paint(){let ok=0,all=PAIRS.length+MODERN.length+DAYS.length;document.querySelectorAll('.btns button').forEach(b=>{const v=(st[b.dataset.id]||{}).v;b.setAttribute('aria-pressed',v===b.dataset.v);});[...PAIRS,...MODERN,...DAYS].forEach(x=>{if((st[x.id]||{}).v==='ok')ok++});document.getElementById('count').textContent=`${ok} מתוך ${all} מאושרים`;}
 document.addEventListener('click',e=>{const b=e.target.closest('.btns button');if(!b)return;const id=b.dataset.id;st[id]=st[id]||{};st[id].v=st[id].v===b.dataset.v?'':b.dataset.v;save();paint();});
 document.querySelectorAll('textarea[data-id]').forEach(t=>{const id=t.dataset.id;t.value=(st[id]||{}).note||'';t.addEventListener('input',()=>{st[id]=st[id]||{};st[id].note=t.value;save();});});
