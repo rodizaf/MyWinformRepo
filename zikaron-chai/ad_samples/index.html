@@ -1,0 +1,103 @@
+<title>פרסומת זכרון חי</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap">
+<style>
+/* Layout: a single column of three style "reels" — each a row of three phone-shaped stills, read right to left like the film */
+:root{
+  --bg:#FBF7F0; --fg:#222222; --muted:#6b625a; --coral:#E8735A; --mustard:#E3B341; --card:#ffffff; --line:#ecdfd2;
+  --display:"Heebo",system-ui,sans-serif; --body:"Heebo",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1c1916;--fg:#f4ede3;--muted:#b9ada0;--card:#262220;--line:#3a332d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1916;--fg:#f4ede3;--muted:#b9ada0;--card:#262220;--line:#3a332d;color-scheme:dark}
+html{direction:rtl}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:36px}
+header{display:grid;gap:10px}
+.eyebrow{font-size:13px;letter-spacing:.04em;color:var(--coral);font-weight:700}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0;text-wrap:balance}
+.lead{margin:0;color:var(--muted);max-width:62ch}
+.note{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;color:var(--muted)}
+section.style{display:grid;gap:14px;padding-top:24px;border-top:1px solid var(--line)}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.letter{font-family:var(--display);font-weight:800;font-size:40px;line-height:1;color:var(--coral)}
+h2{font-family:var(--display);font-size:26px;margin:0}
+.pick{font-size:13px;font-weight:700;background:var(--mustard);color:#222;border-radius:999px;padding:3px 10px}
+.desc{margin:0;max-width:62ch}
+.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+figure{margin:0;display:grid;gap:6px}
+figure img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:var(--card)}
+figcaption{font-size:13px;color:var(--muted)}
+figcaption b{color:var(--fg);font-weight:700}
+.pc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pc div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;min-width:0}
+.pc b{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.voice{display:grid;gap:10px;padding-top:24px;border-top:1px solid var(--line)}
+.voice ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.voice li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:18px;font-weight:500}
+.next{display:grid;gap:8px;padding-top:24px;border-top:1px solid var(--line)}
+.next ol{margin:0;padding-inline-start:22px;display:grid;gap:4px}
+@media (max-width:560px){.frames{gap:8px}.pc{grid-template-columns:1fr}figcaption{font-size:12px}}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">זכרון חי · דוגמאות לפני אישור</span>
+    <h1>שלושה סגנונות לפרסומת</h1>
+    <p class="lead">שלושה סגנונות מהערכה של אלכס, בצבעים, בלוגו ובתמונות של זכרון חי. אלה תמונות סטילס בלבד. בסרטון עצמו כל תמונה זזה, והמעבר ביניהן מונפש.</p>
+    <span class="note">עוד לא אושר כלום. זה רק כדי לראות ולבחור.</span>
+  </header>
+
+  <section class="style">
+    <div class="head"><span class="letter">א׳</span><h2>הסטורי שלך</h2><span class="pick">ההמלצה שלי</span></div>
+    <p class="desc">הכל תמונות. טבעת של סטורי נפתחת אל התמונה הישנה, היא מקבלת צבע ולבבות עולים ממנה. בסוף רשת של תמונות מתמזגת לצבעי המותג, ומופיע כרטיס עם הלוגו והמספר.</p>
+    <div class="frames">
+      <figure><img src="A1.jpg" alt="טבעת סטורי סביב תמונה ישנה בשחור לבן, וכותרת: הם חיכו 100 שנה"><figcaption><b>פתיחה</b> · 0–4 שניות</figcaption></figure>
+      <figure><img src="A2.jpg" alt="תמונת חתונה ישנה בצבע במסך סטורי, עם לבבות ומדבקה: כדי לחייך שוב"><figcaption><b>אמצע</b> · 4–14 שניות</figcaption></figure>
+      <figure><img src="A3.jpg" alt="רשת תמונות בגווני המותג וכרטיס עם הלוגו והמספר"><figcaption><b>סיום</b> · 14–20 שניות</figcaption></figure>
+    </div>
+    <div class="pc"><div><b>מה טוב</b>התמונות הן הכוכב, כמו המוצר עצמו. מרגיש טבעי באינסטגרם ובטיקטוק.</div><div><b>על מה לשים לב</b>הכי עמוס מבין השלושה. צריך לשמור על קצב רגוע.</div></div>
+  </section>
+
+  <section class="style">
+    <div class="head"><span class="letter">ב׳</span><h2>קו אחד</h2></div>
+    <p class="desc">קו כתום אחד מוביל את כל הסיפור: מהתמונה שבמגירה, דרך ההודעה בוואטסאפ והתצוגה המקדימה, ובסוף נכנס לטבעת של הלוגו.</p>
+    <div class="frames">
+      <figure><img src="B1.jpg" alt="תמונה משפחתית ישנה מודפסת וקו כתום שמתחיל לידה"><figcaption><b>פתיחה</b> · התמונה מהמגירה</figcaption></figure>
+      <figure><img src="B2.jpg" alt="טלפון עם שיחת וואטסאפ: התמונה נשלחת וחוזרת תצוגה מקדימה"><figcaption><b>אמצע</b> · שולחים בוואטסאפ</figcaption></figure>
+      <figure><img src="B3.jpg" alt="הלוגו של זכרון חי והקו הכתום נכנס לטבעת שלו"><figcaption><b>סיום</b> · הקו הופך ללוגו</figcaption></figure>
+    </div>
+    <div class="pc"><div><b>מה טוב</b>מסביר בדיוק איך זה עובד, בלי מילים מיותרות.</div><div><b>על מה לשים לב</b>פחות רגש בשנייה הראשונה. מתאים יותר כסרטון הסבר.</div></div>
+  </section>
+
+  <section class="style">
+    <div class="head"><span class="letter">ג׳</span><h2>כמעט כלום</h2></div>
+    <p class="desc">מסך כמעט ריק. משפט אחד ותמונה אחת בכל פעם, והשקט עושה את הרגש. בסוף רק הלוגו ושורה אחת.</p>
+    <div class="frames">
+      <figure><img src="C1.jpg" alt="מסך בהיר וריק עם המשפט: יש תמונה אחת בבית"><figcaption><b>פתיחה</b> · משפט אחד</figcaption></figure>
+      <figure><img src="C2.jpg" alt="תמונה אחת קטנה בצבע במרכז המסך והמשפט: שמחכה לחזור לחיים"><figcaption><b>אמצע</b> · תמונה אחת</figcaption></figure>
+      <figure><img src="C3.jpg" alt="הלוגו הקטן של זכרון חי ושורה: תצוגה מקדימה בחינם בוואטסאפ"><figcaption><b>סיום</b> · הלוגו</figcaption></figure>
+    </div>
+    <div class="pc"><div><b>מה טוב</b>הכי אלגנטי ושקט. מתאים לנושא רגיש של זיכרון.</div><div><b>על מה לשים לב</b>בפיד מהיר הפתיחה עלולה להיראות שקטה מדי.</div></div>
+  </section>
+
+  <section class="voice">
+    <h2>הקול של המותג: דוגמאות למשפטים</h2>
+    <ul>
+      <li>מי מחכה בתמונה שלכם?</li>
+      <li>הם חיכו 100 שנה כדי לחייך שוב.</li>
+      <li>משלמים רק אם זה נגע בכם.</li>
+    </ul>
+  </section>
+
+  <section class="next">
+    <h2>מה קורה אחרי שבוחרים</h2>
+    <ol>
+      <li>אני מכין 6 תמונות לסטוריבורד בסגנון שבחרת.</li>
+      <li>ליד כל תמונה אתה מסמן ״מאושר״ או ״לתקן״ עם הערה.</li>
+      <li>רק אחרי שהכל מאושר אני מנפיש את הסרטון.</li>
+      <li>אני בודק אותו 4 פעמים בעצמי, ורק אז שולח לך.</li>
+      <li>את המוזיקה אתה מוסיף באפליקציה, ואת הפרסום עושה מהטלפון.</li>
+    </ol>
+  </section>
+</div>
