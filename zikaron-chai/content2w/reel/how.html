@@ -1,0 +1,61 @@
+<!doctype html><html lang="he" dir="ltr"><head><meta charset="utf-8"><style>
+@font-face{font-family:Heebo;src:url(Heebo-400.ttf);font-weight:400}@font-face{font-family:Heebo;src:url(Heebo-700.ttf);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:540px;height:960px;overflow:hidden;font-family:Heebo,sans-serif;background:#FBF7F0;color:#222}
+.abs{position:absolute}.rtl{direction:rtl}
+#hook{top:22px;left:16px;right:16px;text-align:center;font-weight:700;font-size:44px;line-height:1.1}
+#hook small{display:block;font-size:26px;font-weight:400;color:#6b625a;margin-top:6px}
+.step{top:150px;left:16px;right:16px;display:flex;align-items:center;justify-content:center;gap:12px;opacity:0}
+.step i{font-style:normal;width:52px;height:52px;border-radius:50%;background:#E8735A;color:#fff;font-weight:700;font-size:30px;display:flex;align-items:center;justify-content:center;flex:none}
+.step b{font-size:34px}
+#phone{left:115px;top:240px;width:310px;height:620px;border-radius:44px;border:10px solid #222;background:#111;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.22)}
+.scr{position:absolute;inset:0;opacity:0}
+#cam{background:#000}
+#cam .vf{position:absolute;left:18px;right:18px;top:110px;height:350px;background:url(src/b1.png) center/cover;border:2px solid rgba(255,255,255,.6)}
+#cam .sh{position:absolute;left:50%;bottom:44px;width:66px;height:66px;margin-left:-33px;border-radius:50%;border:5px solid #fff;background:rgba(255,255,255,.25)}
+#flash{background:#fff}
+#chat{background:#ECE5DD}
+#chat .top{position:absolute;left:0;right:0;top:0;height:64px;background:#075E54;color:#fff;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;direction:rtl}
+.bub{position:absolute;border-radius:14px;padding:8px;opacity:0;box-shadow:0 1px 2px rgba(0,0,0,.15);direction:rtl}
+#m1{left:12px;top:90px;width:180px;background:#DCF8C6}
+#m1 div{height:220px;border-radius:10px;background:url(src/b1.png) center/cover}
+#m2{right:12px;top:338px;width:240px;background:#fff;font-size:19px;line-height:1.35;padding:12px}
+#live{background-size:cover;background-position:center}
+#heart{left:0;right:0;top:880px;text-align:center;font-size:24px;font-weight:700;color:#E8735A;opacity:0}
+#disc{bottom:12px;left:0;right:0;text-align:center;color:rgba(0,0,0,.55);font-size:17px;opacity:0}
+#end{inset:0;background:#FBF7F0;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#222}
+#end img{width:140px;height:140px}#end b{font-size:52px}#end p{font-size:26px}
+#end .cta{margin-top:12px;font-size:22px;color:#444}#end .num{background:#E8735A;color:#fff;font-weight:700;font-size:28px;padding:10px 28px;border-radius:999px}
+#end small{position:absolute;bottom:22px;font-size:17px;color:rgba(0,0,0,.6)}
+</style></head><body>
+<div id="hook" class="abs rtl">ככה זה עובד<small>3 צעדים, בלי אפליקציה</small></div>
+<div id="s1" class="abs step rtl"><i>1</i><b>מצלמים את התמונה</b></div>
+<div id="s2" class="abs step rtl"><i>2</i><b>שולחים בוואטסאפ</b></div>
+<div id="s3" class="abs step rtl"><i>3</i><b>מקבלים אותה חיה</b></div>
+<div id="phone" class="abs">
+  <div id="cam" class="scr"><div class="vf"></div><div class="sh"></div></div>
+  <div id="chat" class="scr"><div class="top">זכרון חי</div><div id="m1" class="bub"><div></div></div><div id="m2" class="bub">קיבלתי, איזו תמונה מרגשת. תוך 24 שעות תקבלו תצוגה מקדימה בחינם.</div></div>
+  <div id="live" class="scr"></div>
+  <div id="flash" class="scr"></div>
+</div>
+<div id="heart" class="abs rtl">ומשלמים רק אם זה נגע בכם</div>
+<div id="disc" class="abs rtl">דוגמה · נוצר בבינה מלאכותית</div>
+<div id="end" class="abs rtl"><img src="logo_icon.svg"><b>זכרון חי</b><p>תמונות שחוזרות לחיים</p><div class="cta">תצוגה מקדימה בחינם בוואטסאפ</div><div class="num">055-281-2632</div><small>דוגמה · נוצר בבינה מלאכותית</small></div>
+<script src="common.js"></script><script>
+const N=150;for(let k=1;k<=N;k++){const im=new Image();im.src=`c1/${String(k).padStart(3,'0')}.jpg`}
+const S=[[0.7,3.3],[3.3,6.0],[6.0,9.6]];const TE=9.6;
+function render(t){
+  $('hook').style.opacity=prog(t,0,.35);$('hook').style.transform=`translateY(${(1-easeOut(prog(t,0,.45)))*14}px)`;
+  ['s1','s2','s3'].forEach((id,i)=>{const [a,b]=S[i];const o=prog(t,a,a+.3)*(i<2?1-prog(t,b-.2,b):1);$(id).style.opacity=o;$(id).style.transform=`translateY(${(1-easeOut(prog(t,a,a+.4)))*12}px)`;});
+  const pin=easeOut(prog(t,.2,.8));$('phone').style.transform=`translateY(${(1-pin)*120}px)`;$('phone').style.opacity=prog(t,.2,.5);
+  $('cam').style.opacity=1-prog(t,3.2,3.4);
+  const vf=document.querySelector('#cam .vf');vf.style.transform=`scale(${1+0.05*prog(t,.8,2.6)})`;
+  $('flash').style.opacity=prog(t,2.55,2.62)*(1-prog(t,2.62,3.0));
+  $('chat').style.opacity=prog(t,3.2,3.4)*(1-prog(t,5.9,6.1));
+  [['m1',3.6],['m2',4.6]].forEach(([id,s])=>{const q=prog(t,s,s+.35);$(id).style.opacity=q;$(id).style.transform=`translateY(${(1-easeOut(q))*16}px) scale(${.9+.1*back(q)})`});
+  const pl=prog(t,5.9,6.2);$('live').style.opacity=pl;
+  const k=Math.min(N-1,Math.max(0,Math.floor((t-6.0)*30)));$('live').style.backgroundImage=`url(c1/${String(k+1).padStart(3,'0')}.jpg)`;
+  $('heart').style.opacity=prog(t,7.6,8.0);$('disc').style.opacity=prog(t,6.0,6.4);
+  $('end').style.opacity=prog(t,TE,TE+.45);
+}
+window.render=render;window.DUR=TE+2.6;render(0);
+</script></body></html>

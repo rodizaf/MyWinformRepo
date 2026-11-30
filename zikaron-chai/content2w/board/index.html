@@ -64,7 +64,7 @@ textarea{font:inherit;width:100%;min-height:52px;border-radius:12px;border:1px s
 
   <section class="sec">
     <h2>חלק 2: לוח הפוסטים</h2>
-    <p class="lead">טיקטוק ב-18:30, פייסבוק ואינסטגרם ב-20:30, חוץ משישי ושבת. 16 סרטונים כבר מוכנים, ואפשר לצפות בהם כאן. בכולם המוזיקה שבחרת (מספר 5).</p>
+    <p class="lead">טיקטוק ב-18:30, פייסבוק ואינסטגרם ב-20:30, חוץ משישי ושבת. כל 20 הסרטונים מוכנים ומתוזמנים, ואפשר לצפות בהם כאן. בכולם המוזיקה שבחרת (מספר 5).</p>
     <div class="days" id="days"></div>
   </section>
 
@@ -90,21 +90,21 @@ const DAYS=[
  {id:'d3',w:'ד׳ 2.12',img:'a1.jpg',t:'העלייה לארץ',hook:'הם הגיעו עם שתי מזוודות ותקווה אחת',e:'שורשים, הכרת תודה',tag:'new',note:'✓ מתוזמן: טיקטוק 18:30, פייסבוק 20:30'},
  {id:'d4',w:'ה׳ 3.12',img:'a2.jpg',t:'סבתא והחלה',hook:'הידיים של סבתא. ריח של יום שישי.',e:'געגוע, בית',tag:'new',note:'✓ מתוזמן: טיקטוק 18:30, פייסבוק 20:30'},
  {id:'d5',w:'ו׳ 4.12 · 13:00',img:'t_end.jpg',t:'חג שמח, נר ראשון',hook:'חג אורים שמח מזכרון חי 🕎',e:'ברכה חמה, בלי מכירה. שורה אחת: עוד מספיקים לשאר הלילות',tag:'free',note:'✓ מוכן ומתוזמן: טיקטוק 12:30, פייסבוק 13:00. נבנה בקוד, בחינם'},
- {id:'d6',w:'מוצ״ש 5.12 · 19:30',img:'a3.jpg',t:'חתונה בקיבוץ',hook:'בלי אולם, בלי צלם. רק אקליפטוס והמון אהבה.',e:'אהבה',tag:'new',note:''},
+ {id:'d6',w:'מוצ״ש 5.12 · 19:30',img:'a3.jpg',t:'חתונה בקיבוץ',hook:'בלי אולם, בלי צלם. רק אקליפטוס והמון אהבה.',e:'אהבה',tag:'new',note:'✓ מתוזמן: טיקטוק 19:00, פייסבוק 19:30'},
  {id:'d7',w:'א׳ 6.12 · 18:30',img:'t_end.jpg',t:'שעות אחרונות: 10 משפחות',hook:'ההרשמה נסגרת הלילה ב-22:00',e:'הזדמנות, בלי לחץ מזויף',tag:'free',note:'✓ מוכן ומתוזמן: טיקטוק 17:30, פייסבוק 18:30. מוקדם יותר, כדי שיישאר זמן להירשם'},
- {id:'d8',w:'ב׳ 7.12',img:'a4.jpg',t:'תמונת המחזור',hook:'מי מכם מזהה את עצמו? 😄',e:'שייכות, חיוך. מזמין תגובות',tag:'new',note:'רעיון למוצר: פגישות מחזור'},
- {id:'d9',w:'ג׳ 8.12',img:'t_howto.jpg',t:'ככה זה עובד',hook:'3 צעדים, בלי אפליקציה',e:'בהירות ואמון',tag:'free',note:'החלק של ״קו אחד״ מהפרסומת, כסרטון קצר'},
- {id:'d10',w:'ד׳ 9.12',img:'a5.jpg',t:'אבא והאופניים',hook:'הרגע שהוא עזב, והיא המשיכה לבד',e:'הורות, גאווה. ״לא רק תמונות ישנות״',tag:'new',note:''},
- {id:'d11',w:'ה׳ 10.12',img:'a6.jpg',t:'הרגע שנולדת',hook:'ככה נראה היום הראשון שלך',e:'רוך. מתנה ליום הולדת',tag:'new',note:''},
- {id:'d12',w:'ו׳ 11.12 · 13:00',img:'t_dog.jpg',t:'התוצאה הראשונה מ-10 המשפחות',hook:'הסרטון הראשון שמשפחה קיבלה',e:'הוכחה אמיתית',tag:'free',note:'רק באישור המשפחה. בלי אישור: הכלב שגדל איתנו'},
- {id:'d13',w:'מוצ״ש 12.12 · 19:30',img:'a1.jpg',t:'שלושה דורות',hook:'שלושה דורות, משפחה אחת',e:'מורשת',tag:'free',note:'מונטאז׳ של העלייה, האופניים והלידה'},
- {id:'d14',w:'א׳ 13.12',img:'a3.jpg',t:'Новый год ברוסית',hook:'Подарок, который оживляет память',e:'מתנה לנובי גוד (31.12)',tag:'free',note:'מהתמונות החדשות, טקסט ברוסית'},
- {id:'d15',w:'ב׳ 14.12',img:'m7.jpg',t:'הגיוס בבקו״ם',hook:'היום שבו הוא הפך לחייל, והיא עדיין ראתה את הילד שלה',e:'גאווה וגעגוע',tag:'new',note:'רגע שמח, בלי שום דבר עצוב'},
- {id:'d16',w:'ג׳ 15.12',img:'m8.jpg',t:'הריקוד עם סבא',hook:'הריקוד עם סבא שהיא תזכור לתמיד',e:'שמחה, דורות',tag:'new',note:'מתנה לבת מצווה'},
- {id:'d17',w:'ד׳ 16.12',img:'m9.jpg',t:'יום ראשון בכיתה א׳',hook:'יום ראשון בכיתה א׳. התיק גדול ממנו.',e:'גאווה, הזמן שעף',tag:'new',note:''},
- {id:'d18',w:'ה׳ 17.12',img:'m10.jpg',t:'הכיסאות בחתונה',hook:'הרגע הזה מהחתונה, שוב באוויר',e:'שמחה',tag:'new',note:'מתנה ליום נישואין'},
- {id:'d19',w:'מוצ״ש 19.12 · 19:30',img:'m11.jpg',t:'ארמון חול עם סבא וסבתא',hook:'שקיעה, ארמון חול וסבא וסבתא',e:'חום משפחתי',tag:'new',note:''},
- {id:'d20',w:'א׳ 20.12',img:'m12.jpg',t:'אחות גדולה',hook:'הנשיקה הראשונה של אחות גדולה',e:'רוך',tag:'new',note:''}
+ {id:'d8',w:'ב׳ 7.12',img:'a4.jpg',t:'תמונת המחזור',hook:'מי מכם מזהה את עצמו? 😄',e:'שייכות, חיוך. מזמין תגובות',tag:'new',note:'✓ מתוזמן: טיקטוק 18:30, פייסבוק 20:30'},
+ {id:'d9',w:'ג׳ 8.12',img:'t_howto.jpg',t:'ככה זה עובד',hook:'3 צעדים, בלי אפליקציה',e:'בהירות ואמון',tag:'free',note:'✓ מתוזמן: נבנה בקוד, בחינם. 18:30 ו-20:30'},
+ {id:'d10',w:'ד׳ 9.12',img:'a5.jpg',t:'אבא והאופניים',hook:'הרגע שהוא עזב, והיא המשיכה לבד',e:'הורות, גאווה. ״לא רק תמונות ישנות״',tag:'new',note:'✓ מתוזמן: 18:30 ו-20:30'},
+ {id:'d11',w:'ה׳ 10.12',img:'a6.jpg',t:'הרגע שנולדת',hook:'ככה נראה היום הראשון שלך',e:'רוך. מתנה ליום הולדת',tag:'new',note:'✓ מתוזמן: 18:30 ו-20:30'},
+ {id:'d12',w:'ו׳ 11.12 · 13:00',img:'t_drawing.jpg',t:'הציור מהגן (חלופה)',hook:'הציור מהגן... זז 😍',e:'הוכחה אמיתית',tag:'free',note:'✓ מתוזמן: ״הציור מהגן״ כחלופה, 12:30 ו-13:00. אם משפחה תאשר, נחליף בתוצאה האמיתית'},
+ {id:'d13',w:'מוצ״ש 12.12 · 19:30',img:'a1.jpg',t:'שלושה דורות',hook:'שלושה דורות, משפחה אחת',e:'מורשת',tag:'free',note:'✓ מתוזמן: נבנה בקוד, בחינם. 19:00 ו-19:30'},
+ {id:'d14',w:'א׳ 13.12',img:'a3.jpg',t:'Новый год ברוסית',hook:'Подарок, который оживляет память',e:'מתנה לנובי גוד (31.12)',tag:'free',note:'✓ מתוזמן: נבנה בקוד, ברוסית, בחינם. 18:30 ו-20:30'},
+ {id:'d15',w:'ב׳ 14.12',img:'m7.jpg',t:'הגיוס בבקו״ם',hook:'היום שבו הוא הפך לחייל, והיא עדיין ראתה את הילד שלה',e:'גאווה וגעגוע',tag:'new',note:'✓ מתוזמן: 18:30 ו-20:30'},
+ {id:'d16',w:'ג׳ 15.12',img:'m8.jpg',t:'הריקוד עם סבא',hook:'הריקוד עם סבא שהיא תזכור לתמיד',e:'שמחה, דורות',tag:'new',note:'✓ מתוזמן: 18:30 ו-20:30'},
+ {id:'d17',w:'ד׳ 16.12',img:'m9.jpg',t:'יום ראשון בכיתה א׳',hook:'יום ראשון בכיתה א׳. התיק גדול ממנו.',e:'גאווה, הזמן שעף',tag:'new',note:'✓ מתוזמן: 18:30 ו-20:30'},
+ {id:'d18',w:'ה׳ 17.12',img:'m10.jpg',t:'הכיסאות בחתונה',hook:'הרגע הזה מהחתונה, שוב באוויר',e:'שמחה',tag:'new',note:'✓ מתוזמן: 18:30 ו-20:30'},
+ {id:'d19',w:'מוצ״ש 19.12 · 19:30',img:'t_dog2.jpg',t:'הכלב שגדל איתנו',hook:'הוא גדל איתנו 14 שנה 🐾',e:'חום משפחתי',tag:'new',note:'✓ מתוזמן: ״הכלב״ במקום ארמון החול (סרטון החוף נחסם בהעלאה). 19:00 ו-19:30'},
+ {id:'d20',w:'א׳ 20.12',img:'m12.jpg',t:'אחות גדולה',hook:'הנשיקה הראשונה של אחות גדולה',e:'רוך',tag:'new',note:'✓ מתוזמן: 18:30 ו-20:30'}
 ];
 const MODERN=[
  {id:'m7',t:'הגיוס בבקו״ם',move:'החייל ואמא מתחבקים ומתנדנדים, היא צוחקת ומוחה דמעה, אבא טופח לו על הכתף, האחות מורידה את הטלפון ומחייכת.'},
@@ -120,7 +120,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const btns=id=>`<div class="btns"><button class="ok" data-id="${id}" data-v="ok" aria-pressed="false">מאושר</button><button class="fx" data-id="${id}" data-v="fix" aria-pressed="false">לתקן</button></div><textarea data-id="${id}" id="n_${id}" placeholder="הערה (לא חובה)"></textarea>`;
 document.getElementById('pairs').insertAdjacentHTML('beforeend',PAIRS.map((p,i)=>`<article class="pair"><div class="imgs"><figure><img src="b${i+1}.jpg" alt="${esc(p.t)} לפני"><figcaption>לפני</figcaption></figure><figure><img src="a${i+1}.jpg" alt="${esc(p.t)} אחרי שחזור"><figcaption>אחרי שחזור</figcaption></figure></div><div class="meta"><h3>${i+1}. ${esc(p.t)}</h3><p class="k"><b>מה יזוז:</b> ${esc(p.move)}</p><p class="k"><b>הפתיח בפוסט:</b> ${esc(p.hook)}</p>${btns(p.id)}</div></article>`).join(''));
 document.getElementById('modern').insertAdjacentHTML('beforeend',MODERN.map((m,i)=>`<article class="pair"><div class="imgs" style="grid-template-columns:1fr"><figure><img src="${m.id}.jpg" alt="${esc(m.t)}" style="max-width:260px;margin:auto"><figcaption>התמונה שתחזור לחיים</figcaption></figure></div><div class="meta"><h3>${i+7}. ${esc(m.t)}</h3><p class="k"><b>מה יזוז:</b> ${esc(m.move)}</p>${btns(m.id)}</div></article>`).join(''));
-const VIDS={"d1": "ad", "d2": "hanukkah", "d3": "post_aliyah", "d4": "post_challah", "d5": "post_hanukkah_greeting", "d7": "post_last_call", "d6": "post_kibbutz_wedding", "d8": "post_class_photo", "d10": "post_bicycle", "d11": "post_birth", "d15": "post_bakum", "d16": "post_bat_mitzvah", "d17": "post_first_grade", "d18": "post_wedding_chairs", "d19": "post_beach", "d20": "post_big_sister"};
+const VIDS={"d1": "ad", "d2": "hanukkah", "d3": "post_aliyah", "d4": "post_challah", "d5": "post_hanukkah_greeting", "d7": "post_last_call", "d9": "post_how_it_works", "d12": "post_drawing", "d13": "post_three_generations", "d14": "post_ru_newyear", "d6": "post_kibbutz_wedding", "d8": "post_class_photo", "d10": "post_bicycle", "d11": "post_birth", "d15": "post_bakum", "d16": "post_bat_mitzvah", "d17": "post_first_grade", "d18": "post_wedding_chairs", "d19": "post_dog", "d20": "post_big_sister"};
 document.getElementById('days').innerHTML=DAYS.map(d=>`<article class="day">${VIDS[d.id]?`<video src="v/${VIDS[d.id]}.mp4" poster="${d.img}" controls playsinline preload="none"></video>`:`<img src="${d.img}" alt="">`}<div class="meta"><div><span class="when">${esc(d.w)}</span><span class="tag ${d.tag}">${d.tag==='new'?'תמונה חדשה':'בלי עלות'}</span></div><h3>${esc(d.t)}</h3><p class="k"><b>פתיח:</b> ${esc(d.hook)}</p><p class="k"><b>רגש:</b> ${esc(d.e)}${d.note?' · '+esc(d.note):''}</p>${btns(d.id)}</div></article>`).join('');
 function paint(){let ok=0,all=PAIRS.length+MODERN.length+DAYS.length;document.querySelectorAll('.btns button').forEach(b=>{const v=(st[b.dataset.id]||{}).v;b.setAttribute('aria-pressed',v===b.dataset.v);});[...PAIRS,...MODERN,...DAYS].forEach(x=>{if((st[x.id]||{}).v==='ok')ok++});document.getElementById('count').textContent=`${ok} מתוך ${all} מאושרים`;}
 document.addEventListener('click',e=>{const b=e.target.closest('.btns button');if(!b)return;const id=b.dataset.id;st[id]=st[id]||{};st[id].v=st[id].v===b.dataset.v?'':b.dataset.v;save();paint();});
