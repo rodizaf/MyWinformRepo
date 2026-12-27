@@ -1,5 +1,5 @@
 import { WHATSAPP_URL } from "../../content";
-import { ArrowIcon, BoltIcon, CheckIcon, NoteIcon } from "./icons";
+import { ArrowIcon, BoltIcon, CheckIcon } from "./icons";
 
 const SONG_FEATURES = [
   "מילים שנכתבות מהסיפור שלכם",
@@ -57,15 +57,12 @@ export function Pricing() {
   return (
     <section className="prc" id="prices" aria-labelledby="prices-title">
       <div className="wrap">
-        <div className="prc-head">
-          <p className="prc-eyebrow">
-            <NoteIcon aria-hidden="true" />
-            חבילות ומחירים
-          </p>
+        <div className="sec-head">
+          <p className="prc-eyebrow">חבילות ומחירים</p>
           <h2 id="prices-title" className="h2">
             שיר אישי, ואם תרצו גם קליפ
           </h2>
-          <p className="lead prc-lead">לעשרת הלקוחות הראשונים יש מחיר השקה. התשלום מראש, בביט.</p>
+          <p className="lead">לעשרת הלקוחות הראשונים יש מחיר השקה. התשלום מראש, בביט.</p>
         </div>
 
         <div className="prc-grid">
@@ -86,7 +83,7 @@ export function Pricing() {
               </span>
             </div>
             <p className="prc-launch">מחיר השקה לעשרת הלקוחות הראשונים</p>
-            <FeatureList items={SONG_FEATURES} className="prc-list--two" />
+            <FeatureList items={SONG_FEATURES} />
             <OrderSongButton />
           </article>
 

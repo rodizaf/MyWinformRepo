@@ -1,13 +1,15 @@
 # Design brief: שיר לרגע
 
 ## Design read
-A one-page Hebrew sales site for a small Israeli business that writes and produces personal songs from a family's story. Visitors arrive on iPhone from WhatsApp and Facebook links, often sent by a relative. They need to hear a sample within one scroll, understand the three steps, see the price, and tap WhatsApp. The tone is warm and plain, like a family songbook, not an agency.
+A one-page Hebrew sales site for a small Israeli business that writes and produces personal songs from a family's story. Visitors arrive on iPhone from WhatsApp and Facebook links. They need to feel the emotion first (a real-looking family moment), hear a sample within one scroll, see the three steps and the price, and tap WhatsApp.
+
+Revision 2 (after the owner tested on an iPhone): the first version's paper-grain texture with a soft-light blend rendered as a gray wash on iOS and hid the text. It is gone. Every surface is now a flat solid color, sections alternate between cream, warm white and the brand dark, and the page uses warm photo-real imagery, following the patterns of successful personalized-song gift sites (strong emotional hero photo, sample cards with a photo and a big play button, photo tiles for occasions, a pinned WhatsApp button).
 
 ## Concept spine
-Family songbook. Five-line music staff rules run through the page as the structural motif: behind the hero, under the sample list, carrying the three step numerals, and beside each occasion icon. Terracotta notes are the only ornament.
+"The moment they hear it." Every image is a person reacting to a song or a family celebration: the grandmother with her hand on her heart in the hero, the three sample moments, the occasion tiles, the grandfather in headphones at the close. The brand dark (#2B2622) frames the emotional peaks (hero, prices, closing card, footer); cream and warm white carry the reading sections.
 
 ## Delivery tier
-Editorial. Static page, one Worker, no client data fetching. Interactivity is limited to the custom audio players, the FAQ accordion and a floating WhatsApp button on mobile.
+Editorial. Static page, one Worker, no client data fetching. Interactivity is limited to the custom audio players, the FAQ accordion and a pinned WhatsApp bar on mobile.
 
 ## Animation mode
 Animation mode: non-animated — user picked Non-animated (static, clean, fast page) in the fixed brief. Only hover and press feedback on controls, all disabled under prefers-reduced-motion. No scroll reveals, no entrance motion.
@@ -17,26 +19,27 @@ The user supplied the brand colors explicitly, which overrides the default ban o
 
 | Token | Hex | Use |
 |---|---|---|
-| cream | #F6F1EA | page background |
-| ink | #2B2622 | text (13.3:1 on cream) |
-| terra | #C9785B | accent fills, CTA background, big numerals |
-| terra-ink | #8F4A33 | small accent text (5.85:1 on cream) |
-| ink-soft | #5E5853 | secondary text (6.24:1 on cream) |
-| ink-on-terra | #221E1B | small text on terracotta (4.98:1) |
-| panel | #FCFAF6 | cards |
-| terra-tint | #F3E6DD | eyebrow pills |
+| cream | #F6F1EA | samples, occasions, page base |
+| paper | #FFFDF9 | how it works, FAQ, closing section, cards |
+| dark | #2B2622 | hero, prices, closing card, footer, body text |
+| terra | #C9785B | decorative accents only (dashed lines, waveform, card ring) |
+| terra-strong | #B05A3A | every filled button, play buttons, prices (white on it 4.81:1, it on paper 4.73:1) |
+| terra-ink | #8F4A33 | small accent text on light surfaces (5.37:1 on terra-tint) |
+| ink-soft | #5E5853 | secondary text (6.24:1 on cream, 6.90:1 on paper) |
+| on-dark-soft | #D9CFC4 | secondary text on dark (9.74:1) |
+| on-dark-accent | #E8A88D | icons and accents on dark (7.42:1) |
 
-White text sits on terracotta only at 19px/700 or larger (3.32:1, AA large).
+No textures, no blend modes, no translucent page backgrounds. `color-scheme: light only` on the root plus the matching meta tag, so system dark mode changes nothing. Text on photos sits on a dark gradient of at least 78% opacity.
 
 ## Locked type
 Rubik variable 400 to 700, self-hosted woff2 in two subsets (Hebrew, Latin). Fallback stack: "Arial Hebrew", "Segoe UI", Arial, sans-serif. Display weight 700, body 400, line-height 1.6 for Hebrew body copy.
 
 ## Combinatorial pick
-- Light mode: Pristine Light on cream
-- Surface: tactile paper grain (soft-light tile)
-- Type: rounded grotesk (Rubik)
-- Hero: editorial offset (copy on the right, tilted paper plate with the illustration on the left at desktop; stacked on mobile)
-- Spine: family-songbook staff lines
+- Light mode with dark emotional bands
+- Surface: flat solid colors, soft card shadows
+- Type: rounded grotesk (Rubik), big display sizes (hero 40 to 72px)
+- Hero: photo-led. Mobile: full-bleed photo fading into the dark band with the title over the fade. Desktop: copy on the right, a rounded 4:5 photo on the left with a "now playing" chip.
+- Spine: people hearing their song
 - Second-read moment: the oversized ₪199 numeral in the pricing card
 
 ## Section plan
@@ -51,24 +54,24 @@ Rubik variable 400 to 700, self-hosted woff2 in two subsets (Hebrew, Latin). Fal
 No testimonials, ratings, customer counts, email address or owner name anywhere.
 
 ## Asset plan
-- Hero illustration: generated family seen from behind on a sofa listening to a radio, no recognizable people. Two webp sizes (900, 1600).
-- Occasion icons: six slices from one generated line-icon sheet, multiplied onto the cream.
-- Paper grain tile: generated, normalized gray, soft-light blend.
+- Photos (generated, photo-real, no text, no real people): hero grandmother with daughter and grandson; three sample cards (bar mitzvah boy with family, grandmother's 80th birthday with grandchildren, groom singing to the bride); six occasion tiles (bat mitzvah dance, birthday candles, bride walking with her father, couple dancing at home, grandparents listening on a balcony, kindergarten teacher farewell); closing card grandfather in headphones with family. WebP in public/assets/photos.
 - Logo mark and favicons: cropped from the brand's own profile picture.
 - Audio: three sample songs served from the Higgsfield CDN (Range requests supported for iOS Safari).
-- Social card and cover: composed in HTML with Rubik over the hero illustration, hosted on the CDN.
+- Social card and cover: composed in HTML with Rubik and the hero photo, hosted on the CDN.
 
 ## CTA inventory
 Each CTA is its own component.
 - HeroWhatsApp: filled terracotta pill, WhatsApp glyph.
-- HeroHowLink: text link with a travelling arrow.
-- ListenPill: outline pill in the header, jumps to the samples.
+- HeroHowLink: underlined text link with a travelling arrow.
+- HeroSampleChip: "now playing" chip on the hero photo, jumps to the samples.
+- ListenPill: outline pill in the mobile header, jumps to the samples.
+- HeaderWhatsApp: compact filled pill in the sticky desktop header.
 - OrderSongButton: filled pill with an arrow disc.
-- OrderClipButton: outline pill with a flood fill on hover (the one rationed effect).
-- ClosingWhatsApp: cream pill on the terracotta band, lifts on hover.
-- FloatingWhatsApp: mobile-only round button after the hero leaves the viewport.
+- OrderClipButton: outline pill with a dark flood on hover (the one rationed effect).
+- ClosingWhatsApp: large filled pill in the closing card.
+- StickyWhatsApp: mobile-only bar pinned to the bottom once the hero has scrolled away.
 
 All WhatsApp CTAs open https://wa.me/972552812632 with the prefilled message "היי, הגעתי מהאתר ואשמח לשמוע על שיר אישי".
 
 ## Radius rule
-16px for cards and panels, full pill for buttons and tags, 6px for small chips. Nothing square except the staff lines.
+Cards 22 to 28px, photos 20 to 28px, buttons and tags full pill, round play and step markers. Nothing square.

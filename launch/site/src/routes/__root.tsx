@@ -68,6 +68,7 @@ function buildHead(meta: AppMeta) {
       { title },
       { name: "description", content: description },
       { name: "theme-color", content: BRAND_CREAM },
+      { name: "color-scheme", content: "light only" },
       { name: "format-detection", content: "telephone=no" },
       { property: "og:site_name", content: DEFAULT_TITLE },
       { property: "og:locale", content: "he_IL" },

@@ -9,6 +9,9 @@ export { default as MinusIcon } from "@material-symbols/svg-400/rounded/remove.s
 export { default as BoltIcon } from "@material-symbols/svg-400/rounded/bolt-fill.svg?react";
 export { default as ArrowIcon } from "@material-symbols/svg-400/rounded/arrow_back.svg?react";
 export { default as HeadphonesIcon } from "@material-symbols/svg-400/rounded/headphones.svg?react";
+export { default as ForumIcon } from "@material-symbols/svg-400/rounded/forum.svg?react";
+export { default as EditNoteIcon } from "@material-symbols/svg-400/rounded/edit_note.svg?react";
+export { default as FavoriteIcon } from "@material-symbols/svg-400/rounded/favorite-fill.svg?react";
 
 /** WhatsApp brand glyph (Simple Icons, CC0). */
 export function WhatsAppGlyph(props: SVGProps<SVGSVGElement>) {

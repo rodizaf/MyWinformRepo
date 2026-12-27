@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { SAMPLE_TRACKS, type SampleTrack } from "../../content";
-import { HeadphonesIcon, NoteIcon, PauseIcon, PlayIcon } from "./icons";
+import { PauseIcon, PlayIcon } from "./icons";
 
 function formatTime(seconds: number) {
   const s = Math.max(0, Math.floor(seconds || 0));
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 }
 
-function TrackRow({
+function TrackCard({
   track,
   activeId,
   onActivate,
@@ -60,36 +60,45 @@ function TrackRow({
   const label = playing ? `השהיית השיר ${track.title}` : `השמעת השיר ${track.title}`;
 
   return (
-    <li className={`smp-row${playing ? " is-playing" : ""}`}>
-      <button type="button" className="smp-btn" onClick={toggle} aria-label={label}>
-        {playing ? <PauseIcon aria-hidden="true" /> : <PlayIcon aria-hidden="true" />}
-        {loading ? <span className="smp-btn-ring" aria-hidden="true" /> : null}
-      </button>
-      <div className="smp-text">
+    <li className={`smp-card${playing ? " is-playing" : ""}`}>
+      <div className="smp-media">
+        <img
+          src={track.image}
+          alt={track.alt}
+          width={800}
+          height={604}
+          loading="lazy"
+          decoding="async"
+          className="smp-img"
+        />
+        <button type="button" className="smp-btn" onClick={toggle} aria-label={label}>
+          {playing ? <PauseIcon aria-hidden="true" /> : <PlayIcon aria-hidden="true" />}
+          {loading ? <span className="smp-btn-ring" aria-hidden="true" /> : null}
+        </button>
+      </div>
+      <div className="smp-body">
         <h3 className="smp-title">{track.title}</h3>
         <p className="smp-meta">
           {failed ? "לא הצלחנו לטעון את השיר. נסו שוב בעוד רגע." : track.meta}
         </p>
-      </div>
-      <div className="smp-bar">
-        <span className="smp-time">
-          <NoteIcon aria-hidden="true" />
-          {started
-            ? `${formatTime(time)} / ${formatTime(Math.round(duration))}`
-            : formatTime(Math.round(duration))}
-        </span>
-        <input
-          type="range"
-          className="smp-range"
-          min={0}
-          max={Math.round(duration)}
-          step={1}
-          value={Math.min(time, duration)}
-          onChange={(e) => seek(Number(e.currentTarget.value))}
-          aria-label={`מיקום בשיר ${track.title}`}
-          aria-valuetext={`${formatTime(time)} מתוך ${formatTime(Math.round(duration))}`}
-          style={{ "--p": `${progress}%` } as CSSProperties}
-        />
+        <div className="smp-bar">
+          <input
+            type="range"
+            className="smp-range"
+            min={0}
+            max={Math.round(duration)}
+            step={1}
+            value={Math.min(time, duration)}
+            onChange={(e) => seek(Number(e.currentTarget.value))}
+            aria-label={`מיקום בשיר ${track.title}`}
+            aria-valuetext={`${formatTime(time)} מתוך ${formatTime(Math.round(duration))}`}
+            style={{ "--p": `${progress}%` } as CSSProperties}
+          />
+          <span className="smp-times" aria-hidden="true">
+            <span>{formatTime(started ? time : 0)}</span>
+            <span>{formatTime(Math.round(duration))}</span>
+          </span>
+        </div>
       </div>
       <audio
         ref={audioRef}
@@ -127,22 +136,15 @@ export function SamplePlayers() {
   return (
     <section className="smp" id="samples" aria-labelledby="samples-title">
       <div className="wrap">
-        <div className="smp-head">
-          <h2 id="samples-title" className="h2 smp-h2">
+        <div className="sec-head">
+          <h2 id="samples-title" className="h2">
             איך זה נשמע
-            <NoteIcon className="smp-h2-note" aria-hidden="true" />
           </h2>
-          <span className="smp-staff" aria-hidden="true" />
-          <span className="smp-tag">
-            <HeadphonesIcon aria-hidden="true" />3 שירים לדוגמה
-          </span>
+          <p className="lead">שלושה שירים שהכנו כדוגמה, כל אחד לרגע אחר. לחצו על הכפתור והקשיבו.</p>
         </div>
-        <p className="lead smp-lead">
-          שלושה שירים שהכנו כדוגמה, כל אחד לרגע אחר. לחצו על הכפתור והקשיבו.
-        </p>
-        <ul className="smp-list">
+        <ul className="smp-grid">
           {SAMPLE_TRACKS.map((track) => (
-            <TrackRow key={track.id} track={track} activeId={activeId} onActivate={setActiveId} />
+            <TrackCard key={track.id} track={track} activeId={activeId} onActivate={setActiveId} />
           ))}
         </ul>
         <p className="smp-note">

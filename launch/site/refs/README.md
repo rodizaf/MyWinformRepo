@@ -7,3 +7,6 @@ Generated design references for the "שיר לרגע" page. Not served by the si
 - hero_b: chosen hero illustration; source of public/assets/hero-family-*.webp and of the social card.
 - icons: line-icon sheet; the six occasion icons in public/assets/icons/ are slices of it.
 - paper: source of public/assets/paper-grain.webp.
+
+## Revision 2 photos
+The photos on the site (public/assets/photos) are generated photo-real images. The grandfather in headphones, made as a second hero option, became the closing image. One image of a hug in a kitchen was not used.

@@ -9,7 +9,7 @@ import { Occasions } from "../components/site/occasions";
 import { Faq } from "../components/site/faq";
 import { FinalCta } from "../components/site/final-cta";
 import { SiteFooter } from "../components/site/site-footer";
-import { FloatingWhatsApp } from "../components/site/floating-whatsapp";
+import { StickyWhatsApp } from "../components/site/sticky-whatsapp";
 
 export const Route = createFileRoute("/")({
   // Title, description and social tags come from the root route (app-meta.json).
@@ -44,7 +44,7 @@ function Index() {
         <FinalCta />
       </main>
       <SiteFooter />
-      <FloatingWhatsApp />
+      <StickyWhatsApp />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqJsonLd }} />
     </>
   );

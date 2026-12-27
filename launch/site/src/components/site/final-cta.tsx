@@ -1,7 +1,7 @@
 import { WHATSAPP_LABEL, WHATSAPP_URL } from "../../content";
-import { NoteIcon, WhatsAppGlyph } from "./icons";
+import { WhatsAppGlyph } from "./icons";
 
-/** Closing CTA: a cream pill on the terracotta band that lifts on hover and stamps down on press. */
+/** Closing CTA: the brand terracotta pill, larger than elsewhere; lifts on hover, presses on tap. */
 function ClosingWhatsApp() {
   return (
     <a href={WHATSAPP_URL} className="cta-btn" target="_blank" rel="noopener noreferrer">
@@ -15,15 +15,27 @@ export function FinalCta() {
   return (
     <section className="cta" id="contact" aria-labelledby="cta-title">
       <div className="wrap">
-        <div className="cta-band">
-          <NoteIcon className="cta-note" aria-hidden="true" />
-          <h2 id="cta-title" className="cta-title">
-            יש לכם סיפור? בואו נכתוב אותו.
-          </h2>
-          <p className="cta-sub">
-            ספרו לנו בקצרה למי השיר ולאיזה אירוע, ונחזור אליכם עם כל הפרטים.
-          </p>
-          <ClosingWhatsApp />
+        <div className="cta-card">
+          <div className="cta-media">
+            <img
+              src="/assets/photos/cta-saba.webp"
+              alt="סבא עם אוזניות צוחק בהתרגשות, והבן והנכדים מתקרבים אליו"
+              width={900}
+              height={1125}
+              loading="lazy"
+              decoding="async"
+              className="cta-img"
+            />
+          </div>
+          <div className="cta-copy">
+            <h2 id="cta-title" className="cta-title">
+              יש לכם סיפור? בואו נכתוב אותו.
+            </h2>
+            <p className="cta-sub">
+              ספרו לנו בקצרה למי השיר ולאיזה אירוע, ונחזור אליכם עם כל הפרטים.
+            </p>
+            <ClosingWhatsApp />
+          </div>
         </div>
       </div>
     </section>

@@ -1,7 +1,9 @@
-import { WHATSAPP_LABEL, WHATSAPP_URL } from "../../content";
-import { ArrowIcon, NoteIcon, WhatsAppGlyph } from "./icons";
+import { HERO_POINTS, SAMPLE_TRACKS, WHATSAPP_LABEL, WHATSAPP_URL } from "../../content";
+import { ArrowIcon, CheckIcon, PlayIcon, WhatsAppGlyph } from "./icons";
 
-/** Hero primary CTA: a filled terracotta pill, the glyph tilts on hover, presses on tap. */
+const FEATURED = SAMPLE_TRACKS[1];
+
+/** Hero primary CTA: a filled terracotta pill; the glyph tilts on hover, the pill presses on tap. */
 function HeroWhatsApp() {
   return (
     <a href={WHATSAPP_URL} className="hero-wa" target="_blank" rel="noopener noreferrer">
@@ -21,15 +23,47 @@ function HeroHowLink() {
   );
 }
 
+/** A "now playing" card on the photo that jumps to the sample players. */
+function HeroSampleChip() {
+  return (
+    <a href="#samples" className="hero-chip">
+      <span className="hero-chip-play" aria-hidden="true">
+        <PlayIcon />
+      </span>
+      <span className="hero-chip-text">
+        <span className="hero-chip-kicker">השמיעו שיר לדוגמה</span>
+        <span className="hero-chip-title">{FEATURED.title}</span>
+      </span>
+      <span className="hero-chip-wave" aria-hidden="true">
+        {[9, 16, 11, 20, 13, 18, 8, 15, 10].map((h, i) => (
+          <i key={i} style={{ height: `${h}px` }} />
+        ))}
+      </span>
+    </a>
+  );
+}
+
 export function Hero() {
   return (
     <section className="hero" id="top" aria-labelledby="hero-title">
-      <div className="wrap hero-grid">
+      <div className="hero-grid">
+        <div className="hero-media">
+          <img
+            src="/assets/photos/hero-savta-1200.webp"
+            srcSet="/assets/photos/hero-savta-720.webp 720w, /assets/photos/hero-savta-1200.webp 1200w"
+            sizes="(min-width: 960px) 46vw, 100vw"
+            width={1200}
+            height={1500}
+            alt="סבתא שומעת שיר שנכתב בשבילה, יד על הלב, ולצידה הבת והנכד מחייכים"
+            fetchPriority="high"
+            decoding="async"
+            className="hero-img"
+          />
+          <HeroSampleChip />
+        </div>
+
         <div className="hero-copy">
-          <p className="hero-eyebrow">
-            <NoteIcon aria-hidden="true" />
-            שיר מקורי שנכתב רק בשבילכם
-          </p>
+          <p className="hero-eyebrow">שיר מקורי שנכתב רק בשבילכם</p>
           <h1 id="hero-title" className="hero-title">
             לסיפור שלכם <br />
             מגיע שיר משלו
@@ -42,27 +76,14 @@ export function Hero() {
             <HeroWhatsApp />
             <HeroHowLink />
           </div>
-        </div>
-
-        <div className="hero-art">
-          <div className="hero-staff" aria-hidden="true">
-            <NoteIcon className="hero-staff-note n1" />
-            <NoteIcon className="hero-staff-note n2" />
-            <NoteIcon className="hero-staff-note n3" />
-            <NoteIcon className="hero-staff-note n4" />
-          </div>
-          <figure className="hero-plate">
-            <img
-              src="/assets/hero-family-1600.webp"
-              srcSet="/assets/hero-family-900.webp 900w, /assets/hero-family-1600.webp 1600w"
-              sizes="(min-width: 960px) 520px, 100vw"
-              width={1600}
-              height={1067}
-              alt="איור: סבתא, ילד ואמא יושבים על ספה ומקשיבים לשיר מרדיו ישן"
-              fetchPriority="high"
-              decoding="async"
-            />
-          </figure>
+          <ul className="hero-points">
+            {HERO_POINTS.map((point) => (
+              <li key={point}>
+                <CheckIcon aria-hidden="true" />
+                {point}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

@@ -18,6 +18,8 @@ export type SampleTrack = {
   src: string;
   /** Length in seconds, shown before the file is loaded. */
   duration: number;
+  image: string;
+  alt: string;
 };
 
 export const SAMPLE_TRACKS: SampleTrack[] = [
@@ -27,6 +29,8 @@ export const SAMPLE_TRACKS: SampleTrack[] = [
     meta: "שיר לבר המצווה של איתי · שירה: זמר",
     src: "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lz2YuGPFqyF5oXg61lPmHQx6jA/aefb7d5e-1416-4de8-948b-c26de205ef3e.mp3",
     duration: 143,
+    image: "/assets/photos/sample-barmitzvah.webp",
+    alt: "נער בבר מצווה עם כיפה וטלית, צוחק בזמן שההורים ואחותו מחבקים אותו",
   },
   {
     id: "savta80",
@@ -34,6 +38,8 @@ export const SAMPLE_TRACKS: SampleTrack[] = [
     meta: "יום הולדת 80 לסבתא · שירה: זמרת",
     src: "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lz2YuGPFqyF5oXg61lPmHQx6jA/f621e063-2d0f-46a2-965d-d37fb7c4f94c.mp3",
     duration: 171,
+    image: "/assets/photos/sample-savta.webp",
+    alt: "סבתא צוחקת ליד עוגת יום הולדת עם נרות, והנכדים מחבקים ומנשקים אותה",
   },
   {
     id: "wedding",
@@ -41,6 +47,8 @@ export const SAMPLE_TRACKS: SampleTrack[] = [
     meta: "חתן שר לנועה בחתונה · שירה: זמר",
     src: "https://d2ol7oe51mr4n9.cloudfront.net/user_3Lz2YuGPFqyF5oXg61lPmHQx6jA/69011701-888e-4c6e-a115-d2d3eee9abb2.mp3",
     duration: 179,
+    image: "/assets/photos/sample-wedding.webp",
+    alt: "חתן שר לכלה ומחזיק את ידיה בחתונה בשעת שקיעה",
   },
 ];
 
@@ -59,13 +67,52 @@ export const STEPS = [
   },
 ];
 
+/** Short facts shown under the hero button. */
+export const HERO_POINTS = ["2 גרסאות לבחירה", "מוכן תוך 3 ימי עבודה", "מילים מהסיפור שלכם"];
+
 export const OCCASIONS = [
-  { icon: "barmitzvah", name: "בר ובת מצווה", text: "לכניסה, להקרנה או כמתנה מההורים" },
-  { icon: "birthday", name: "ימי הולדת", text: "יום הולדת עגול, או סתם כי בא לכם לרגש" },
-  { icon: "wedding", name: "חתונות", text: "לכניסה לחופה, או כהפתעה לבן או לבת הזוג" },
-  { icon: "anniversary", name: "ימי נישואים", text: "כל השנים ביחד, בשיר אחד" },
-  { icon: "grandparents", name: "מתנה לסבא ולסבתא", text: "הסיפור של המשפחה, מכל הנכדים" },
-  { icon: "thanks", name: "פרידה או תודה", text: "למורה, לצוות, או למי שהיה שם בשבילכם" },
+  {
+    id: "mitzvah",
+    name: "בר ובת מצווה",
+    text: "לכניסה, להקרנה או כמתנה מההורים",
+    image: "/assets/photos/occ-mitzvah.webp",
+    alt: "נערה בבת מצווה רוקדת וצוחקת עם אמא שלה",
+  },
+  {
+    id: "birthday",
+    name: "ימי הולדת",
+    text: "יום הולדת עגול, או סתם כי בא לכם לרגש",
+    image: "/assets/photos/occ-birthday.webp",
+    alt: "אישה מכבה נרות על עוגת יום הולדת, מוקפת משפחה וחברים שמוחאים כפיים",
+  },
+  {
+    id: "wedding",
+    name: "חתונות",
+    text: "לכניסה לחופה, או כהפתעה לבן או לבת הזוג",
+    image: "/assets/photos/occ-wedding.webp",
+    alt: "כלה הולכת לחופה שלובת זרוע עם אבא שלה, בין עצי זית",
+  },
+  {
+    id: "anniversary",
+    name: "ימי נישואים",
+    text: "כל השנים ביחד, בשיר אחד",
+    image: "/assets/photos/occ-anniversary.webp",
+    alt: "זוג מבוגר רוקד לאט בסלון, מצח אל מצח",
+  },
+  {
+    id: "grandparents",
+    name: "מתנה לסבא ולסבתא",
+    text: "הסיפור של המשפחה, מכל הנכדים",
+    image: "/assets/photos/occ-grandparents.webp",
+    alt: "סבא וסבתא מקשיבים לשיר מטאבלט שהנכדים מחזיקים, סבא מוחה דמעה",
+  },
+  {
+    id: "thanks",
+    name: "פרידה או תודה",
+    text: "למורה, לצוות, או למי שהיה שם בשבילכם",
+    image: "/assets/photos/occ-thanks.webp",
+    alt: "גננת מתרגשת ומקבלת זר פרחים מהילדים במסיבת סוף שנה",
+  },
 ];
 
 export const FAQ = [

@@ -1,4 +1,5 @@
-import { NoteIcon } from "./icons";
+import { WHATSAPP_URL } from "../../content";
+import { NoteIcon, WhatsAppGlyph } from "./icons";
 
 const NAV = [
   { href: "#samples", label: "שירים לדוגמה" },
@@ -19,12 +20,22 @@ export function Brand({ className = "" }: { className?: string }) {
   );
 }
 
-/** Header CTA: an outlined pill whose note hops on hover. */
+/** Mobile header CTA: an outlined pill that jumps to the samples; the note hops on hover. */
 function ListenPill() {
   return (
     <a href="#samples" className="hdr-listen">
       <NoteIcon className="hdr-listen-note" aria-hidden="true" />
       <span>השמיעו שיר</span>
+    </a>
+  );
+}
+
+/** Desktop header CTA: a compact filled WhatsApp pill in the sticky bar. */
+function HeaderWhatsApp() {
+  return (
+    <a href={WHATSAPP_URL} className="hdr-wa" target="_blank" rel="noopener noreferrer">
+      <WhatsAppGlyph aria-hidden="true" />
+      <span>וואטסאפ</span>
     </a>
   );
 }
@@ -42,6 +53,7 @@ export function SiteHeader() {
           ))}
         </nav>
         <ListenPill />
+        <HeaderWhatsApp />
       </div>
     </header>
   );
