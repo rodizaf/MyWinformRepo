@@ -11,7 +11,7 @@ export function HowItWorks() {
           <h2 id="how-title" className="h2">
             איך זה עובד
           </h2>
-          <p className="lead">שלושה צעדים, ואתם עם שיר שנכתב מהסיפור שלכם.</p>
+          <p className="lead">שלושה צעדים, ואתם עם שיר מהסיפור שלכם.</p>
         </div>
         <ol className="how-steps">
           {STEPS.map((step, i) => {

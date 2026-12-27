@@ -759,8 +759,6 @@ ol {
 .prc-was {
   font-size: 21px;
   color: var(--ink-soft);
-  text-decoration: line-through;
-  text-decoration-thickness: 2px;
 }
 .prc-launch {
   margin-top: 8px;

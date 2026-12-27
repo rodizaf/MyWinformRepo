@@ -25,7 +25,7 @@ function ListenPill() {
   return (
     <a href="#samples" className="hdr-listen">
       <NoteIcon className="hdr-listen-note" aria-hidden="true" />
-      <span>השמיעו שיר</span>
+      <span>האזינו לשיר</span>
     </a>
   );
 }

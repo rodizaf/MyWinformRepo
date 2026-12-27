@@ -18,8 +18,8 @@ import appMetaJson from "../app-meta.json";
 declare const __HF_DESIGN_INSPECTOR__: boolean;
 
 const DEFAULT_TITLE = "שיר לרגע";
-const DEFAULT_DESCRIPTION = "שיר אישי שנכתב מהסיפור שלכם.";
-const TAB_TAGLINE = "שיר אישי שנכתב מהסיפור שלכם";
+const DEFAULT_DESCRIPTION = "שיר אישי מהסיפור שלכם.";
+const TAB_TAGLINE = "שיר אישי מהסיפור שלכם";
 const BRAND_CREAM = "#F6F1EA";
 
 type AppMeta = {
@@ -84,7 +84,7 @@ function buildHead(meta: AppMeta) {
             { property: "og:image", content: ogImage },
             { property: "og:image:width", content: "1200" },
             { property: "og:image:height", content: "630" },
-            { property: "og:image:alt", content: "שיר לרגע: שיר אישי שנכתב מהסיפור שלכם" },
+            { property: "og:image:alt", content: "שיר לרגע: שיר אישי מהסיפור שלכם" },
             { name: "twitter:image", content: ogImage },
           ]
         : []),

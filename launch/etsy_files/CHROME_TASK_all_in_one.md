@@ -1,3 +1,5 @@
+NOTE: this task was already run on 27.12.2026. Do not run it again, it would create duplicate drafts. This file is kept only as the source of the current listing texts.
+
 You are helping me improve my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser.
 
 FILES

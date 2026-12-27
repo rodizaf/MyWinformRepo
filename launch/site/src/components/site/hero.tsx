@@ -31,7 +31,7 @@ function HeroSampleChip() {
         <PlayIcon />
       </span>
       <span className="hero-chip-text">
-        <span className="hero-chip-kicker">השמיעו שיר לדוגמה</span>
+        <span className="hero-chip-kicker">האזינו לשיר לדוגמה</span>
         <span className="hero-chip-title">{FEATURED.title}</span>
       </span>
       <span className="hero-chip-wave" aria-hidden="true">
@@ -54,7 +54,7 @@ export function Hero() {
             sizes="(min-width: 960px) 46vw, 100vw"
             width={1200}
             height={1500}
-            alt="סבתא שומעת שיר שנכתב בשבילה, יד על הלב, ולצידה הבת והנכד מחייכים"
+            alt="סבתא שומעת שיר שנוצר בשבילה, יד על הלב, ולצידה הבת והנכד מחייכים"
             fetchPriority="high"
             decoding="async"
             className="hero-img"
@@ -63,13 +63,13 @@ export function Hero() {
         </div>
 
         <div className="hero-copy">
-          <p className="hero-eyebrow">שיר מקורי שנכתב רק בשבילכם</p>
+          <p className="hero-eyebrow">שיר מקורי, רק בשבילכם</p>
           <h1 id="hero-title" className="hero-title">
             לסיפור שלכם <br />
             מגיע שיר משלו
           </h1>
           <p className="hero-sub">
-            ספרו לנו על מי שאתם אוהבים, ואנחנו נכתוב ונפיק שיר אישי עם השם, הזיכרונות והמשפטים שרק
+            ספרו לנו על מי שאתם אוהבים, ואנחנו נהפוך את זה לשיר אישי עם השם, הזיכרונות והמשפטים שרק
             אצלכם אומרים.
           </p>
           <div className="hero-actions">

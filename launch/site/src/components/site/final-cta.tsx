@@ -29,7 +29,7 @@ export function FinalCta() {
           </div>
           <div className="cta-copy">
             <h2 id="cta-title" className="cta-title">
-              יש לכם סיפור? בואו נכתוב אותו.
+              יש לכם סיפור? בואו נהפוך אותו לשיר.
             </h2>
             <p className="cta-sub">
               ספרו לנו בקצרה למי השיר ולאיזה אירוע, ונחזור אליכם עם כל הפרטים.

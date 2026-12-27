@@ -2,12 +2,12 @@ import { WHATSAPP_URL } from "../../content";
 import { ArrowIcon, BoltIcon, CheckIcon } from "./icons";
 
 const SONG_FEATURES = [
-  "מילים שנכתבות מהסיפור שלכם",
+  "מילים מהסיפור שלכם",
   "2 גרסאות לבחירה",
   "שיר באורך של עד כ-3 דקות",
   "תיקון אחד במילים",
   "קובץ MP3 ודף מילים",
-  "מוכן תוך 3 ימי עבודה",
+  "מוכן תוך 3 ימי עבודה מהתשלום ומקבלת כל הפרטים",
 ];
 
 const CLIP_FEATURES = [
@@ -15,7 +15,7 @@ const CLIP_FEATURES = [
   "קליפ מ-6 עד 10 תמונות משפחתיות",
   "חלק מהתמונות מתעוררות לחיים",
   "מתאים להקרנה באירוע",
-  "מוכן תוך 4 ימי עבודה",
+  "מוכן תוך 4 ימי עבודה מהתשלום ומקבלת כל הפרטים",
 ];
 
 function FeatureList({ items, className = "" }: { items: string[]; className?: string }) {
@@ -62,7 +62,9 @@ export function Pricing() {
           <h2 id="prices-title" className="h2">
             שיר אישי, ואם תרצו גם קליפ
           </h2>
-          <p className="lead">לעשרת הלקוחות הראשונים יש מחיר השקה. התשלום מראש, בביט.</p>
+          <p className="lead">
+            לעשרת הלקוחות הראשונים, בשתי החבילות יחד, יש מחיר השקה. התשלום מראש, בביט.
+          </p>
         </div>
 
         <div className="prc-grid">
@@ -72,15 +74,13 @@ export function Pricing() {
               שיר אישי
             </h3>
             <p className="prc-desc">
-              שיר מקורי שנכתב מהסיפור שלכם, עם השם, הזיכרונות והאנשים שחשובים לכם.
+              שיר מקורי מהסיפור שלכם, עם השם, הזיכרונות והאנשים שחשובים לכם.
             </p>
             <div className="prc-price">
               <span className="prc-now prc-now--xl">
                 <span className="prc-cur">₪</span>199
               </span>
-              <span className="prc-was">
-                <span className="sr-only">במקום </span>₪249
-              </span>
+              <span className="prc-was">אחר כך ₪249</span>
             </div>
             <p className="prc-launch">מחיר השקה לעשרת הלקוחות הראשונים</p>
             <FeatureList items={SONG_FEATURES} />
@@ -96,9 +96,7 @@ export function Pricing() {
               <span className="prc-now">
                 <span className="prc-cur">₪</span>379
               </span>
-              <span className="prc-was">
-                <span className="sr-only">במקום </span>₪449
-              </span>
+              <span className="prc-was">אחר כך ₪449</span>
             </div>
             <span className="prc-soon">בקרוב: דוגמה לקליפ</span>
             <FeatureList items={CLIP_FEATURES} />
@@ -110,7 +108,9 @@ export function Pricing() {
           <p className="prc-express-text">
             <BoltIcon className="prc-bolt" aria-hidden="true" />
             <span>
-              <strong>צריכים את השיר מהר?</strong> אקספרס 24 שעות, לכל אחת מהחבילות.
+              <strong>צריכים את השיר מהר?</strong> אקספרס: השיר תוך 24 שעות מהתשלום ומקבלת כל
+              הפרטים, לא כולל הזמן עד שאתם מאשרים את המילים, ולא כולל שבת וחג. בחבילה עם קליפ, הקליפ
+              מגיע תוך 4 ימי עבודה.
             </span>
           </p>
           <span className="prc-express-tag">+₪100</span>
