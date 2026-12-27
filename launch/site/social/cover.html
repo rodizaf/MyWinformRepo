@@ -1,0 +1,19 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
+@font-face{font-family:Rubik;font-weight:400 700;src:url("../public/fonts/rubik-hebrew.woff2") format("woff2");unicode-range:U+0590-05FF,U+20AA,U+FB1D-FB4F;}
+@font-face{font-family:Rubik;font-weight:400 700;src:url("../public/fonts/rubik-latin.woff2") format("woff2");}
+html,body{margin:0}
+.card{position:relative;overflow:hidden;width:var(--w);height:var(--h);background:#F6F1EA;font-family:Rubik,sans-serif;color:#2B2622}
+.card img.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(to left,rgba(246,241,234,.97) 0%,rgba(246,241,234,.9) 28%,rgba(246,241,234,0) 52%)}
+.block{position:absolute;z-index:2;top:var(--top);right:var(--pad);width:var(--bw)}
+.brand{display:flex;align-items:center;gap:calc(var(--u)*0.6)}
+.brand img{width:calc(var(--u)*2.6);height:calc(var(--u)*2.6);border-radius:calc(var(--u)*0.6)}
+.brand span{font-weight:700;font-size:calc(var(--u)*1.7)}
+h1{margin:calc(var(--u)*1.6) 0 0;font-size:calc(var(--u)*3.9);line-height:1.08;font-weight:700;letter-spacing:-.01em}
+p{margin:calc(var(--u)*1.1) 0 0;font-size:calc(var(--u)*1.55);line-height:1.4;color:#5E5853}
+</style></head><body>
+<div class="card" id="og" style="--w:1200px;--h:630px;--u:16px;--top:120px;--pad:64px;--bw:440px">
+<img class="scene" src="../refs/hero_b.jpg"><div class="block"><div class="brand"><img src="../public/assets/logo-mark.webp"><span>שיר לרגע</span></div><h1>לסיפור שלכם<br>מגיע שיר משלו</h1><p>שיר אישי שנכתב מהסיפור שלכם</p></div></div>
+<div class="card" id="cover" style="--w:1500px;--h:1000px;--u:20px;--top:230px;--pad:84px;--bw:560px">
+<img class="scene" src="../refs/hero_b.jpg"><div class="block"><div class="brand"><img src="../public/assets/logo-mark.webp"><span>שיר לרגע</span></div><h1>לסיפור שלכם<br>מגיע שיר משלו</h1><p>שיר אישי שנכתב מהסיפור שלכם</p></div></div>
+</body></html>
