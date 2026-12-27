@@ -1,7 +1,7 @@
 # Checks the Etsy limits: 13 tags of up to 20 characters, titles under 15 words and 140 characters, field hints up to 120
 L={
-'1 pet':("Custom Pet Portrait From Photo, Digital Dog or Cat Art, Watercolor, Oil or Royal",
-"custom pet portrait, dog portrait custom, cat portrait custom, pet portrait digital, watercolor pet art, pet oil painting, pet line art, royal pet portrait, dog lover gift, cat lover gift, pet mom gift, printable pet art, pet portrait gift"),
+'1 pet':("Custom Pet Portrait From Photo, Digital Dog or Cat Art in 4 Styles",
+"custom dog portrait, custom cat portrait, digital pet portrait, watercolor pet art, pet oil painting, pet line art, royal pet portrait, pet portrait gift, dog mom gift, dog dad gift, cat mom gift, pet lover gift, printable pet art"),
 '2 song':("Custom Love Song From Your Story, Personalized Valentines or Anniversary Gift, MP3 and Lyrics",
 "custom love song, personalized song, custom song gift, song from your story, anniversary song, valentines day song, custom song mp3, song for wife, song for husband, wedding song gift, birthday song gift, song for mom, memorial song"),
 '3 memorial':("Pet Memorial Portrait and Video From Photo, Digital Watercolor With Name, Pet Loss Gift",

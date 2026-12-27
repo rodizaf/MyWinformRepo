@@ -1,4 +1,4 @@
-You are helping me improve my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser. The files are in the folder "etsy_upload" inside my Downloads folder. It has two subfolders: "song" and "memorial".
+You are helping me improve my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser. The files are in the folder "etsy_upload" inside my Downloads folder. It has three subfolders: "pet_update", "song" and "memorial".
 
 Rules:
 - Work part by part: A, B, C. After each part, save and tell me in one line that it is done.
@@ -12,20 +12,41 @@ PART A: UPDATE THE LIVE PET PORTRAIT LISTING
 ==================================================
 Open Listings > Custom Pet Portrait. Change only these:
 
-1. Title:
-Custom Pet Portrait From Photo, Digital Dog or Cat Art, Watercolor, Oil or Royal
+1. Photos: from the "pet_update" folder upload 01_pet_main.jpg, 02_pet_styles.jpg and 03_oil_before_after.jpg. Then delete the two old photos they replace: the old grid with 4 portraits titled "Your Pet, Painted From Your Photo", and the old "Oil painting" before/after photo. Final order: 01_pet_main (first, thumbnail), 02_pet_styles, 03_oil_before_after, Watercolor, Line art, Royal portrait, How It Works.
 
-2. Description: replace only the first two paragraphs (everything above STYLES) with:
-Custom digital pet portrait made from your photo, for dogs, cats and any pet you love.
+2. Video: upload pet_listing_video.mp4.
 
-Upload a photo, choose a style, and we'll create a portrait that keeps everything that makes your pet unique: the ears, the eyes, the markings, the look. It is made with AI tools and every detail is checked by a person.
+3. Title:
+Custom Pet Portrait From Photo, Digital Dog or Cat Art in 4 Styles
 
-3. Tags: remove all current tags and add these 13:
-custom pet portrait, dog portrait custom, cat portrait custom, pet portrait digital, watercolor pet art, pet oil painting, pet line art, royal pet portrait, dog lover gift, cat lover gift, pet mom gift, printable pet art, pet portrait gift
+4. Description: replace all of it with:
+Custom digital pet portrait from your photo, in watercolor, oil painting, line art or royal style. Preview within 48 hours, 1 free revision, and a high-resolution file you can print.
 
-4. Attributes: fill the ones that fit (for example subject: animals; occasion: birthday or Valentine's Day). Leave the rest empty.
+STYLES
+Watercolor, Oil painting, Line art, Royal portrait. All styles are digital art.
 
-5. Publish the changes to this existing listing. This is allowed because the listing is already live. Do not change the price.
+HOW IT WORKS
+1. Choose a style and upload a clear photo of your pet when you order. You can send up to 2 more photos in Etsy Messages.
+2. We send a preview in Etsy Messages within 48 hours.
+3. Approve it, or ask for your free revision.
+4. Get the final file in your Etsy order within 6 days of purchase.
+If we don't hear from you within 3 days of the preview, we'll send that version as your final file.
+
+WHAT YOU GET
+- A high-resolution digital file, ready to print up to 16x20 inches
+- A preview within 48 hours, and 1 free revision
+- Your pet's name added, if you want
+
+HOW IT'S MADE
+We create each portrait with AI tools from your photo, then compare it with your photo and correct details before you see it.
+
+PLEASE NOTE
+This is a digital file. Nothing is shipped. Please upload only photos you took or have permission to use.
+
+5. Tags: remove all current tags and add these 13:
+custom dog portrait, custom cat portrait, digital pet portrait, watercolor pet art, pet oil painting, pet line art, royal pet portrait, pet portrait gift, dog mom gift, dog dad gift, cat mom gift, pet lover gift, printable pet art
+
+Then fill the Attributes that fit (for example subject: animals; occasion: birthday or Valentine's Day), leave the rest empty, check that "This digital item is made to order" is still checked, and publish the changes to this listing. This is allowed because the listing is already live. Do not change the price.
 
 6. Shop story (Settings > Info & Appearance > Story): replace the second paragraph with:
 We use AI tools to create the artwork, the lyrics and the music from what you tell us. A person reviews every piece before it reaches you. Every order is personal and made just for you.
@@ -56,7 +77,8 @@ HOW IT WORKS
 1. Order and tell us the names, the occasion and 2-3 memories.
 2. Within 48 hours we send your lyrics through Etsy Messages.
 3. You approve them or ask for a change.
-4. You receive your song and lyrics page through Etsy, usually within 5 days of your order. A quick answer about the lyrics helps us finish on time.
+4. You receive your song and lyrics page in your Etsy order within 6 days of purchase.
+If we don't hear from you within 2 days of sending the lyrics, we'll make the song with those words.
 
 NAMES SUNG THE RIGHT WAY
 Tell us how each name sounds. We listen to every song before we send it.
@@ -110,7 +132,8 @@ HOW IT WORKS
 1. Upload a photo when you order. An old phone photo is fine if the face is clear.
 2. Add the name and years, or leave them out.
 3. Get a preview within 48 hours through Etsy Messages.
-4. Receive your portrait and video through Etsy, usually within 5 days of your order.
+4. Get your portrait and video in your Etsy order within 6 days of purchase.
+If we don't hear from you within 3 days of the preview, we'll send that version as your final file.
 
 A GIFT FOR SOMEONE WHO LOST A PET
 Many people don't know what to say. A portrait says you remember too. Tell us it's a gift and we'll keep the message simple.
