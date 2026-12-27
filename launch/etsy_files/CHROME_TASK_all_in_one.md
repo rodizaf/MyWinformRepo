@@ -1,7 +1,7 @@
 You are helping me improve my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser.
 
 FILES
-The images and videos are attached to this chat, or they are in the folder "etsy_upload" inside my Downloads folder, in three subfolders: "pet_update" (4 files), "song" (7 files) and "memorial" (6 files). If a file is missing, do all the text fields first, save, and then ask me for that file by name.
+The images and videos are attached to this chat, or they are in the folder "etsy_upload" inside my Downloads folder, in four subfolders: "pet_update" (4 files), "song" (7 files), "memorial" (6 files) and "shop" (1 file). If a file is missing, do all the text fields first, save, and then ask me for that file by name.
 
 RULES
 - Work part by part, in this order: A, B, C, D. After each part, save it and tell me in one line that it is done.
@@ -164,8 +164,10 @@ Welcome to MomentKeepsakeCo! We turn your photos and stories into keepsakes: cus
 2. Shop story (Settings > Info & Appearance > Story): keep the first paragraph and replace the second paragraph with:
 We use AI tools to create the artwork, the lyrics and the music from what you tell us. A person checks every piece before it reaches you. Every order is personal and made just for you.
 
-3. Open the public shop page (momentkeepsakeco.etsy.com) and check, without changing anything:
-- Does the location say Israel, and not United States?
+3. Order Receipt Banner (Settings > Info & Appearance): reload the page and check whether the current banner image loads. If the frame is still empty, remove it and upload receipt_banner_760x100.jpg from the "shop" folder. If it loads, leave it.
+
+4. Open the public shop page (momentkeepsakeco.etsy.com) and check, without changing anything:
+- Does the location still say Rehovot, and not United States?
 - Does the new shop icon (a big M with a music note) show?
 - Does the live listing show the new first photo, title and description?
 
