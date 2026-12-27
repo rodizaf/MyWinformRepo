@@ -31,17 +31,18 @@ Watercolor, Oil painting, Line art, Royal portrait. All styles are digital art.
 HOW IT WORKS
 1. Choose a style and upload a clear photo of your pet when you order. You can send up to 2 more photos in Etsy Messages.
 2. We send a preview in Etsy Messages within 48 hours.
-3. Approve it, or ask for your free revision.
-4. Get the final file in your Etsy order within 6 days of purchase.
-If we don't hear from you within 3 days of the preview, we'll send that version as your final file.
+3. Within 2 days, approve it or ask for your free revision. The revised version is your final file.
+4. Your final file will be ready to download from your Etsy order within 6 days of purchase.
+If we don't hear from you within 2 days of the preview, we'll send that version as your final file.
 
 WHAT YOU GET
-- A high-resolution digital file, ready to print up to 16x20 inches
+- A high-resolution JPG file (4800 x 6000 pixels), for prints up to 16x20 inches
 - A preview within 48 hours, and 1 free revision
 - Your pet's name added, if you want
 
 HOW IT'S MADE
 We create each portrait with AI tools from your photo, then compare it with your photo and correct details before you see it.
+The pets in our example images, including the "before" photos, were also created with AI tools. They are not customers' pets.
 
 PLEASE NOTE
 This is a digital file. Nothing is shipped. Please upload only photos you took or have permission to use.
@@ -61,7 +62,7 @@ Photos: upload the 6 images from the "song" folder, in number order. 01_song_mai
 Category: search "custom song" or "music". Choose the closest digital music or audio category. If there is none, choose a digital gift category and tell me which one.
 
 Title:
-Custom Love Song From Your Story, Personalized Valentines or Anniversary Gift, MP3 and Lyrics
+Custom Love Song From Your Story, Personalized Valentine's or Anniversary Gift, MP3 and Lyrics
 
 Description:
 A custom song made from your own story, sent to you as a digital MP3 with a printable lyrics page.
@@ -69,25 +70,25 @@ A custom song made from your own story, sent to you as a digital MP3 with a prin
 Tell us who it is for and share a few real memories. We turn them into lyrics, you approve the words, and then we make the song. It is made with AI tools and checked by a person.
 
 WHAT YOU GET
-- Your song as an MP3 file, in the style and voice you choose
+- Your song in English as an MP3 file, about 2 to 3 minutes long, in the style and voice you choose
 - A printable lyrics page (PDF)
 - The lyrics for your approval before we make the song, with 1 free revision
 
 HOW IT WORKS
 1. Order and tell us the names, the occasion and 2-3 memories.
 2. Within 48 hours we send your lyrics through Etsy Messages.
-3. You approve them or ask for a change.
-4. You receive your song and lyrics page in your Etsy order within 6 days of purchase.
+3. Within 2 days, approve them or ask for your free revision.
+4. Your song and lyrics page will be ready to download from your Etsy order within 6 days of purchase.
 If we don't hear from you within 2 days of sending the lyrics, we'll make the song with those words.
 
 NAMES SUNG THE RIGHT WAY
-Tell us how each name sounds. We listen to every song before we send it.
+Tell us how each name sounds. We listen to every song before we send it. If a name still sounds wrong to you, message us and we'll correct it for free.
 
 PERFECT FOR
 Valentine's Day, anniversaries, weddings, birthdays, Mother's Day, Father's Day, or in memory of someone you love.
 
 HOW IT'S MADE
-The lyrics, music and vocals are created with AI tools from your story. A person edits the lyrics and listens to every song before it is sent. We write original songs only, so we can't copy an existing song or the voice of a famous singer.
+The lyrics, music and vocals are created with AI tools from your story. A person edits the lyrics and listens to every song before it is sent. Every song is original, so we can't copy an existing song or the voice of a famous singer. The song and lyrics in our photos are a sample with an invented story.
 
 This is a digital item. No physical item will be shipped. The song is for personal use.
 
@@ -96,7 +97,7 @@ Custom options (questions for the buyer), in this order:
 2. List, required. Name: "Occasion". Options: Valentine's Day, Anniversary, Wedding, Birthday, Mom or Dad, In memory, Just because
 3. List, required. Name: "Music style". Options: Gentle acoustic, Romantic ballad, Upbeat pop, Country, You choose for me
 4. List, required. Name: "Voice". Options: Male, Female, No preference
-5. Text, required. Name: "Your story". Hint: "2-3 real memories or details. You can send more in Etsy Messages."
+5. Text, required. Name: "Your story". Hint: "2-3 real memories, plus other names and how to say them. You can send more in Etsy Messages." Buyer character limit: the highest number Etsy allows, up to 1024.
 
 Tags:
 custom love song, personalized song, custom song gift, song from your story, anniversary song, valentines day song, custom song mp3, song for wife, song for husband, wedding song gift, birthday song gift, song for mom, memorial song
@@ -118,28 +119,29 @@ Title:
 Pet Memorial Portrait and Video From Photo, Digital Watercolor With Name, Pet Loss Gift
 
 Description:
-A digital watercolor memorial portrait of your dog, cat or any pet, made from your photo, with a short video where the portrait gently comes alive.
+A digital watercolor memorial portrait of your dog, cat or any pet, made from your photo, with a short video in which the portrait gently moves.
 
 They were family. Send us a photo you love, and we'll make a portrait of them the way you remember: the eyes, the gray on the muzzle, the tilt of the head. It is made with AI tools and every detail is checked by a person.
 
 WHAT YOU GET
-- A high-resolution digital portrait, ready to print up to 16x20 inches
-- A living portrait video of about 7 seconds (MP4, no sound), to keep on your phone or share with family
+- A high-resolution digital portrait (JPG, 4800 x 6000 pixels), for prints up to 16x20 inches
+- A living portrait video of about 7 seconds (MP4, no sound), with the same name and years, to keep on your phone or share with family
 - Your pet's name and years on the portrait, if you want
-- A preview within 48 hours, and 1 free revision
+- A preview of the portrait within 48 hours, and 1 free revision of the portrait. We make the video from the final portrait.
 
 HOW IT WORKS
 1. Upload a photo when you order. An old phone photo is fine if the face is clear.
 2. Add the name and years, or leave them out.
-3. Get a preview within 48 hours through Etsy Messages.
-4. Get your portrait and video in your Etsy order within 6 days of purchase.
-If we don't hear from you within 3 days of the preview, we'll send that version as your final file.
+3. Get a portrait preview within 48 hours through Etsy Messages. Within 2 days, approve it or ask for your free revision. The revised version is your final portrait.
+4. Your portrait and video will be ready to download from your Etsy order within 6 days of purchase.
+If we don't hear from you within 2 days of the preview, we'll use that version as your final portrait.
 
 A GIFT FOR SOMEONE WHO LOST A PET
-Many people don't know what to say. A portrait says you remember too. Tell us it's a gift and we'll keep the message simple.
+Many people don't know what to say. A portrait says you remember too. If it's a gift, tell us in Etsy Messages and we'll word our messages to fit.
 
 HOW IT'S MADE
 We create the portrait and the video with AI tools from your photo, and a person reviews every detail before sending.
+The dog in our example images, including the "before" photo, was also created with AI tools. It is not a customer's pet.
 
 This is a digital item. No physical item will be shipped. The frame in the photos is not included.
 
@@ -151,7 +153,7 @@ Custom options (questions for the buyer), in this order:
 Tags:
 pet memorial art, dog memorial gift, cat memorial gift, pet loss gift, pet sympathy gift, rainbow bridge gift, custom pet portrait, animated portrait, living portrait, pet memorial video, dog loss gift, printable memorial, pet keepsake
 
-Price: 149 (ILS). Quantity: 999.
+Price: 149 (ILS). Quantity: 10.
 How it's made: I did / A finished product / With an AI generator.
 Renewal: Automatic. Save as draft.
 
