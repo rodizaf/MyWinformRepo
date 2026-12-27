@@ -1,0 +1,624 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.zb{direction:rtl;text-align:right;font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:var(--cds-gap-xl);max-width:1120px;margin-inline:auto}
+.zb-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.25;margin:0 0 var(--cds-gap-sm)}
+.zb h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-sm);line-height:1.35}
+.zb h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-md) 0 var(--cds-gap-sm);color:var(--color-fg-muted)}
+.zb p{margin:0 0 var(--cds-gap-sm);line-height:1.65}
+.zb-lede{font-size:var(--cds-font-size-body);max-width:68ch}
+.zb-note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.55}
+.zb-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.zb-lesson{border-inline-start:4px solid var(--color-warn)}
+.zb-big{font-family:var(--font-anthropic-serif);font-weight:400;font-variant-numeric:tabular-nums}
+.zb-head{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center;justify-content:space-between;margin-bottom:var(--cds-gap-sm)}
+.zb-head h2{margin:0}
+.zb-scroll{overflow-x:auto}
+.zb-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:var(--cds-font-size-body)}
+.zb-table th,.zb-table td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--color-border-line);vertical-align:top;line-height:1.5}
+.zb-table th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);white-space:nowrap;vertical-align:bottom}
+.zb-heat td{vertical-align:middle}
+.zb-heat td.zb-s,.zb-heat th.zb-s{text-align:center;min-width:46px}
+.zb-heat td.zb-s{font-weight:var(--cds-font-weight-medium);border-bottom:2px solid var(--color-panel)}
+.zb-heat td.zb-name{white-space:nowrap;font-weight:var(--cds-font-weight-medium)}
+.zb-heat td.zb-total{white-space:nowrap;font-weight:var(--cds-font-weight-medium)}
+.zb-heat tr.zb-top td.zb-name{color:var(--color-fg)}
+.zb-bar{display:inline-block;height:8px;border-radius:4px;vertical-align:middle;margin-inline-start:8px}
+.zb-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center;margin-top:var(--cds-gap-sm)}
+.zb-sw{display:inline-flex;align-items:center;justify-content:center;width:26px;height:20px;border-radius:4px;font-size:var(--cds-font-size-caption);border:1px solid var(--color-border-line)}
+.zb-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:var(--cds-gap-md)}
+.zb-fact{background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md);display:flex;flex-direction:column;gap:4px;min-height:110px}
+.zb-fact-v{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1.2}
+.zb-fact-u{font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-body);color:var(--color-fg-muted);margin-inline-start:4px}
+.zb-fact-l{font-size:var(--cds-font-size-caption);line-height:1.45}
+.zb-fact-s{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:auto}
+.zb a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.zb-chart{position:relative;min-height:360px}
+.zb-chart svg{display:block;overflow:visible}
+.zb-chart .zb-axis text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.zb-chart .zb-axis path,.zb-chart .zb-axis line{stroke:var(--cds-chart-axis)}
+.zb-chart .zb-grid line{stroke:var(--cds-chart-grid)}
+.zb-chart .zb-lab{font-size:12px;fill:var(--color-fg)}
+.zb-chart .zb-val{font-size:11px;fill:var(--cds-text-secondary);font-variant-numeric:tabular-nums}
+.zb-chart .zb-row.zb-dim{opacity:.35}
+.zb-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 10px;font-size:var(--cds-font-size-caption);line-height:1.5;white-space:nowrap;direction:rtl;z-index:2}
+.zb-tip b{display:block;color:var(--color-fg)}
+.zb-tip span{color:var(--cds-text-secondary)}
+.zb-cards{display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
+.zb-biz{background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius)}
+.zb-biz>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm) var(--cds-gap-md);align-items:center;padding:var(--cds-pad-md)}
+.zb-biz>summary::-webkit-details-marker{display:none}
+.zb-biz>summary:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px;border-radius:var(--cds-radius)}
+.zb-rank{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:30px;border-radius:15px;background:var(--color-panel);border:1px solid var(--color-border-line);font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
+.zb-bt{display:flex;flex-direction:column;flex:1 1 220px;min-width:0}
+.zb-bname{font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-body)}
+.zb-btag{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.zb-chips{display:flex;flex-wrap:wrap;gap:6px}
+.zb-chip{font-size:var(--cds-font-size-caption);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:999px;padding:2px 10px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.zb-open{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.zb-biz[open] .zb-open-closed,.zb-biz:not([open]) .zb-open-opened{display:none}
+.zb-dl{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:8px var(--cds-gap-md);margin:0;padding:0 var(--cds-pad-md) var(--cds-pad-md);border-top:1px solid var(--color-border-line);padding-top:var(--cds-pad-md)}
+.zb-dl dt{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);padding-top:2px}
+.zb-dl dd{margin:0;line-height:1.6;font-variant-numeric:tabular-nums}
+.zb-dl dd.zb-key{font-weight:var(--cds-font-weight-medium)}
+.zb-links{margin:0;padding-inline-start:18px}
+.zb-links li{margin-bottom:2px}
+@media (max-width:560px){.zb-dl{grid-template-columns:1fr}.zb-dl dt{padding-top:6px}}
+.zb-reco ol{margin:0 0 var(--cds-gap-sm);padding-inline-start:22px;line-height:1.65}
+.zb-reco li{margin-bottom:6px}
+.zb-rule{background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md);margin-top:var(--cds-gap-md)}
+.zb-rule ul{margin:6px 0 0;padding-inline-start:20px;line-height:1.65}
+.zb-plan td:first-child{white-space:nowrap;font-weight:var(--cds-font-weight-medium)}
+.zb-foot summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.zb-foot ul{line-height:1.65;padding-inline-start:20px}
+@media print{.zb-biz>summary{break-inside:avoid}.zb-chart{min-height:0}}
+</style>
+
+<div class="zb" dir="rtl" lang="he" data-read>
+  <header id="top">
+    <h1 class="zb-title">10 עסקים קטנים שאפשר לבנות כמעט כולם עם AI</h1>
+    <p class="zb-lede">בראש הלוח: <b data-draw="byrank" data-rank="1" data-key="name" data-source="businesses" data-field="name" data-where="rank=1" class="dash-skeleton">—</b>, עם <b data-draw="byrank" data-rank="1" data-key="total" data-source="businesses" data-field="total" data-where="rank=1" class="dash-skeleton">—</b> נקודות מתוך 35. הוא הזול ביותר לבדיקה והמהיר ביותר למכירה ראשונה. אחריו, בתיקו: <span data-draw="runners" data-source="businesses" data-field="name" class="dash-skeleton">—</span>. במקום האחרון: <b data-draw="byrank" data-rank="10" data-key="name" data-source="businesses" data-field="name" data-where="rank=10" class="dash-skeleton">—</b>.</p>
+    <p class="zb-note">המחקר בוצע בסוף דצמבר 2026, בישראל ובחו״ל. מחירים, עלויות ונתוני שוק מגיעים ממקורות. הציונים, עלות הלקוח וההכנסות הן הערכות, לא תוצאות מדודות. הדולר חושב לפי ₪3.30.</p>
+  </header>
+
+  <section id="lesson" class="zb-card zb-lesson" data-embeddable>
+    <h2>למה זכרון חי לא הביא אף פנייה</h2>
+    <p>דף פייסבוק קטן מגיע בחציון ל-<b class="zb-big dash-skeleton" data-draw="fact" data-fact="reach_small" data-source="facts" data-field="value" data-where="id=reach_small">—</b> אנשים לפוסט, ודף ממוצע מגיע ל-<b class="zb-big dash-skeleton" data-draw="fact" data-fact="reach_pct" data-source="facts" data-field="value" data-where="id=reach_pct">—</b>% מהעוקבים שלו. שלושה שבועות של פוסטים בדף חדש, בלי פרסום ובלי פנייה ישירה לאנשים, לא יכלו להביא פניות. הבעיה הייתה ההפצה, לא המוצר.</p>
+    <p>לכן כל עסק בלוח נבחן לפי שאלה אחת: מי כבר מחזיק את הלקוחות שלו במקום אחד? לכל אחד צריכים להיות לפחות שניים מארבעה ערוצים שעובדים מהיום הראשון: קשרים אישיים ופנייה ישירה, שותפים שפוגשים את הלקוחות, שוק עם קונים קיימים כמו Etsy, וניסוי ממומן קטן עם כלל עצירה.</p>
+  </section>
+
+  <section id="ranking" class="zb-card" data-embeddable>
+    <h2>הדירוג: שבעה קריטריונים, ציון 1 עד 5 בכל אחד</h2>
+    <p class="zb-note">5 הוא הכי טוב בכל עמודה. בתחרות, 5 פירושו הכי מעט מתחרים. במהירות, 5 פירושו מכירה ראשונה תוך שלושה שבועות. בתיקו הכריעה המהירות, ואחריה העלות.</p>
+    <div class="zb-scroll">
+      <table class="zb-table zb-heat" data-source="businesses" data-row-key="id">
+        <thead>
+          <tr>
+            <th data-field="rank">#</th>
+            <th data-field="name">עסק</th>
+            <th class="zb-s" data-field="demand">ביקוש</th>
+            <th class="zb-s" data-field="emotion">רגש</th>
+            <th class="zb-s" data-field="ease">קלות תפעול</th>
+            <th class="zb-s" data-field="cost">עלות נמוכה</th>
+            <th class="zb-s" data-field="competition">מעט תחרות</th>
+            <th class="zb-s" data-field="speed">מהירות למכירה</th>
+            <th class="zb-s" data-field="abroad">מכירה לחו״ל</th>
+            <th data-field="total">סה״כ מתוך 35</th>
+          </tr>
+        </thead>
+        <tbody data-draw="heat"></tbody>
+      </table>
+    </div>
+    <div class="zb-legend zb-note" aria-hidden="true">
+      <span>מקרא:</span>
+      <span class="zb-sw" data-draw="swatch" data-v="1">1</span>
+      <span class="zb-sw" data-draw="swatch" data-v="2">2</span>
+      <span class="zb-sw" data-draw="swatch" data-v="3">3</span>
+      <span class="zb-sw" data-draw="swatch" data-v="4">4</span>
+      <span class="zb-sw" data-draw="swatch" data-v="5">5</span>
+    </div>
+  </section>
+
+  <section id="numbers" class="zb-card" data-embeddable>
+    <div class="zb-head">
+      <h2>כמה זה עולה, כמה זמן לוקח וכמה זה יכול להכניס</h2>
+      <select class="dash-select" id="zb-metric" aria-label="מה להציג בגרף">
+        <option value="startup" selected>עלות הקמה (₪)</option>
+        <option value="monthly">עלות חודשית קבועה (₪)</option>
+        <option value="first">זמן עד מכירה ראשונה (שבועות)</option>
+        <option value="rev3">הכנסה חודשית בחודש 3 (הערכה, ₪)</option>
+        <option value="rev6">הכנסה חודשית בחודש 6 (הערכה, ₪)</option>
+        <option value="rev12">הכנסה חודשית בחודש 12 (הערכה, ₪)</option>
+      </select>
+    </div>
+    <p class="zb-note">כל פס מראה טווח, מההערכה הנמוכה לגבוהה. העסקים מסודרים לפי הדירוג. ההכנסות הן מחיר כפול מספר הזמנות סביר, בהנחה שמתחילים בינואר 2027.</p>
+    <div class="zb-chart dash-skeleton" data-draw="range" data-source="businesses" role="img" aria-label="טווחי עלות, זמן והכנסה לכל אחד מעשרת העסקים"></div>
+  </section>
+
+  <section id="cards" class="zb-card">
+    <h2>כל עסק בפירוט</h2>
+    <p class="zb-note">לחצו על עסק כדי לפתוח: מה המוצר, למי, איך מייצרים, כמה זה עולה לנו, איך מפרסמים, איך מוכרים, מתחרים, סיכונים ומקורות.</p>
+    <div class="zb-cards dash-skeleton" data-draw="cards" data-source="businesses links"></div>
+  </section>
+
+  <section id="facts" class="zb-card" data-embeddable>
+    <h2>המספרים שמאחורי הלוח</h2>
+    <h3>פרסום</h3>
+    <div class="zb-facts dash-skeleton" data-draw="facts" data-group="ads" data-source="facts"></div>
+    <h3>גודל השווקים</h3>
+    <div class="zb-facts dash-skeleton" data-draw="facts" data-group="markets" data-source="facts"></div>
+    <h3>תחרות</h3>
+    <div class="zb-facts dash-skeleton" data-draw="facts" data-group="competition" data-source="facts"></div>
+    <h3>מס</h3>
+    <div class="zb-facts dash-skeleton" data-draw="facts" data-group="tax" data-source="facts"></div>
+  </section>
+
+  <section id="payments" class="zb-card" data-embeddable>
+    <h2>איך גובים כסף, בישראל ובחו״ל</h2>
+    <p class="zb-note">Stripe לא זמין לעסקים ישראליים, ולכן לכל שוק צריך כלי אחר. פתיחת עוסק פטור חינמית ונעשית באפליקציה של רשות המסים.</p>
+    <div class="zb-scroll">
+      <table class="zb-table" data-source="payments" data-row-key="provider">
+        <thead>
+          <tr>
+            <th data-field="provider">כלי</th>
+            <th data-field="who">למי מתאים</th>
+            <th data-field="fee">עמלה</th>
+            <th data-field="note">הערה</th>
+            <th>מקור</th>
+          </tr>
+        </thead>
+        <tbody data-draw="payments"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="plan" class="zb-card zb-reco" data-embeddable>
+    <h2>ההמלצה: להתחיל בשיר האישי, עם שתי חלופות מוכנות</h2>
+    <ol>
+      <li><b>שיר אישי עם קליפ.</b> העסק היחיד שאפשר לבדוק עד הסוף בשבועיים ובפחות מ-₪2,000. הוא משתמש בהנפשת התמונות שכבר בנינו לזכרון חי, ויש לו שוק בישראל ודרך מיידית לחו״ל דרך Etsy ו-Fiverr. כדי לא להיגרר למלחמת מחירים מוכרים חבילת פרימיום עם קליפ, דרך שותפים מעולם האירועים.</li>
+      <li><b>עברית לבית הספר לילדי עולים.</b> החלופה אם מעדיפים לפתור בעיה ברורה ולא למכור מתנה. הכאב של ההורים מתועד, המתחרים כלליים, ואחרי הבנייה הראשונה כמעט אין עבודה בכל מכירה.</li>
+      <li><b>דיוקן זיכרון לחיות מחמד ב-Etsy.</b> הדרך הישירה ביותר לשוק האמריקאי בלי לבנות קהל, עם רגש חזק מאוד ושימוש חוזר בהנפשת תמונות.</li>
+    </ol>
+    <h3>14 הימים הראשונים של השיר האישי</h3>
+    <div class="zb-scroll">
+      <table class="zb-table zb-plan" data-source="plan" data-row-key="step">
+        <thead>
+          <tr>
+            <th data-field="days">ימים</th>
+            <th data-field="what">מה עושים</th>
+            <th data-field="target">יעד מדיד</th>
+            <th data-field="cost">עלות</th>
+          </tr>
+        </thead>
+        <tbody data-draw="plan"></tbody>
+      </table>
+    </div>
+    <div class="zb-rule">
+      <b>הכלל ביום 14</b>
+      <ul>
+        <li>5 הזמנות בתשלום או יותר, ושותף פעיל אחד: ממשיכים, מעלים למחיר מלא, ומגדילים פרסום רק אם רכישה עולה פחות מ-₪150.</li>
+        <li>1 עד 4 הזמנות: משנים דבר אחד (מחיר, מסר או קהל) וחוזרים על 14 יום.</li>
+        <li>אפס הזמנות אחרי ארבעת הערוצים: זה נתון, לא כישלון. עוברים לעברית לילדי עולים, עם אותם כלים ואותו כלל.</li>
+      </ul>
+      <p class="zb-note" style="margin-top:8px">כל התוכנית דורשת כ-20-30 שעות שלך בשבועיים, כשעתיים ביום. אם מתחילים בתחילת ינואר, היא נגמרת כשלושה שבועות לפני יום המשפחה ויום האהבה בפברואר, ולפני עונת בר המצווה והחתונות של האביב.</p>
+    </div>
+  </section>
+
+  <details class="zb-foot zb-card" id="method">
+    <summary>איך נבנה הלוח ומה עוד לא בדוק</summary>
+    <ul>
+      <li>שישה תחומי מחקר נבדקו במקביל: ספרי ילדים, לימוד שפות, YouTube ושירים, מורשת וזיכרון, מוצרים דיגיטליים, ועלויות שיווק ומס. הדוח המלא מכיל 191 קישורי מקור.</li>
+      <li>נפסלו מראש: בניית אתרים ושיווק לעסקים מקומיים (צפוף, לפי בקשתך), אנגלית מדוברת למבוגרים (ChatGPT ו-Meta AI עושים את זה בזול או בחינם), חומרים למורים ב-TPT (האתר אוסר תוכן AI מאוקטובר 2026), ודפי הדפסה לחגים ולהורים (שוק קטן או צפוף).</li>
+      <li>הציונים הם שיקול דעת על בסיס המקורות, לא נוסחה. הכנסות ועלות לקוח הן הערכות: לא נמצאו נתוני המרה מפורסמים לאף אחד מהמודלים בישראל.</li>
+      <li>לא אומתו: מחיר הדפסה של עותק בודד בבית דפוס בישראל (ספר ילדים, ספר מחזור), עלות לקוח ממומן בישראל, ואיכות ההקראה בעברית של ElevenLabs.</li>
+      <li>חלק מהמחירים מגיעים מבלוגים של ספקים או מתקצירי חיפוש, ולא מקריאה מלאה של המקור.</li>
+    </ul>
+  </details>
+</div>
+
+<template id="zb-biz-tpl">
+  <details class="zb-biz">
+    <summary>
+      <span class="zb-rank" data-f="rank"></span>
+      <span class="zb-bt"><span class="zb-bname" data-f="name"></span><span class="zb-btag" data-f="tagline"></span></span>
+      <span class="zb-chips">
+        <span class="zb-chip">ציון <b data-f="total"></b> מתוך 35</span>
+        <span class="zb-chip">מכירה ראשונה: <span data-f="first_sale"></span></span>
+        <span class="zb-chip" data-f="where"></span>
+      </span>
+      <span class="zb-open"><span class="zb-open-closed">פתיחה</span><span class="zb-open-opened">סגירה</span></span>
+    </summary>
+    <dl class="zb-dl">
+      <dt>המוצר</dt><dd data-f="product"></dd>
+      <dt>הבעיה והרגש</dt><dd data-f="problem"></dd>
+      <dt>קהל יעד ומספרים</dt><dd data-f="audience"></dd>
+      <dt>איך מייצרים</dt><dd data-f="production"></dd>
+      <dt>הזמן שלך לכל הזמנה</dt><dd data-f="minutes"></dd>
+      <dt>עלות הקמה</dt><dd class="zb-key" data-f="startup"></dd>
+      <dt>עלות חודשית</dt><dd class="zb-key" data-f="monthly"></dd>
+      <dt>מחיר ללקוח</dt><dd class="zb-key" data-f="price"></dd>
+      <dt>עלות ליחידה</dt><dd data-f="unit_cost"></dd>
+      <dt>רווח גולמי לפני פרסום</dt><dd data-f="margin"></dd>
+      <dt>איך מפרסמים</dt><dd data-f="marketing"></dd>
+      <dt>עלות להשגת לקוח</dt><dd data-f="cac"></dd>
+      <dt>איך מתבצעת המכירה</dt><dd data-f="sale"></dd>
+      <dt>מתחרים</dt><dd data-f="competitors"></dd>
+      <dt>סיכונים וכללים</dt><dd data-f="risks"></dd>
+      <dt>זמן עד מכירה ראשונה</dt><dd data-f="first_sale"></dd>
+      <dt>שעות שלך בשבוע</dt><dd data-f="hours"></dd>
+      <dt>הכנסה חודשית (הערכה)</dt><dd>חודש 3: ₪<span data-f="rev3_min" data-num></span>-<span data-f="rev3_max" data-num></span>. חודש 6: ₪<span data-f="rev6_min" data-num></span>-<span data-f="rev6_max" data-num></span>. חודש 12: ₪<span data-f="rev12_min" data-num></span>-<span data-f="rev12_max" data-num></span>.</dd>
+      <dt>איך זה עוקף את מה שקרה בזכרון חי</dt><dd data-f="trap"></dd>
+      <dt>מקורות</dt><dd><ul class="zb-links" data-links></ul></dd>
+    </dl>
+  </details>
+</template>
+
+<script>
+(function () {
+  var fmt = d3.format(',');
+  window.zbFmt = function (v) {
+    var n = +v;
+    if (!isFinite(n)) return String(v);
+    return Number.isInteger(n) ? fmt(n) : String(n);
+  };
+  window.zbHeat = function (v) {
+    var p = [0, 10, 22, 36, 54, 74][+v] || 0;
+    return 'color-mix(in srgb, ' + dash.colors[0] + ' ' + p + '%, transparent)';
+  };
+  window.zbDone = function (el, st) {
+    if (st !== 'loading') el.classList.remove('dash-skeleton');
+  };
+  window.zbFail = function (el, st) {
+    var msg = st === 'error' ? 'הנתונים לא נטענו.' : '—';
+    var p = document.createElement('p');
+    p.className = 'zb-note';
+    p.textContent = msg;
+    el.replaceChildren(p);
+  };
+  window.zbSafeUrl = function (u) {
+    u = String(u || '');
+    return /^https?:\/\//i.test(u) ? u : null;
+  };
+
+  var sel = document.getElementById('zb-metric');
+  if (sel) {
+    sel.addEventListener('change', function () { dash.draw('range'); });
+  }
+
+  var closedBefore = [];
+  window.addEventListener('beforeprint', function () {
+    closedBefore = [];
+    document.querySelectorAll('.zb details').forEach(function (d) {
+      if (!d.open) { closedBefore.push(d); d.open = true; }
+    });
+  });
+  window.addEventListener('afterprint', function () {
+    closedBefore.forEach(function (d) { d.open = false; });
+    closedBefore = [];
+  });
+})();
+</script>
+
+<script>
+dash.draw('byrank', function (el) {
+  var d = dash.data('businesses');
+  zbDone(el, d.status);
+  if (d.status !== 'ok') { el.textContent = '—'; return; }
+  var r = +el.getAttribute('data-rank');
+  var k = el.getAttribute('data-key');
+  var row = d.data.find(function (x) { return +x.rank === r; });
+  el.textContent = row ? String(row[k]) : '—';
+});
+
+dash.draw('runners', function (el) {
+  var d = dash.data('businesses');
+  zbDone(el, d.status);
+  if (d.status !== 'ok') { el.textContent = '—'; return; }
+  var rows = d.data.slice().sort(function (a, b) { return a.rank - b.rank; });
+  if (rows.length < 2) { el.textContent = '—'; return; }
+  var t = +rows[1].total;
+  var names = rows.filter(function (x) { return +x.rank > 1 && +x.total === t; }).map(function (x) { return x.name; });
+  var txt = names.length > 1 ? names.slice(0, -1).join(', ') + ' ו' + names[names.length - 1] : names.join('');
+  el.textContent = txt + ' (' + t + ' נקודות כל אחד)';
+});
+
+dash.draw('fact', function (el) {
+  var d = dash.data('facts');
+  zbDone(el, d.status);
+  if (d.status !== 'ok') { el.textContent = '—'; return; }
+  var id = el.getAttribute('data-fact');
+  var row = d.data.find(function (x) { return x.id === id; });
+  el.textContent = row ? zbFmt(row.value) : '—';
+});
+
+dash.draw('swatch', function (el) {
+  el.style.backgroundColor = zbHeat(el.getAttribute('data-v'));
+});
+
+dash.draw('heat', function (tb) {
+  var d = dash.data('businesses');
+  var cols = ['demand', 'emotion', 'ease', 'cost', 'competition', 'speed', 'abroad'];
+  if (d.status !== 'ok') {
+    var tr0 = document.createElement('tr');
+    var td0 = document.createElement('td');
+    td0.colSpan = 10;
+    td0.className = 'zb-note';
+    td0.textContent = d.status === 'error' ? 'הנתונים לא נטענו.' : '—';
+    tr0.appendChild(td0);
+    tb.replaceChildren(tr0);
+    return;
+  }
+  var rows = d.data.slice().sort(function (a, b) { return a.rank - b.rank; });
+  var trs = rows.map(function (r) {
+    var tr = document.createElement('tr');
+    tr.setAttribute('data-key', encodeURIComponent(r.id));
+    if (+r.rank <= 3) tr.className = 'zb-top';
+    var c1 = document.createElement('td'); c1.textContent = String(r.rank); tr.appendChild(c1);
+    var c2 = document.createElement('td'); c2.className = 'zb-name'; c2.textContent = r.name; tr.appendChild(c2);
+    cols.forEach(function (c) {
+      var td = document.createElement('td');
+      td.className = 'zb-s';
+      td.textContent = String(r[c]);
+      td.style.backgroundColor = zbHeat(r[c]);
+      tr.appendChild(td);
+    });
+    var tt = document.createElement('td');
+    tt.className = 'zb-total';
+    tt.appendChild(document.createTextNode(String(r.total)));
+    var bar = document.createElement('span');
+    bar.className = 'zb-bar';
+    bar.style.width = Math.round((+r.total / 35) * 90) + 'px';
+    bar.style.backgroundColor = dash.colors[0];
+    tt.appendChild(bar);
+    tr.appendChild(tt);
+    return tr;
+  });
+  tb.replaceChildren.apply(tb, trs);
+});
+
+(function () {
+  var M = {
+    startup: {lo: 'startup_min', hi: 'startup_max', unit: '₪', label: 'עלות הקמה'},
+    monthly: {lo: 'monthly_min', hi: 'monthly_max', unit: '₪', label: 'עלות חודשית'},
+    first: {lo: 'first_min_w', hi: 'first_max_w', unit: 'שבועות', label: 'זמן עד מכירה ראשונה'},
+    rev3: {lo: 'rev3_min', hi: 'rev3_max', unit: '₪', label: 'הכנסה חודשית בחודש 3 (הערכה)'},
+    rev6: {lo: 'rev6_min', hi: 'rev6_max', unit: '₪', label: 'הכנסה חודשית בחודש 6 (הערכה)'},
+    rev12: {lo: 'rev12_min', hi: 'rev12_max', unit: '₪', label: 'הכנסה חודשית בחודש 12 (הערכה)'}
+  };
+  function rangeText(m, lo, hi) {
+    var a = zbFmt(lo), b = zbFmt(hi);
+    var core = lo === hi ? a : a + '-' + b;
+    return m.unit === '₪' ? '₪' + core : core + ' ' + m.unit;
+  }
+  dash.draw('range', function (el) {
+    var d = dash.data('businesses');
+    zbDone(el, d.status);
+    if (d.status !== 'ok') { zbFail(el, d.status); return; }
+    var sel = document.getElementById('zb-metric');
+    var key = sel && M[sel.value] ? sel.value : 'startup';
+    var m = M[key];
+    var rows = d.data.slice().sort(function (a, b) { return a.rank - b.rank; });
+    var W = Math.max(280, el.clientWidth || 600);
+    var rowH = 34, top = 6, axisH = 28;
+    var H = top + rows.length * rowH + axisH;
+
+    el.replaceChildren();
+    var svg = d3.select(el).append('svg')
+      .attr('width', W).attr('height', H)
+      .attr('role', 'img')
+      .attr('aria-label', m.label + ' לכל אחד מעשרת העסקים, כטווח מהערכה נמוכה לגבוהה')
+      .style('direction', 'ltr');
+
+    var probe = svg.append('g');
+    var nameW = 0, valW = 0;
+    rows.forEach(function (r) {
+      var t1 = probe.append('text').attr('class', 'zb-lab').text(r.short);
+      nameW = Math.max(nameW, t1.node().getComputedTextLength());
+      var t2 = probe.append('text').attr('class', 'zb-val').text(rangeText(m, +r[m.lo], +r[m.hi]));
+      valW = Math.max(valW, t2.node().getComputedTextLength());
+    });
+    probe.remove();
+    nameW = Math.min(nameW + 14, W * 0.42);
+    var left = valW + 12;
+    var maxV = d3.max(rows, function (r) { return +r[m.hi]; }) || 1;
+    var x = d3.scaleLinear().domain([0, maxV]).nice().range([W - nameW, left]);
+    var plotW = (W - nameW) - left;
+    var ticks = Math.max(2, Math.min(6, Math.floor(plotW / 70)));
+
+    var grid = svg.append('g').attr('class', 'zb-grid');
+    grid.selectAll('line').data(x.ticks(ticks)).join('line')
+      .attr('x1', function (v) { return x(v); }).attr('x2', function (v) { return x(v); })
+      .attr('y1', top).attr('y2', top + rows.length * rowH);
+
+    var axis = svg.append('g').attr('class', 'zb-axis')
+      .attr('transform', 'translate(0,' + (top + rows.length * rowH) + ')')
+      .call(d3.axisBottom(x).ticks(ticks).tickFormat(function (v) { return zbFmt(v); }));
+    axis.selectAll('text').attr('font-family', null).attr('font-size', null);
+
+    var tip = document.createElement('div');
+    tip.className = 'zb-tip';
+    tip.hidden = true;
+    var tipB = document.createElement('b');
+    var tipS = document.createElement('span');
+    tip.appendChild(tipB); tip.appendChild(tipS);
+    el.appendChild(tip);
+
+    var g = svg.selectAll('g.zb-row').data(rows).join('g')
+      .attr('class', 'zb-row')
+      .attr('transform', function (r, i) { return 'translate(0,' + (top + i * rowH) + ')'; });
+
+    g.append('text').attr('class', 'zb-lab')
+      .attr('x', W - 4).attr('y', rowH / 2).attr('dy', '0.35em').attr('text-anchor', 'end')
+      .text(function (r) { return r.short; });
+
+    g.append('rect')
+      .attr('x', function (r) { return x(+r[m.hi]); })
+      .attr('y', rowH / 2 - 7).attr('height', 14).attr('rx', 4)
+      .attr('width', function (r) { return Math.max(4, x(+r[m.lo]) - x(+r[m.hi])); })
+      .style('fill', dash.colors[0]);
+
+    g.append('text').attr('class', 'zb-val')
+      .attr('x', function (r) { return x(+r[m.hi]) - 6; })
+      .attr('y', rowH / 2).attr('dy', '0.35em').attr('text-anchor', 'end')
+      .text(function (r) { return rangeText(m, +r[m.lo], +r[m.hi]); });
+
+    g.append('rect')
+      .attr('x', 0).attr('y', 0).attr('width', W).attr('height', rowH)
+      .style('fill', 'transparent')
+      .on('pointerenter pointermove', function (ev, r) {
+        g.classed('zb-dim', function (o) { return o !== r; });
+        tipB.textContent = r.name;
+        tipS.textContent = m.label + ': ' + rangeText(m, +r[m.lo], +r[m.hi]);
+        tip.hidden = false;
+        var box = el.getBoundingClientRect();
+        var px = ev.clientX - box.left, py = ev.clientY - box.top;
+        var tw = tip.offsetWidth;
+        var lx = Math.min(Math.max(4, px - tw / 2), box.width - tw - 4);
+        tip.style.left = lx + 'px';
+        tip.style.top = Math.max(0, py - tip.offsetHeight - 12) + 'px';
+      })
+      .on('pointerleave', function () {
+        g.classed('zb-dim', false);
+        tip.hidden = true;
+      });
+  });
+})();
+
+dash.draw('cards', {
+  mount: function (el) { return {sig: null}; },
+  update: function (el, made) {
+    var d = dash.data('businesses');
+    var l = dash.data('links');
+    zbDone(el, d.status);
+    if (d.status !== 'ok') { made.sig = null; zbFail(el, d.status); return; }
+    var sig = JSON.stringify(d.data) + '|' + l.status + '|' + (l.status === 'ok' ? l.data.length : 0);
+    if (made.sig === sig && el.children.length) return;
+    var openIds = {};
+    el.querySelectorAll('details.zb-biz[open]').forEach(function (x) { openIds[x.getAttribute('data-id')] = true; });
+    made.sig = sig;
+    var tpl = document.getElementById('zb-biz-tpl');
+    var rows = d.data.slice().sort(function (a, b) { return a.rank - b.rank; });
+    var links = l.status === 'ok' ? l.data : [];
+    var out = rows.map(function (r) {
+      var node = tpl ? tpl.content.firstElementChild.cloneNode(true) : document.createElement('details');
+      node.setAttribute('data-id', r.id);
+      node.id = 'biz-' + r.id;
+      if (openIds[r.id]) node.open = true;
+      node.querySelectorAll('[data-f]').forEach(function (f) {
+        var k = f.getAttribute('data-f');
+        var v = r[k];
+        f.textContent = v == null ? '' : (f.hasAttribute('data-num') ? zbFmt(v) : String(v));
+        f.setAttribute('data-source', 'businesses');
+        f.setAttribute('data-field', k);
+        f.setAttribute('data-where', 'id=' + encodeURIComponent(r.id));
+      });
+      node.querySelectorAll('[data-links]').forEach(function (ul) {
+        ul.setAttribute('data-source', 'links');
+        var mine = links.filter(function (x) { return x.business_id === r.id; });
+        var lis = mine.map(function (x) {
+          var li = document.createElement('li');
+          var u = zbSafeUrl(x.url);
+          if (u) {
+            var a = document.createElement('a');
+            a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer';
+            a.textContent = x.name;
+            li.appendChild(a);
+          } else {
+            li.textContent = x.name;
+          }
+          return li;
+        });
+        if (!lis.length) {
+          var li0 = document.createElement('li');
+          li0.textContent = l.status === 'error' ? 'המקורות לא נטענו.' : 'ראו בדוח המלא.';
+          lis = [li0];
+        }
+        ul.replaceChildren.apply(ul, lis);
+      });
+      return node;
+    });
+    el.replaceChildren.apply(el, out);
+  }
+});
+
+dash.draw('facts', function (el) {
+  var d = dash.data('facts');
+  zbDone(el, d.status);
+  if (d.status !== 'ok') { zbFail(el, d.status); return; }
+  var grp = el.getAttribute('data-group');
+  var rows = d.data.filter(function (x) { return x.group === grp; });
+  var tiles = rows.map(function (r) {
+    var t = document.createElement('div');
+    t.className = 'zb-fact';
+    var v = document.createElement('div');
+    v.className = 'zb-fact-v';
+    var num = document.createElement('span');
+    num.textContent = zbFmt(r.value);
+    num.setAttribute('data-source', 'facts');
+    num.setAttribute('data-field', 'value');
+    num.setAttribute('data-where', 'id=' + encodeURIComponent(r.id));
+    v.appendChild(num);
+    var u = document.createElement('span');
+    u.className = 'zb-fact-u';
+    u.textContent = r.unit || '';
+    v.appendChild(u);
+    var lab = document.createElement('div');
+    lab.className = 'zb-fact-l';
+    lab.textContent = r.label;
+    var s = document.createElement('div');
+    s.className = 'zb-fact-s';
+    var safe = zbSafeUrl(r.url);
+    if (safe) {
+      var a = document.createElement('a');
+      a.href = safe; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      a.textContent = r.source;
+      s.appendChild(a);
+    } else {
+      s.textContent = r.source || '';
+    }
+    t.appendChild(v); t.appendChild(lab); t.appendChild(s);
+    return t;
+  });
+  el.replaceChildren.apply(el, tiles);
+});
+
+function zbTableDraw(name, source, keyField, cols, linkCol) {
+  dash.draw(name, function (tb) {
+    var d = dash.data(source);
+    if (d.status !== 'ok') {
+      var tr0 = document.createElement('tr');
+      var td0 = document.createElement('td');
+      td0.colSpan = cols.length + (linkCol ? 1 : 0);
+      td0.className = 'zb-note';
+      td0.textContent = d.status === 'error' ? 'הנתונים לא נטענו.' : '—';
+      tr0.appendChild(td0);
+      tb.replaceChildren(tr0);
+      return;
+    }
+    var trs = d.data.map(function (r) {
+      var tr = document.createElement('tr');
+      tr.setAttribute('data-key', encodeURIComponent(String(r[keyField])));
+      cols.forEach(function (c) {
+        var td = document.createElement('td');
+        td.textContent = r[c] == null ? '' : String(r[c]);
+        tr.appendChild(td);
+      });
+      if (linkCol) {
+        var td = document.createElement('td');
+        var u = zbSafeUrl(r[linkCol]);
+        if (u) {
+          var a = document.createElement('a');
+          a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer';
+          a.textContent = 'מקור';
+          td.appendChild(a);
+        }
+        tr.appendChild(td);
+      }
+      return tr;
+    });
+    tb.replaceChildren.apply(tb, trs);
+  });
+}
+zbTableDraw('payments', 'payments', 'provider', ['provider', 'who', 'fee', 'note'], 'url');
+zbTableDraw('plan', 'plan', 'step', ['days', 'what', 'target', 'cost'], null);
+</script>
