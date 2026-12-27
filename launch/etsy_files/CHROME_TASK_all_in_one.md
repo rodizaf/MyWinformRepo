@@ -1,11 +1,14 @@
-You are helping me improve my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser. The files are in the folder "etsy_upload" inside my Downloads folder. It has three subfolders: "pet_update", "song" and "memorial".
+You are helping me improve my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser.
 
-Rules:
-- Work part by part: A, B, C. After each part, save and tell me in one line that it is done.
-- Do NOT publish the new listings. Save them as drafts. I will check and publish them myself.
-- Do not touch payments, billing, bank details, ads or account settings.
-- Paste texts exactly as written. If a field does not exist or a text is too long, tell me at the end.
-- If you cannot upload a file, stop and ask me to upload it.
+FILES
+The images and videos are attached to this chat, or they are in the folder "etsy_upload" inside my Downloads folder, in three subfolders: "pet_update" (4 files), "song" (7 files) and "memorial" (6 files). If a file is missing, do all the text fields first, save, and then ask me for that file by name.
+
+RULES
+- Work part by part, in this order: A, B, C, D. After each part, save it and tell me in one line that it is done.
+- Do NOT publish the new listings in parts B and C. Save them as drafts. I will check and publish them myself.
+- Do not touch payments, billing, bank details, ads, prices of the live listing, or account settings.
+- Paste texts exactly as written. If a field does not exist or a text is too long, continue without it and tell me at the end.
+- If Etsy asks about product safety (GPSR), leave it empty and tell me at the end. If it blocks saving the draft, stop and tell me.
 
 ==================================================
 PART A: UPDATE THE LIVE PET PORTRAIT LISTING
@@ -47,9 +50,6 @@ This is a digital file. Nothing is shipped. Please upload only photos you took o
 custom dog portrait, custom cat portrait, digital pet portrait, watercolor pet art, pet oil painting, pet line art, royal pet portrait, pet portrait gift, dog mom gift, dog dad gift, cat mom gift, pet lover gift, printable pet art
 
 Then fill the Attributes that fit (for example subject: animals; occasion: birthday or Valentine's Day), leave the rest empty, check that "This digital item is made to order" is still checked, and publish the changes to this listing. This is allowed because the listing is already live. Do not change the price.
-
-6. Shop story (Settings > Info & Appearance > Story): replace the second paragraph with:
-We use AI tools to create the artwork, the lyrics and the music from what you tell us. A person reviews every piece before it reaches you. Every order is personal and made just for you.
 
 ==================================================
 PART B: NEW DRAFT, CUSTOM SONG
@@ -120,7 +120,7 @@ Pet Memorial Portrait and Video From Photo, Digital Watercolor With Name, Pet Lo
 Description:
 A digital watercolor memorial portrait of your dog, cat or any pet, made from your photo, with a short video where the portrait gently comes alive.
 
-They were family. Send us a photo you love, and we'll paint them the way you remember: the eyes, the gray on the muzzle, the tilt of the head. It is made with AI tools and every detail is checked by a person.
+They were family. Send us a photo you love, and we'll make a portrait of them the way you remember: the eyes, the gray on the muzzle, the tilt of the head. It is made with AI tools and every detail is checked by a person.
 
 WHAT YOU GET
 - A high-resolution digital portrait, ready to print up to 16x20 inches
@@ -154,6 +154,20 @@ pet memorial art, dog memorial gift, cat memorial gift, pet loss gift, pet sympa
 Price: 149 (ILS). Quantity: 999.
 How it's made: I did / A finished product / With an AI generator.
 Renewal: Automatic. Save as draft.
+
+==================================================
+PART D: SHOP TEXTS AND FINAL CHECK
+==================================================
+1. Shop announcement: replace it with:
+Welcome to MomentKeepsakeCo! We turn your photos and stories into keepsakes: custom pet portraits and personalized songs. Every piece is made to order and delivered digitally. We create the artwork, lyrics and music with AI tools, and a person checks every piece before it is sent.
+
+2. Shop story (Settings > Info & Appearance > Story): keep the first paragraph and replace the second paragraph with:
+We use AI tools to create the artwork, the lyrics and the music from what you tell us. A person checks every piece before it reaches you. Every order is personal and made just for you.
+
+3. Open the public shop page (momentkeepsakeco.etsy.com) and check, without changing anything:
+- Does the location say Israel, and not United States?
+- Does the new shop icon (a big M with a music note) show?
+- Does the live listing show the new first photo, title and description?
 
 ==================================================
 WHEN DONE
