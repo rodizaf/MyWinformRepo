@@ -4,7 +4,7 @@ FILES
 The 23 corrected files are attached to this chat, or they are in the folder "etsy_fix" inside my Downloads folder. Every corrected file name ends with "_v2". Never use files without "_v2" in the name.
 
 RULES
-- Work in this order: part 1, part 2, part 3, part 4. After each part, save it and tell me in one line that it is done.
+- Work in this order: part 1, part 2, part 3, part 4, part 5. After each part, save it and tell me in one line that it is done.
 - Do NOT publish the two drafts. Save them as drafts only.
 - Do not touch prices, payments, billing, bank details, ads or account settings.
 - Upload the new photos first. Delete the old photos only after all the new ones are visible in the editor. If a file does not upload, keep the old photos and tell me.
@@ -126,7 +126,12 @@ This is a digital item. No physical item will be shipped. The frame in the photo
 5. Save as draft.
 
 ==================================================
-PART 4: LOOK ONLY, CHANGE NOTHING
+PART 4: ONE WORD IN THE SHOP TEXT
+==================================================
+In Shop Manager > Settings > Info & Appearance (or the About section of the shop), find the sentence that says "a song written just for the people you love". Change only the word "written" to "made", so it says "a song made just for the people you love". Save. If you cannot find it, tell me and go on.
+
+==================================================
+PART 5: LOOK ONLY, CHANGE NOTHING
 ==================================================
 1. Settings > Info & Appearance: does the Order Receipt Banner image load now?
 2. Settings > Info & Appearance: is there a place to add a shop video in the About section? What does the page say about length, size and sound?
@@ -135,4 +140,4 @@ PART 4: LOOK ONLY, CHANGE NOTHING
 ==================================================
 WHEN DONE
 ==================================================
-Give me a short list in Hebrew: what you changed, what did not work, and the answers from part 4.
+Give me a short list in Hebrew: what you changed, what did not work, and the answers from part 5.
