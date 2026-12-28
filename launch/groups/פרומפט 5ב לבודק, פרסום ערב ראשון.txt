@@ -18,7 +18,7 @@ SKIP ONE POST AND GO ON WITH THE OTHER
 If only one post is not possible, throw away its draft, write me one line with the reason, and do the other one. No waiting is needed after a post that did not go up.
 
 STEPS FOR EACH POST
-1. Open the link of the group. Check that it is the same group (a small difference in the name, such as a question mark, is fine) and that the page is a member. The page is not a member, the request is still waiting, or the page asked to join only today? Skip this post.
+1. Open the link of the group. Check that it is the same group (a small difference in the name, such as a question mark, is fine) and that the page is a member. The page is not a member, a request to join or to write is still waiting for an admin, or the page asked to join only today? Skip this post, and do not send a request again.
 2. Never twice. Skip this post if the group already has a post of "שיר לרגע", of any kind. Look in both places: search the group for the name, and open the list of the page's own content in the group (usually "Your content", in Hebrew התוכן שלך): published, waiting for approval, declined and removed. Comments do not count. If one of the two places does not open and the other shows no post, ask me: "האם כבר שלחנו פוסט לקבוצה הזאת?" and wait. To this question "לא" means go on, and "כן" means skip this post. If neither place opens, skip the post.
 3. Read the rules, the description and the pinned post again, now. Under each post I wrote the rule that we rely on. Skip the post if the rules changed and no longer allow it, allow it only on another day or in a special thread, ask for something that the post does not have, do not let pages publish, or forbid content made with AI.
 4. Open the box for a new post in the group itself. Choose an ordinary post. If the group offers only a form for selling an item, close it and skip. Paste the text exactly as written, with the empty lines. Do not translate, shorten or correct it, and do not use a writing tool of Facebook.
@@ -36,17 +36,17 @@ After a post went up or was sent for approval, let about 10 minutes pass before 
 POST A: with the video 02_reel_1_barmitzvah.mp4
 ============================================================
 GROUP: חתונות * בר/ת מצווה * חינות - הקבוצה הרשמית | facebook.com/groups/1499550833684335
-THE RULE: "חובה לצרף מספר טלפון לפוסט. * פרסום אחד ביומיים בלבד. * לא מפרסמים משהו שלא קשור לבר מצווה/בת מצווה." And also: "יש עדיפות לתוכן מקורי בקבוצה ולא שיתופים מדפים אחרים. אנחנו רוצים דף עם תוכן איכותי, טיפים ללקוחות, מבצעים בלעדיים ולא לוח מודעות." Our post has a phone number, a tip, and speaks only about bar and bat mitzvah. It is a new post with its own video, not a share from our page.
+THE RULE: "חובה לצרף מספר טלפון לפוסט. * פרסום אחד ביומיים בלבד. * לא מפרסמים משהו שלא קשור לבר מצווה/בת מצווה." And also: "יש עדיפות לתוכן מקורי בקבוצה ולא שיתופים מדפים אחרים. אנחנו רוצים דף עם תוכן איכותי, טיפים ללקוחות, מבצעים בלעדיים ולא לוח מודעות." Our post has a phone number, opens with two tips, and speaks only about bar and bat mitzvah. It is a new post with its own video, not a share from our page. The group also recommends a special offer for its members. That is advice and not a condition, so it is not a reason to skip.
 
 TEXT, between START and END, without these two words:
 START
-שני דברים שכדאי לבדוק לפני שבוחרים שיר לכניסה לאולם:
+שני דברים שכדאי לבדוק לפני שבוחרים שיר כניסה לבר או לבת מצווה:
 
 כמה זמן לוקח ללכת מהדלת עד הרחבה. אם זו חצי דקה, בקשו מהתקליטן להתחיל מהפזמון.
 
-ומה עונים שלושה אנשים במשפחה, כל אחד לבד, על השאלה "מה הכי מזכיר לכם את הילד או הילדה?". תשובה שחוזרת פעמיים שייכת לפזמון.
+ומה עונים שלושה אנשים במשפחה, כל אחד לבד, כששואלים אותם מה הכי מזכיר להם את הילד או את הילדה. אם תשובה אחת חוזרת, חפשו שיר שמדבר על זה.
 
-רוצים שיר שנכתב מהתשובות האלה? שלחו לי אותן בוואטסאפ, 055-281-2632, ואכין מהן שיר לבר או בת מצווה. עשרת הלקוחות הראשונים מקבלים קודם בית ופזמון בכתב, ומשלמים 199 ש"ח רק אם אהבו. אחריהם המחיר יהיה 249.
+רוצים שיר שנכתב מהתשובות האלה? שלחו לי אותן בוואטסאפ, 055-281-2632, ואכין מהן שיר אישי. עשרת הלקוחות הראשונים מקבלים קודם בית ופזמון בכתב, ומשלמים 199 ש"ח רק אם אהבו. אחריהם המחיר יהיה 249.
 
 השיר נוצר בעזרת AI, ואני עורך את המילים. את איתי מהסרטון ואת הסיפור שלו המצאתי.
 END
