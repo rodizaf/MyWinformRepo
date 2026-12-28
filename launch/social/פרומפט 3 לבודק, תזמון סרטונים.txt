@@ -21,7 +21,8 @@ RULES
 - NEVER publish anything immediately. First set the date and time, and check that the last button has changed to "Schedule" (in Hebrew תזמון or a similar word). If the last button says "Publish", "Post", "Share" or "Share now" (in Hebrew פרסום, שיתוף or similar words), do not press it. A step or a tab of the form can also be called "Share". You may open it.
 - NEVER schedule a video without the AI label of that network. All these videos show realistic people made with AI. If you cannot find the label on a network, schedule nothing on that network, tell me what you see, go on with the other networks, and ask me at the end.
 - The AI label is a switch that tells viewers the video was made with AI. It is not a tool that writes or edits with AI, and not a "paid partnership" label. Do not use AI writing, AI editing, automatic translation or automatic dubbing.
-- Check the account before every video. Facebook: the Page שיר לרגע. Instagram: shirlarega. TikTok: shirlarega. I may have other Pages, a personal profile or other accounts. Do not post to them or change them. You may switch from my personal profile or from another Page to the Page שיר לרגע. If you cannot find this Page, or if Instagram or TikTok is logged in to another account, stop on that network and ask me.
+- Before you start: if you need my approval to work on business.facebook.com, facebook.com, instagram.com or tiktok.com, ask me now for all of them together.
+- Check the account before every video. Facebook: the Page שיר לרגע. Instagram: shirlarega. TikTok: shirlarega. I may have other Pages, a personal profile or other accounts. Another Page of mine may be active when you start. Do not post to them or change them. You may switch from my personal profile or from another Page to the Page שיר לרגע. If you cannot find this Page, or if Instagram or TikTok is logged in to another account, stop on that network and ask me.
 - If a login, a password, a code or a new connection between accounts is needed, stop and ask me. I will do it myself.
 - Never pay, never boost, never create an ad, never start a trial or a paid plan. If a window offers one of these, close it.
 - Never delete anything that is published, scheduled or saved as a draft, also not if you made a mistake. The only thing you may throw away is a form that you opened in this chat and did not schedule. If the page asks, choose to leave without saving.
@@ -171,7 +172,7 @@ START
 
 ואם בא לכם לשמוע את הסיפורים האלה בתור שיר, ספרו לנו בוואטסאפ 055-281-2632.
 
-התמונות בסרטון נוצרו בעזרת AI, וכך גם השירים שלנו.
+המשפחה בסרטון מומצאת. התמונות שלה נוצרו בעזרת AI, וכך גם השירים שלנו.
 
 #סבאוסבתא #ארוחתשישי #סיפורימשפחה #שיראישי
 END
@@ -191,7 +192,7 @@ START
 
 שבת שלום וט"ו בשבט שמח!
 
-שיר לרגע, שירים אישיים מהסיפור שלכם. השירים והתמונות נוצרים בעזרת AI.
+שיר לרגע, שירים אישיים מהסיפור שלכם. השירים והתמונות נוצרים בעזרת AI, והאנשים בסרטון מומצאים.
 
 #שבתשירה #טובשבט #שבתשלום #שיראישי
 END
@@ -233,7 +234,7 @@ START
 
 לוולנטיין שולחים את הסיפור עד יום ראשון, 7.2, ומשלמים עד יום שני, 8.2. שלחו לנו "שיר" בהודעה, או בוואטסאפ 055-281-2632.
 
-השירים והתמונות נוצרים בעזרת AI, ואת המילים אתם מאשרים לפני כן.
+השירים והתמונות נוצרים בעזרת AI, והזוג בסרטון מומצא. את המילים שלכם אתם מאשרים לפני כן.
 
 #יוםנישואים #ולנטיין #מתנהלבןזוג #שיראישי
 END
@@ -272,4 +273,4 @@ Give me a report in Hebrew:
 5. הסרטונים שנשארו לתזמון, באיזו רשת, ומה התאריך האחרון שהרשת מאפשרת היום
 6. מה לא עבד, ומה היה כתוב על המסך
 7. מה מחכה להחלטה שלי, ואם ראית הודעות או תגובות חדשות (רק המספר)
-Write clearly if anything was published immediately, deleted or paid. If not, write that too.
+Write clearly if anything was published immediately, deleted or paid. If not, write that too. Then switch Facebook back to the profile that was active when you started.
