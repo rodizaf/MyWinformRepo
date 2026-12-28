@@ -261,7 +261,7 @@ We start with your photos and make a first draft with AI tools. The pets in this
 **about_2_human_check.jpg**
 
 ```
-A person compares the draft with the photo. Here there was too little white fur around the eyes. Invented example, made with AI tools.
+A person checks the draft against the photo. Too little white fur around the eyes. Invented, AI-made example.
 ```
 
 **about_3_revision.jpg**
