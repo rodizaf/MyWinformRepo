@@ -1,0 +1,147 @@
+You are helping me with my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser. Earlier you updated my live pet portrait listing and saved two drafts (custom song, pet memorial). I found mistakes in the texts and images I gave you. In this chat we correct the live listing and the song draft. The pet memorial draft and a few new things are for another chat, so do not touch them here.
+
+FILES
+The 16 files are attached to this chat. They are the files of the folder "part_1". Every file name ends with "_v2". Never use files without "_v2" in the name.
+- Live pet portrait listing: 01_pet_main_v2.jpg, 02_pet_styles_v2.jpg, 03_oil_before_after_v2.jpg, 04_watercolor_before_after_v2.jpg, 05_line_art_before_after_v2.jpg, 06_royal_before_after_v2.jpg, 07_pet_how_it_works_v2.jpg, 08_pet_example_file_v2.jpg, pet_listing_video_v2.mp4
+- Song draft: 01_song_main_v2.jpg, 02_song_lyrics_page_v2.jpg, 03_song_what_you_get_v2.jpg, 04_song_how_it_works_v2.jpg, 05_song_names_v2.jpg, 06_song_occasions_v2.jpg, song_listing_video_v2.mp4
+If you cannot open a file, do the text fields of that part first, do not delete any old photo or video, and ask me for the missing file by name.
+
+RULES
+- Do the parts in order. After each part, save it and tell me in one line that it is done. Part 4 is different: there you only look, and you save nothing. Then go on to the next part without waiting for me.
+- NEVER publish a draft. The only listing you publish changes to is the live pet portrait listing in part 1, because it is already on sale. Confirm it only if no fee is shown. If any other window asks you to confirm a publish, or if a listing fee is shown, cancel it and tell me.
+- Do not touch payments, billing, bank details, taxes, ads, sales, coupons or account settings. The only price you change is the one in part 1, step 5.
+- Upload files in small groups, under 10 MB together, and wait until each group is visible. When you replace photos, upload the new ones first. Delete the old photos only after all the new ones are visible in the editor. If there is no room for all the new photos, delete one old photo at a time to make room.
+- Video: if Etsy has room for a second video, upload the new one first and then delete the old one. If Etsy allows only one video, delete the old one and upload the new one. At the end each listing must have exactly one video, the new one. If the new video does not upload, leave the listing without a video and tell me.
+- If a photo does not upload, keep the old photo and tell me. If Etsy asks whether an image or video was made with AI, answer yes. If Etsy refuses an image, keep what is there now and tell me the exact message.
+- Paste texts exactly as written, without the step numbers and labels of this task. If a text is not accepted, put the old text back and tell me the exact message. Do not write your own text instead.
+- After you save a text, check that it was really saved. If it was not, type it again and save again.
+- If a page looks different from what I describe, or a field is missing, do not guess. Finish what you can, leave the rest, and tell me exactly what you see. If you are not sure whether a button publishes something or costs money, stop and ask me.
+- If you run out of room or time, stop at the end of a part and tell me which parts are done and which are not.
+
+==================================================
+PART 1: LIVE LISTING, CUSTOM PET PORTRAIT
+==================================================
+1. Photos: upload 01_pet_main_v2 to 08_pet_example_file_v2 (8 photos), in number order. Before you upload, count the photos that are there now, so you know which ones are old. Then delete all the older photos. Careful: some old photos look almost the same as the new ones. In the old ones the small label says "Your photo", in the new ones it says "Example photo". The old photo of the four styles says "Examples made with AI tools" at the bottom, the new one says "All four pets are AI-made examples". If you are not sure that a photo is old, do not delete it and tell me. At the end there must be exactly 8 photos in number order, and 01_pet_main_v2 must be the first one (the thumbnail).
+   Then add the alt text to each photo (the text under each file name). If you cannot find where to add it, skip it and tell me:
+
+   01_pet_main_v2.jpg
+   Oil painting style portrait of a smiling golden retriever, with the small photo it was made from. AI-made example of a custom pet portrait.
+
+   02_pet_styles_v2.jpg
+   Four digital pet portrait styles: oil painting of a golden retriever, watercolor of an orange cat, line art of a small dog and royal portrait of a French bulldog. AI-made examples.
+
+   03_oil_before_after_v2.jpg
+   A photo of a golden retriever on a couch next to its oil painting style portrait. AI-made example.
+
+   04_watercolor_before_after_v2.jpg
+   A photo of an orange tabby cat on a windowsill next to its watercolor style portrait. AI-made example.
+
+   05_line_art_before_after_v2.jpg
+   A photo of a small black and white dog on the grass next to its line art portrait. AI-made example.
+
+   06_royal_before_after_v2.jpg
+   A photo of a French bulldog next to its royal portrait with a crown and a red robe. AI-made example.
+
+   07_pet_how_it_works_v2.jpg
+   How it works: choose a style, upload a photo of your pet, get a preview within 48 hours, get the final digital file within 6 days of purchase.
+
+   08_pet_example_file_v2.jpg
+   Example of a finished file: watercolor style digital portrait of an orange tabby cat next to a plant. The cat is invented and made with AI tools.
+2. Video: replace the current video with pet_listing_video_v2.mp4.
+3. Description: replace all of it with:
+
+Custom digital pet portrait from your photo, in watercolor, oil painting, line art or royal style. Preview within 48 hours, 1 free revision, and a high-resolution file you can print.
+
+STYLES
+Watercolor, Oil painting, Line art, Royal portrait. All styles are digital art.
+
+HOW IT WORKS
+1. Choose a style and upload a clear photo of your pet when you order. You can send up to 2 more photos in Etsy Messages.
+2. We send a preview in Etsy Messages within 48 hours.
+3. Within 2 days, approve it or ask for your free revision. The revised version is your final file.
+4. Your final file will be ready to download from your Etsy order within 6 days of purchase.
+If we don't hear from you within 2 days of the preview, we'll send that version as your final file.
+
+WHAT YOU GET
+- A high-resolution JPG file (4800 x 6000 pixels), for prints up to 16x20 inches
+- A preview within 48 hours, and 1 free revision
+- Your pet's name added, if you want
+
+HOW IT'S MADE
+We create each portrait with AI tools from your photo, then compare it with your photo and correct details before you see it.
+The pets in our example images, including the "before" photos, were also created with AI tools. They are not customers' pets.
+
+PLEASE NOTE
+This is a digital file. Nothing is shipped. Please upload only photos you took or have permission to use.
+
+4. Check, and fix only if needed:
+- "This digital item is made to order" is checked.
+- How it's made: I did / A finished product / With an AI generator.
+- The buyer still chooses a style (Watercolor, Oil painting, Line art, Royal portrait), must upload a photo, and can add the pet's name. If one of these is missing, do not publish the changes and tell me.
+5. Price: change it from 109 ILS to 69 ILS (Israeli shekels), the same for every style. This is the new regular price: do not create a sale, a coupon or a crossed-out price. If the price is shown in another currency, or if the shop asks for something else, stop and ask me.
+6. Do not change the title, tags or category. Publish the changes to this listing. This is allowed because the listing is already live. If the new photos or the new video could not be uploaded, still publish the new description and price, and tell me what is missing. After publishing, open the listing again and check: 8 photos in the right order, 1 video, the new description and the price 69 ILS. Leave without saving.
+
+==================================================
+PART 2: DRAFT, CUSTOM SONG
+==================================================
+1. Photos: upload 01_song_main_v2 to 06_song_occasions_v2 (6 photos), in number order, then delete the older photos. The old photo of a couple on a couch must not stay.
+2. Video: replace it with song_listing_video_v2.mp4.
+3. Title:
+Custom Love Song From Your Story, Personalized Valentine's or Anniversary Gift, MP3 and Lyrics
+4. Description: replace all of it with:
+
+A custom song made from your own story, sent to you as a digital MP3 with a printable lyrics page.
+
+Tell us who it is for and share a few real memories. We turn them into lyrics, you approve the words, and then we make the song. It is made with AI tools and checked by a person.
+
+WHAT YOU GET
+- Your song in English as an MP3 file, about 2 to 3 minutes long, in the style and voice you choose
+- A printable lyrics page (PDF)
+- The lyrics for your approval before we make the song, with 1 free revision
+
+HOW IT WORKS
+1. Order and tell us the names, the occasion and 2-3 memories.
+2. Within 48 hours we send your lyrics through Etsy Messages.
+3. Within 2 days, approve them or ask for your free revision.
+4. Your song and lyrics page will be ready to download from your Etsy order within 6 days of purchase.
+If we don't hear from you within 2 days of sending the lyrics, we'll make the song with those words.
+
+NAMES SUNG THE RIGHT WAY
+Tell us how each name sounds. We listen to every song before we send it. If a name still sounds wrong to you, message us and we'll correct it for free.
+
+PERFECT FOR
+Valentine's Day, anniversaries, weddings, birthdays, Mother's Day, Father's Day, or in memory of someone you love.
+
+HOW IT'S MADE
+The lyrics, music and vocals are created with AI tools from your story. A person edits the lyrics and listens to every song before it is sent. Every song is original, so we can't copy an existing song or the voice of a famous singer. The song and lyrics in our photos are a sample with an invented story.
+
+This is a digital item. No physical item will be shipped. The song is for personal use.
+
+5. In the buyer question "Your story", change the hint to:
+2-3 real memories, plus other names and how to say them. You can send more in Etsy Messages.
+6. Save as draft.
+
+==================================================
+PART 3: ONE WORD IN THE SHOP TEXT
+==================================================
+In Shop Manager > Settings > Info & Appearance (or the About section of the shop), find the sentence that says "a song written just for the people you love". Change only the word "written" to "made", so it says "a song made just for the people you love". Save. If you cannot find it, tell me and go on.
+
+==================================================
+PART 4: LOOK ONLY, CHANGE NOTHING
+==================================================
+1. Settings > Info & Appearance: does the Order Receipt Banner image load now?
+2. Settings > Info & Appearance: is there a place to add a shop video in the About section? What does the page say about length, size and sound?
+3. Settings > Options: is there a setting about selling to GPSR states (Europe) for digital items? What is selected now?
+4. Shop Manager > Marketing: is there a page called "Share & Save"? What does it say about who can use it and how much it gives back? Do not turn it on.
+5. Shop Manager > Orders and Messages: is there a new order or a message from a buyer? Do not answer. Only tell me.
+
+==================================================
+WHEN DONE
+==================================================
+Give me a short report in Hebrew:
+1. מה שונה, לפי חלקים
+2. המחיר שמופיע עכשיו במודעה של דיוקן החיה
+3. מה לא עבד, ומה היה כתוב על המסך
+4. התשובות מחלק 4
+5. מה מחכה להחלטה שלי
+Write clearly that the song listing was not published.

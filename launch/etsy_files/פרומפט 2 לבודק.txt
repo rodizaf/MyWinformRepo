@@ -1,0 +1,265 @@
+You are helping me with my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser. In an earlier chat we corrected my live pet portrait listing and my custom song draft. In this chat there are four things: correct the pet memorial draft, add questions to the shop FAQ, add three photos to the About section, and create one new listing that you save as a DRAFT only.
+
+FILES
+The 18 files are attached to this chat. They are the files of the folder "part_2".
+- Pet memorial draft: 01_memorial_main_v2.jpg, 02_memorial_framed_v2.jpg, 03_memorial_before_after_v2.jpg, 04_memorial_living_video_v2.jpg, 05_memorial_how_it_works_v2.jpg, 06_memorial_example_file_v2.jpg, memorial_listing_video_v2.mp4
+- About section: about_1_photos_and_draft.jpg, about_2_human_check.jpg, about_3_revision.jpg
+- New listing: multi_01_main.jpg, multi_02_two_photos.jpg, multi_03_three_pets.jpg, multi_04_styles.jpg, multi_05_photo_tips.jpg, multi_06_how_it_works.jpg, multi_07_what_you_get.jpg, multi_08_example_file.jpg
+If you cannot open a file, do the text fields of that part first, do not delete any old photo or video, and ask me for the missing file by name.
+
+RULES
+- Do the parts in order. After each part, save it and tell me in one line that it is done. Part 4 is different: there you only look, and you save nothing. Then go on to the next part without waiting for me.
+- NEVER publish a draft. In this chat you do not publish any listing. If the only button you see on a listing is "Publish", stop and tell me. In parts 2 and 3 you edit the shop page, not a listing. There you may use the button that saves the shop page, even if it is called "Publish", if no fee is shown. If any other window asks you to confirm a publish, or if a listing fee is shown, cancel it and tell me.
+- Do not touch payments, billing, bank details, taxes, ads, sales, coupons or account settings. Do not change the price of a listing that already exists.
+- Upload files in small groups, under 10 MB together, and wait until each group is visible. When you replace photos, upload the new ones first. Delete the old photos only after all the new ones are visible in the editor. If there is no room for all the new photos, delete one old photo at a time to make room.
+- Video: if Etsy has room for a second video, upload the new one first and then delete the old one. If Etsy allows only one video, delete the old one and upload the new one. This rule is only for the memorial draft in part 1. At the end it must have exactly one video, the new one. If the new video does not upload, leave the listing without a video and tell me.
+- If a photo does not upload, keep the old photo and tell me. If Etsy asks whether an image or video was made with AI, answer yes. If Etsy refuses an image, keep what is there now and tell me the exact message.
+- Paste texts exactly as written, without the step numbers and labels of this task. If a text is not accepted, put the old text back and tell me the exact message. Do not write your own text instead.
+- After you save a text, check that it was really saved. If it was not, type it again and save again.
+- If a page looks different from what I describe, or a field is missing, do not guess. Finish what you can, leave the rest, and tell me exactly what you see. If you are not sure whether a button publishes something or costs money, stop and ask me.
+- If you run out of room or time, stop at the end of a part and tell me which parts are done and which are not.
+- Do not change the live pet portrait listing or the song draft. You may open them only to look.
+
+==================================================
+PART 1: DRAFT, PET MEMORIAL PORTRAIT
+==================================================
+1. Photos: upload 01_memorial_main_v2 to 06_memorial_example_file_v2 (6 photos), in number order, then delete the older photos.
+2. Video: replace it with memorial_listing_video_v2.mp4.
+3. Description: replace all of it with:
+
+A digital watercolor memorial portrait of your dog, cat or any pet, made from your photo, with a short video in which the portrait gently moves.
+
+They were family. Send us a photo you love, and we'll make a portrait of them the way you remember: the eyes, the gray on the muzzle, the tilt of the head. It is made with AI tools and every detail is checked by a person.
+
+WHAT YOU GET
+- A high-resolution digital portrait (JPG, 4800 x 6000 pixels), for prints up to 16x20 inches
+- A living portrait video of about 7 seconds (MP4, no sound), with the same name and years, to keep on your phone or share with family
+- Your pet's name and years on the portrait, if you want
+- A preview of the portrait within 48 hours, and 1 free revision of the portrait. We make the video from the final portrait.
+
+HOW IT WORKS
+1. Upload a photo when you order. An old phone photo is fine if the face is clear.
+2. Add the name and years, or leave them out.
+3. Get a portrait preview within 48 hours through Etsy Messages. Within 2 days, approve it or ask for your free revision. The revised version is your final portrait.
+4. Your portrait and video will be ready to download from your Etsy order within 6 days of purchase.
+If we don't hear from you within 2 days of the preview, we'll use that version as your final portrait.
+
+A GIFT FOR SOMEONE WHO LOST A PET
+Many people don't know what to say. A portrait says you remember too. If it's a gift, tell us in Etsy Messages and we'll word our messages to fit.
+
+HOW IT'S MADE
+We create the portrait and the video with AI tools from your photo, and a person reviews every detail before sending.
+The dog in our example images, including the "before" photo, was also created with AI tools. It is not a customer's pet.
+
+This is a digital item. No physical item will be shipped. The frame in the photos is not included.
+
+4. Quantity: 10.
+5. Save as draft.
+
+==================================================
+PART 2: SHOP FAQ
+==================================================
+Open Shop Manager > Sales Channels, click the pencil next to the shop name, and find "Frequently asked questions". If it is not there, look in Settings > Info & Appearance. If you cannot find it, skip this part and tell me.
+
+First look at the questions that are already there. Do not delete or change them. If one of them asks the same thing as a question below, skip that question and tell me.
+
+Add these 5 questions, in this order. Click "Add an FAQ" for each one. If Etsy shows a list of its own ready questions (for example "Custom and personalized orders"), do not use them: choose "Custom", so that you can write our question and our answer. If you can only use Etsy's own questions, skip this part, tell me and go on.
+
+Question 1:
+How are the portraits made?
+Answer 1:
+We create each portrait with AI tools from your photo, then compare it with your photo and correct details before you see it. All styles, including watercolor and oil painting, are digital art. Nothing is painted by hand.
+
+Question 2:
+What kind of photo should I send?
+Answer 2:
+A clear photo with the whole face visible, in good light, taken at your pet's eye level. A phone photo is fine. Photos that are very dark, blurry or taken from far away don't work well. If we can't use a photo, we'll ask you for another one in Etsy Messages. Please send only photos you took or have permission to use.
+
+Question 3:
+How long does a portrait take, and can I ask for changes?
+Answer 3:
+We send a preview in Etsy Messages within 48 hours. Within 2 days, approve it or ask for your 1 free revision. Please send all your changes in one message. The revised version is your final file, and it will be ready to download from your Etsy order within 6 days of purchase. If we don't hear from you within 2 days of the preview, we'll send that version as your final file.
+
+Question 4:
+Will something arrive in the mail?
+Answer 4:
+No. Everything in this shop is digital, so nothing is shipped and frames are not included. You download your files from your Etsy order. A portrait is a JPG file of 4800 x 6000 pixels, which you can print at home or at a print shop, up to 16x20 inches.
+
+Question 5:
+Are the pets in your photos customers' pets?
+Answer 5:
+No. The pets in our example images, including the "before" photos, were created with AI tools. We don't show a customer's photo or portrait without their written permission.
+
+Do not add a question about cancellations, returns or refunds.
+Save. If Etsy says an answer is too long, tell me which one and the limit.
+
+==================================================
+PART 3: THREE PHOTOS IN THE ABOUT SECTION
+==================================================
+On the same page where you edit the shop, find the "About" section and its photos. Do not change the story, the headline, the video or photos that are already there. If there is not enough room for 3 more photos (Etsy allows 5), add as many as fit, in this order, and tell me.
+
+Add these photos with their captions:
+
+   about_1_photos_and_draft.jpg
+   Caption: We start with your photos and make a first draft with AI tools. The pets in this example are invented.
+
+   about_2_human_check.jpg
+   Caption: A person compares the draft with the photo. Here there was too little white fur around the eyes. Invented example, made with AI tools.
+
+   about_3_revision.jpg
+   Caption: We correct it and send you a preview, with 1 free revision. Invented example, made with AI tools.
+
+The whole picture must stay visible, including the text at the bottom. If Etsy cuts it and you cannot fix the crop, tell me. Save.
+Then open the public page of the shop and check that the FAQ and the About photos are visible.
+
+==================================================
+PART 4: LOOK BEFORE YOU CREATE THE NEW LISTING, CHANGE NOTHING
+==================================================
+Open Shop Manager > Listings and check:
+1. Is the pet portrait listing active, and is its price 69 ILS?
+2. The custom song listing and the pet memorial listing: is each one active or a draft?
+3. Is there already a listing or draft with "Multi Pet" in the title? If yes, do not create another one. Skip part 5 and tell me.
+4. Open the live pet portrait listing for editing and write down: its category, its shop section (if it has one), its processing time (if there is one), and how the buyer questions are set up. Leave the page without saving. If Etsy warns about unsaved changes, choose to leave without saving.
+If the price is not 69 ILS, or something else looks wrong, do not fix it. Tell me and go on.
+
+==================================================
+PART 5: NEW LISTING, SAVE AS DRAFT ONLY
+==================================================
+Create a new listing. Do not copy an existing one. Etsy may show the fields in a different order or on several screens. That is fine, fill in the same content.
+
+1. Photos: upload these 8 photos in number order. multi_01_main.jpg is the first photo and the thumbnail. If Etsy lets you adjust the thumbnail, both animals and both small photos must stay visible. No video.
+   Then add the alt text to each photo (the text under each file name):
+
+   multi_01_main.jpg
+   Watercolor portrait of a black and white dog and a gray tabby cat side by side, with the two separate photos it was made from. AI-made example of a custom multi pet portrait.
+
+   multi_02_two_photos.jpg
+   A photo of a black and white dog on a porch and a photo of a tabby cat on a bed, next to one oil painting style portrait of both together. AI-made example.
+
+   multi_03_three_pets.jpg
+   Three separate photos of a calico cat, a beagle and a small curly dog, next to one watercolor style portrait of all three together. AI-made example.
+
+   multi_04_styles.jpg
+   The same dog and cat in four digital portrait styles: watercolor, oil painting, line art and royal portrait with crowns. AI-made examples.
+
+   multi_05_photo_tips.jpg
+   Photo tips for a custom pet portrait: face clear, good light and one pet per photo. Photos that don't work: blurry, too dark or face missing.
+
+   multi_06_how_it_works.jpg
+   How it works: choose a style and 2 or 3 pets, upload a photo of each pet, get a preview within 48 hours, get the final digital file within 6 days of purchase.
+
+   multi_07_what_you_get.jpg
+   What you get: one 4800 x 6000 pixel JPG with 2 or 3 pets, optional names, a preview and 1 free revision. Line art example of a dog and a cat with names.
+
+   multi_08_example_file.jpg
+   Example of a finished file: watercolor style digital portrait of a beagle, a calico cat and a small curly dog sitting together. The pets are invented and made with AI tools.
+
+2. Title:
+Custom Multi Pet Portrait From Separate Photos, 2-3 Dogs and Cats, Digital Art
+
+3. How it's made: I did / A finished product / With an AI generator. For the time when it was made, choose "Made to order" if Etsy asks.
+
+4. Category: the same category as the live pet portrait listing (it should be Art & Collectibles > Prints > Digital Prints). If it is different there, use the one from the live listing and tell me.
+
+5. Type: Digital files. Check "This digital item is made to order". Do not upload a digital file.
+
+6. Attributes: fill in only these, and only if the field exists. Leave every other attribute empty.
+   Subject: Animals, or Pets
+   Orientation: Vertical
+   Framing: Unframed
+   Can be personalized: Yes
+
+7. Description: paste everything between the two lines START and END, without these two lines. The lines in capital letters, such as STYLES, are part of the description, so paste them too.
+
+START
+One custom digital portrait of 2 or 3 pets together, made from separate photos. Choose watercolor, oil painting, line art or royal style. Preview within 48 hours, 1 free revision, and a high-resolution file you can print.
+
+NO GROUP PHOTO NEEDED
+Send one photo of each pet and we'll put them together in one picture. The photos can come from different years and different places. It is also fine if one of them is no longer with you.
+
+STYLES
+Watercolor, Oil painting, Line art, Royal portrait. All styles are digital art. The price is the same for every style, and for 2 or 3 pets.
+
+HOW IT WORKS
+1. Choose 2 or 3 pets and a style, and upload your photos when you order.
+2. We send a preview in Etsy Messages within 48 hours.
+3. Within 2 days, approve it or ask for your free revision. The revised version is your final file.
+4. Your final file will be ready to download from your Etsy order within 6 days of purchase.
+If we don't hear from you within 2 days of the preview, we'll send that version as your final file.
+
+WHICH PHOTOS WORK BEST
+- One pet in each photo, with the face clear and in good light
+- Taken at your pet's eye level, not from above
+- Up to 3 photos of each pet, if you want to show us more
+- Tell us who is bigger. Separate photos don't show us the real size.
+
+WHAT YOU GET
+- One high-resolution JPG file (4800 x 6000 pixels) with all your pets, for prints up to 16x20 inches
+- A preview within 48 hours, and 1 free revision
+- Your pets' names added, if you want
+
+QUESTIONS
+Can a dog and a cat be in the same portrait? Yes, any mix of 2 or 3 pets.
+Can I choose who sits where? Yes, write it in "Size and notes" and we'll follow it as closely as we can.
+What about collars? Collars stay, except in royal style, where the costume covers the neck. We leave out leashes and harnesses, unless you ask us to keep them.
+What if the light or the background is different in each photo? That is fine. We make one new background for everyone.
+I have more than 3 pets. This listing is for 2 or 3 pets only.
+
+HOW IT'S MADE
+We create each portrait with AI tools from your photos, then compare every pet with its photo and correct details before you see it.
+The pets in our example images, including the "before" photos, were also created with AI tools. They are not customers' pets.
+
+PLEASE NOTE
+This is a digital file. Nothing is shipped, and frames are not included. For one pet, see the other portrait listings in our shop. Please upload only photos you took or have permission to use.
+END
+
+8. Tags: 13 tags, separated here by commas. Add each one as its own tag:
+multi pet portrait, two pet portrait, three pet portrait, two dog portrait, two cat portrait, dog and cat portrait, pet family portrait, combine pet photos, pets in one picture, multiple pet gift, pet parent gift, watercolor pets, royal pets portrait
+   Materials: leave empty.
+
+9. Personalization (buyer questions). Create these 5 questions, in this order:
+
+   Question 1. Type: List of options. Required.
+   Name: Number of pets
+   Options: 2 pets / 3 pets
+
+   Question 2. Type: List of options. Required.
+   Name: Style
+   Options: Watercolor / Oil painting / Line art / Royal portrait
+
+   Question 3. Type: File upload. Required.
+   Name: Photos of your pets
+   Hint: At least 1 clear photo of each pet, face visible, good light. Up to 3 photos per pet.
+
+   Question 4. Type: Text. Optional.
+   Name: Names on the portrait
+   Hint: For example: Milo & Luna. Leave empty for no names.
+
+   Question 5. Type: Text. Optional.
+   Name: Size and notes
+   Hint: Who is bigger, who sits where. For example: Milo is big, Luna is small and sits on the right.
+
+   For question 3, allow 10 files. Do NOT add labels such as "Pet 1", "Pet 2", "Pet 3" to the upload field: Etsy then asks for a file for every label, and a buyer with 2 pets could not finish the order.
+   If Etsy allows only 1 file in question 3, use the hint below instead. Still save the draft, and write in the report that the description and photo multi_06 must be corrected before publishing:
+   1 clear photo of one pet. Send us the photos of the other pets in Etsy Messages right after you order.
+   If a text question has a field for an extra price (add-on price), leave it empty.
+   If Etsy does not allow all 5 questions, keep questions 1, 2 and 3 and tell me.
+
+10. Price: 99 ILS (Israeli shekels). Quantity: 10. There is one price for every style and for 2 or 3 pets. Do not use the "Variations" section, even if you see it, but tell me if it is there. If the price is shown in another currency, stop and ask me.
+
+11. Settings: the same shop section and processing time as the live pet portrait listing, if these fields exist. Renewal: automatic, like my other listings. Do not feature the listing. Do not add it to ads or a sale. If Etsy asks for product safety or GPSR details, leave them empty and tell me what the page says.
+
+12. Click "Save as draft". Then open Shop Manager > Listings > Drafts and check that the new draft is there with 8 photos, the title, 13 tags, 5 questions and the price 99 ILS.
+
+==================================================
+WHEN DONE
+==================================================
+Give me a short report in Hebrew:
+1. טיוטת דיוקן הזיכרון: מה שונה
+2. שאלות נפוצות: אילו נוספו ואילו לא
+3. תמונות בעמוד החנות: כמה נוספו, והאם רואים אותן שלמות
+4. המחיר של דיוקן החיה, ומה המצב של כל מודעה (פעילה או טיוטה)
+5. הטיוטה החדשה: נשמרה או לא, כמה תמונות, כמה תגיות, כמה שאלות לקונה, ומה המחיר
+6. מה לא עבד, ומה היה כתוב על המסך
+7. מה מחכה להחלטה שלי
+Write clearly that no listing was published.
