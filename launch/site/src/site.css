@@ -488,6 +488,7 @@ ol {
 
 /* ---------- Sections ---------- */
 .smp,
+.who,
 .use,
 .tell,
 .how,
@@ -654,6 +655,12 @@ ol {
 .use {
   background: var(--paper);
 }
+.use-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: -10px;
+}
 .use-grid {
   display: grid;
   gap: 14px;
@@ -689,6 +696,26 @@ ol {
   font-size: 16.5px;
   line-height: 1.6;
   color: var(--ink-soft);
+}
+
+/* ---------- Inner pages: who gives the song ---------- */
+.who {
+  background: var(--paper);
+}
+/* The two paper sections read as one: the second keeps only the first one's bottom padding. */
+.who + .use {
+  padding-top: 0;
+}
+.who-list {
+  display: grid;
+  max-width: 960px;
+  margin-inline: auto;
+  padding: 0;
+  list-style: none;
+}
+.who-list li {
+  padding-block: 20px;
+  border-top: 1px solid var(--line-strong);
 }
 
 /* ---------- Inner pages: what to tell us ---------- */
@@ -1208,6 +1235,7 @@ ol {
 }
 
 .faq-more,
+.use-link,
 .page-home a {
   color: var(--terra-ink);
   font-weight: 600;
@@ -1468,6 +1496,7 @@ ol {
     padding-inline: 32px;
   }
   .smp,
+  .who,
   .use,
   .tell,
   .how,
@@ -1494,6 +1523,17 @@ ol {
     inset-inline-start: 14px;
     padding: 7px 14px;
     font-size: 15px;
+  }
+  .who-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 48px;
+  }
+  .who-list li {
+    padding-block: 26px;
+  }
+  .use-grid--four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: none;
   }
   .tell-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1615,6 +1655,7 @@ ol {
   }
 
   .smp,
+  .who,
   .use,
   .tell,
   .how,
@@ -1647,6 +1688,15 @@ ol {
     align-content: start;
     gap: 16px;
     padding: 28px;
+  }
+  /* Four cards: two rows of two, with the icon beside the text. */
+  .use-grid--four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 960px;
+    gap: 24px;
+  }
+  .use-grid--four .use-card {
+    grid-template-columns: 52px 1fr;
   }
 
   .how-steps {

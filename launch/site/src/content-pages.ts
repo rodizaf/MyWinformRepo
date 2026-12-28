@@ -1,9 +1,10 @@
-// All visible copy for the two inner pages: /bar-mitzva and /saba-savta.
+// All visible copy for the inner pages: /bar-mitzva, /saba-savta and /hatuna.
 // Prices, the steps and the shared questions come from content.ts.
 
 import {
   CLOSING_OFFER,
   FAQ,
+  PRICES,
   SAMPLE_TRACKS,
   SONG_READY,
   waUrl,
@@ -12,17 +13,37 @@ import {
   type SampleTrack,
 } from "./content";
 
-export type UseIcon = "entrance" | "screening" | "gift" | "birthday" | "family" | "anytime";
+export type UseIcon =
+  | "entrance"
+  | "screening"
+  | "gift"
+  | "birthday"
+  | "family"
+  | "anytime"
+  | "surprise"
+  | "dance"
+  | "morning";
+
+type UseItem = {
+  icon: UseIcon;
+  title: string;
+  text: string;
+  /** Optional link under the text, to another part of the same page. */
+  link?: { href: string; label: string };
+};
 
 export type LandingContent = {
   /** WhatsApp links of this page, each with its own first message. */
   whatsapp: { general: string; song: string; clip: string };
   hero: HeroContent;
   sample: { track: SampleTrack; lead: string };
-  uses: { title: string; lead: string; items: { icon: UseIcon; title: string; text: string }[] };
+  /** Who gives the song to whom. Optional, shown above the uses. */
+  who?: { title: string; lead: string; items: { title: string; text: string }[] };
+  uses: { title: string; lead: string; items: UseItem[] };
   story: { title: string; lead: string; items: string[]; tip: string };
   faq: FaqItem[];
-  closing: { title: string; text: string };
+  /** Without an image the closing card shows the home page's photo. */
+  closing: { title: string; text: string; image?: { src: string; alt: string } };
 };
 
 function track(id: string): SampleTrack {
@@ -198,5 +219,132 @@ export const SABA_SAVTA: LandingContent = {
   closing: {
     title: "לכל סבא וסבתא יש סיפור. בואו נכין ממנו שיר.",
     text: `כתבו לנו למי השיר, ומשהו קטן שאתם אוהבים בהם. ${CLOSING_OFFER}`,
+  },
+};
+
+export const HATUNA: LandingContent = {
+  whatsapp: {
+    general: waUrl("היי, הגעתי מהעמוד של חתונות וימי נישואים. אשמח לשמוע על שיר אישי. התאריך: "),
+    song: waUrl(
+      "היי, הגעתי מהעמוד של חתונות וימי נישואים. אשמח לקבל בית ופזמון לשיר אישי. השיר בשביל: ",
+    ),
+    clip: waUrl("היי, הגעתי מהעמוד של חתונות וימי נישואים, ומעניין אותי שיר וקליפ. השיר בשביל: "),
+  },
+  hero: {
+    eyebrow: "הפתעה, ריקוד ראשון או מתנה לזוג",
+    title: ["שיר לחתונה", "וליום נישואים"],
+    sub: "ספרו לנו איך הכרתם ומה מצחיק רק את שניכם, ואנחנו נכין מזה שיר אישי עם השמות שלכם. אפשר להזמין גם בשביל זוג שאתם אוהבים.",
+    image: {
+      src: "/assets/photos/hero-hatuna-1080.webp",
+      srcSet:
+        "/assets/photos/hero-hatuna-720.webp 720w, /assets/photos/hero-hatuna-1080.webp 1080w",
+      width: 1080,
+      height: 1350,
+      alt: "כלה צוחקת בריקוד הראשון עם החתן, מתחת לשרשראות אור בגינה",
+      position: "50% 38%",
+    },
+    track: track("wedding"),
+  },
+  sample: {
+    track: track("wedding"),
+    lead: "בשיר הזה חתן שר לנועה, מתחת לחופה. עוד אין באתר דוגמה ליום נישואים.",
+  },
+  who: {
+    title: "מי נותן את השיר, ולמי",
+    lead: "לא חייבים להיות החתן או הכלה כדי להזמין.",
+    items: [
+      {
+        title: "הפתעה לבן או לבת הזוג",
+        text: "מהכלה לחתן, או מהחתן לכלה. אתם מספרים לנו בסוד, והמילים נכתבות כאילו אתם אלה ששרים.",
+      },
+      {
+        title: "מההורים לזוג",
+        text: "מה שקשה להגיד בנאום בלי לבכות, אפשר להגיד בשיר. ספרו לנו על הילד או הילדה שלכם, ועל בן או בת הזוג.",
+      },
+      {
+        title: "מהחברים",
+        text: "הדירה עם השותפים, הטיול הגדול, הערב שבו הם הכירו. אדם אחד אוסף מכולם את הסיפורים ושולח לנו.",
+      },
+      {
+        title: "ליום הנישואים",
+        text: "אחרי שנה או אחרי ארבעים. מתנה לבן או לבת הזוג, או להורים מכל הילדים.",
+      },
+    ],
+  },
+  uses: {
+    title: "מתי משמיעים אותו",
+    lead: "ארבעה רגעים שמתאימים לשיר כזה.",
+    items: [
+      {
+        icon: "surprise",
+        title: "הפתעה באמצע האירוע",
+        text: "מסכמים עם התקליטן מתי, והוא מנגן את השיר. כדאי לשתף עוד מישהו שאתם סומכים עליו, שיעזור ביום עצמו.",
+      },
+      {
+        icon: "dance",
+        title: "לחופה או לריקוד הראשון",
+        text: "נכנסים לחופה או רוקדים לשיר שמדבר על שניכם. כשהוא מגיע מוקדם, אפשר להתאמן איתו בבית לפני החתונה.",
+      },
+      {
+        icon: "screening",
+        title: "מצגת תמונות",
+        text: "מהדייט הראשון ועד ההצעה: התמונות עולות על המסך, והשיר מתנגן איתן. בחבילה של שיר וקליפ אנחנו מחברים אותם בשבילכם.",
+        link: { href: "#clip-sample", label: "לצפות בדוגמה לקליפ" },
+      },
+      {
+        icon: "morning",
+        title: "הבוקר של יום הנישואים",
+        text: "שני ספלי קפה, הטלפון על השולחן, ולוחצים על השמעה. לא צריך אולם ולא צריך קהל.",
+      },
+    ],
+  },
+  story: {
+    title: "מה לשלוח לנו",
+    lead: "בכתב או בהודעה קולית, כמו שהייתם מספרים לחברים. אם יחסר משהו, נשאל.",
+    items: [
+      "השמות, ואיך מבטאים אותם",
+      "איך הכרתם, ומי עשה את הצעד הראשון",
+      "מתי הבנתם שזה זה",
+      "בדיחה או כינוי שרק שניכם מכירים",
+      "הרגל קטן של בן או בת הזוג שאתם אוהבים",
+      "מה חשוב לכם להגיד, ומה עדיף לא להזכיר",
+    ],
+    tip: "כתבו לנו גם מה התאריך, אם השיר הוא לחופה או לריקוד, ואם תרצו קול של גבר או של אישה. לשיר וקליפ שולחים גם 6 עד 10 תמונות.",
+  },
+  faq: [
+    {
+      id: "when",
+      q: "כמה זמן לפני החתונה כדאי להזמין?",
+      a: `שיר כדאי להזמין שבועיים לפני, ושיר וקליפ שלושה שבועות לפני. ההכנה עצמה לוקחת בערך שבוע עד שבוע וחצי: יום להודעות ולתשלום, 3 ימי עבודה לשיר או 4 לשיר וקליפ, ועוד יום או יומיים עד שאתם מאשרים את המילים. שישי, שבת וחג לא נספרים. שאר הזמן הוא בשבילכם: לבחור גרסה, להתאמן על הריקוד ולשלוח לתקליטן. נשאר לכם פחות? כתבו לנו את התאריך, ונגיד לכם ביושר אם נספיק. לשיר בלבד יש גם אקספרס, בתוספת של ₪${PRICES.express}.`,
+    },
+    {
+      id: "dance",
+      q: "השיר מתאים לחופה ולריקוד הראשון? כמה הוא נמשך?",
+      a: "כן. הוא באורך של עד כ-3 דקות. כתבו לנו מראש לאיזה רגע הוא, ואם אתם רוצים שיר שקט או קצבי. רוצים להתחיל דווקא מהפזמון? הקשיבו לשיר בבית, רשמו את הדקה והשנייה, ובקשו מהתקליטן להתחיל משם. גרסה מקוצרת לא כלולה במחיר. אם היא חשובה לכם, שאלו אותנו לפני שמזמינים.",
+    },
+    {
+      id: "dj",
+      q: "התקליטן יוכל לנגן את הקובץ?",
+      a: "בדרך כלל כן. אתם מקבלים MP3, סוג קובץ נפוץ שתוכנות של תקליטנים פותחות. השיר לא נמצא בספוטיפיי או ביוטיוב, ולכן שולחים לתקליטן את הקובץ עצמו. שלחו אותו כמה ימים לפני החתונה, בוואטסאפ בתור מסמך, ובקשו ממנו לנגן אותו פעם אחת עד הסוף. ליתר ביטחון, שמרו עותק גם בטלפון שלכם.",
+    },
+    {
+      id: "secret",
+      q: "בן או בת הזוג יכולים לגלות?",
+      a: "לא דרכנו. אנחנו עונים רק למספר שכתב לנו, ולא מפרסמים שום שיר או תמונה בלי אישור שלכם בכתב. מה שכן יכול לגלות: הודעה שקופצת על המסך, מחשב משותף, או תשלום בביט שמופיע בחשבון משותף. אפשר להשתיק את השיחה איתנו, ולכתוב לנו באילו שעות נוח לכם לקבל הודעות.",
+    },
+    {
+      id: "ai",
+      q: "השיר נוצר ב-AI? ומי שר?",
+      a: "כן. המילים, המוזיקה והשירה נוצרות בעזרת כלי בינה מלאכותית (AI), מהסיפור שלכם. גם הקול נוצר ב-AI: זה לא זמר מוכר, וזה לא הקול שלכם. אתם בוחרים אם הוא יהיה קול של גבר או של אישה. יש אדם שעורך את המילים, שולח אותן לאישור שלכם ומקשיב לכל שיר לפני שהוא נשלח. גם התמונות באתר, והאנשים שבהן, נוצרו בעזרת AI.",
+    },
+    ...sharedFaq("pay", "cancel"),
+  ],
+  closing: {
+    title: "יש לכם תאריך? ספרו לנו עליכם.",
+    text: `כתבו לנו מתי החתונה או יום הנישואים, ואיך הכרתם. ${CLOSING_OFFER}`,
+    image: {
+      src: "/assets/photos/cta-hatuna.webp",
+      alt: "זוג בשולחן הבוקר מקשיב לשיר מהטלפון, היא מנגבת דמעה וצוחקת והוא מחבק אותה",
+    },
   },
 };

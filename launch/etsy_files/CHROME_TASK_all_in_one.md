@@ -1,4 +1,4 @@
-NOTE: this task was already run on 27.12.2026. Do not run it again, it would create duplicate drafts. This file is kept only as the source of the current titles, tags and buyer questions. The corrected descriptions and the new pet portrait price (69 ILS from 28.12.2026) are in "תיקונים לתוסף.txt".
+NOTE: this task was already run on 27.12.2026. Do not run it again, it would create duplicate drafts. This file is kept only as the source of the current titles, tags and buyer questions. The corrected descriptions and the new pet portrait price (69 ILS from 28.12.2026) are in "פרומפט 1 לבודק.txt" and "פרומפט 2 מתוקן לבודק.txt".
 
 You are helping me improve my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser.
 
@@ -127,7 +127,7 @@ They were family. Send us a photo you love, and we'll make a portrait of them th
 
 WHAT YOU GET
 - A high-resolution digital portrait (JPG, 4800 x 6000 pixels), for prints up to 16x20 inches
-- A living portrait video of about 7 seconds (MP4, no sound), with the same name and years, to keep on your phone or share with family
+- A living portrait video of about 7 seconds (video file, no sound), with the same name and years, to keep on your phone or share with family
 - Your pet's name and years on the portrait, if you want
 - A preview of the portrait within 48 hours, and 1 free revision of the portrait. We make the video from the final portrait.
 

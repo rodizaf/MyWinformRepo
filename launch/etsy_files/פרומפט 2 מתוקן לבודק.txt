@@ -1,8 +1,8 @@
 You are helping me with my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser. In an earlier chat we corrected my live pet portrait listing and my custom song draft. In this chat there are four things: correct the pet memorial draft, add questions to the shop FAQ, add three photos to the About section, and create one new listing that you save as a DRAFT only.
 
 FILES
-The 18 files are attached to this chat. They are the files of the folder "part_2".
-- Pet memorial draft: 01_memorial_main_v2.jpg, 02_memorial_framed_v2.jpg, 03_memorial_before_after_v2.jpg, 04_memorial_living_video_v2.jpg, 05_memorial_how_it_works_v2.jpg, 06_memorial_example_file_v2.jpg, memorial_listing_video_v2.mp4
+The 18 files are attached to this chat. They are the files of the folder "part_2_new".
+- Pet memorial draft: 01_memorial_main_v2.jpg, 02_memorial_framed_v2.jpg, 03_memorial_before_after_v2.jpg, 04_memorial_living_video_v3.jpg, 05_memorial_how_it_works_v2.jpg, 06_memorial_example_file_v2.jpg, memorial_listing_video_v2.mp4
 - About section: about_1_photos_and_draft.jpg, about_2_human_check.jpg, about_3_revision.jpg
 - New listing: multi_01_main.jpg, multi_02_two_photos.jpg, multi_03_three_pets.jpg, multi_04_styles.jpg, multi_05_photo_tips.jpg, multi_06_how_it_works.jpg, multi_07_what_you_get.jpg, multi_08_example_file.jpg
 If you cannot open a file, do the text fields of that part first, do not delete any old photo or video, and ask me for the missing file by name.
@@ -23,7 +23,7 @@ RULES
 ==================================================
 PART 1: DRAFT, PET MEMORIAL PORTRAIT
 ==================================================
-1. Photos: upload 01_memorial_main_v2 to 06_memorial_example_file_v2 (6 photos), in number order, then delete the older photos.
+1. Photos: upload the 6 memorial photos from the file list above, 01 to 06, in number order, then delete the older photos.
 2. Video: replace it with memorial_listing_video_v2.mp4.
 3. Description: replace all of it with:
 
@@ -33,7 +33,7 @@ They were family. Send us a photo you love, and we'll make a portrait of them th
 
 WHAT YOU GET
 - A high-resolution digital portrait (JPG, 4800 x 6000 pixels), for prints up to 16x20 inches
-- A living portrait video of about 7 seconds (MP4, no sound), with the same name and years, to keep on your phone or share with family
+- A living portrait video of about 7 seconds (video file, no sound), with the same name and years, to keep on your phone or share with family
 - Your pet's name and years on the portrait, if you want
 - A preview of the portrait within 48 hours, and 1 free revision of the portrait. We make the video from the final portrait.
 

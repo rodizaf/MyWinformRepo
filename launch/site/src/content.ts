@@ -175,6 +175,7 @@ export const OCCASIONS: Occasion[] = [
     text: "לכניסה לחופה, או כהפתעה לבן או לבת הזוג",
     image: "/assets/photos/occ-wedding.webp",
     alt: "כלה הולכת לחופה שלובת זרוע עם אבא שלה, בין עצי זית",
+    href: "/hatuna",
   },
   {
     id: "anniversary",
@@ -182,6 +183,7 @@ export const OCCASIONS: Occasion[] = [
     text: "כל השנים ביחד, בשיר אחד",
     image: "/assets/photos/occ-anniversary.webp",
     alt: "זוג מבוגר רוקד לאט בסלון, מצח אל מצח",
+    href: "/hatuna",
   },
   {
     id: "grandparents",

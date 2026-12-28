@@ -11,11 +11,23 @@ function ClosingWhatsApp({ href }: { href: string }) {
   );
 }
 
-type FinalCtaProps = { title?: string; text?: string; whatsappUrl?: string };
+const HOME_IMAGE = {
+  src: "/assets/photos/cta-saba.webp",
+  alt: "סבא עם אוזניות צוחק בהתרגשות, והבן והנכדים מתקרבים אליו",
+};
+
+type FinalCtaProps = {
+  title?: string;
+  text?: string;
+  /** A 4:5 photo, 900x1125. */
+  image?: { src: string; alt: string };
+  whatsappUrl?: string;
+};
 
 export function FinalCta({
   title = "יש לכם סיפור? בואו נהפוך אותו לשיר.",
   text = `ספרו לנו למי השיר ולאיזה אירוע. ${CLOSING_OFFER}`,
+  image = HOME_IMAGE,
   whatsappUrl = WHATSAPP_URL,
 }: FinalCtaProps) {
   return (
@@ -24,8 +36,8 @@ export function FinalCta({
         <div className="cta-card">
           <div className="cta-media">
             <img
-              src="/assets/photos/cta-saba.webp"
-              alt="סבא עם אוזניות צוחק בהתרגשות, והבן והנכדים מתקרבים אליו"
+              src={image.src}
+              alt={image.alt}
               width={900}
               height={1125}
               loading="lazy"

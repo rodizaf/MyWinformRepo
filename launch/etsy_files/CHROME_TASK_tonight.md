@@ -1,4 +1,4 @@
-NOTE: old task from the night of 27.12.2026. Do not run it again. The task for the evening of 28.12.2026 is "תיקונים לתוסף.txt".
+NOTE: old task from the night of 27.12.2026. Do not run it again. The task for the evening of 28.12.2026 is "פרומפט 1 לבודק.txt".
 
 You are helping me fix a few things in my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser. The files shop_icon_v2.png and receipt_banner.png are in my Downloads folder.
 

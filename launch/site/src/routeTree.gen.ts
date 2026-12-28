@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SabaSavtaRouteImport } from './routes/saba-savta'
 import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
+import { Route as HatunaRouteImport } from './routes/hatuna'
 import { Route as BarMitzvaRouteImport } from './routes/bar-mitzva'
 import { Route as IndexRouteImport } from './routes/index'
 
@@ -30,6 +31,11 @@ const RobotsDottxtRoute = RobotsDottxtRouteImport.update({
   path: '/robots.txt',
   getParentRoute: () => rootRouteImport,
 } as any)
+const HatunaRoute = HatunaRouteImport.update({
+  id: '/hatuna',
+  path: '/hatuna',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BarMitzvaRoute = BarMitzvaRouteImport.update({
   id: '/bar-mitzva',
   path: '/bar-mitzva',
@@ -44,6 +50,7 @@ const IndexRoute = IndexRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/bar-mitzva': typeof BarMitzvaRoute
+  '/hatuna': typeof HatunaRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/saba-savta': typeof SabaSavtaRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -51,6 +58,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/bar-mitzva': typeof BarMitzvaRoute
+  '/hatuna': typeof HatunaRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/saba-savta': typeof SabaSavtaRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -59,6 +67,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/bar-mitzva': typeof BarMitzvaRoute
+  '/hatuna': typeof HatunaRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/saba-savta': typeof SabaSavtaRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -66,13 +75,25 @@ export interface FileRoutesById {
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    '/' | '/bar-mitzva' | '/robots.txt' | '/saba-savta' | '/sitemap.xml'
+    | '/'
+    | '/bar-mitzva'
+    | '/hatuna'
+    | '/robots.txt'
+    | '/saba-savta'
+    | '/sitemap.xml'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/bar-mitzva' | '/robots.txt' | '/saba-savta' | '/sitemap.xml'
+  to:
+    | '/'
+    | '/bar-mitzva'
+    | '/hatuna'
+    | '/robots.txt'
+    | '/saba-savta'
+    | '/sitemap.xml'
   id:
     | '__root__'
     | '/'
     | '/bar-mitzva'
+    | '/hatuna'
     | '/robots.txt'
     | '/saba-savta'
     | '/sitemap.xml'
@@ -81,6 +102,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   BarMitzvaRoute: typeof BarMitzvaRoute
+  HatunaRoute: typeof HatunaRoute
   RobotsDottxtRoute: typeof RobotsDottxtRoute
   SabaSavtaRoute: typeof SabaSavtaRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
@@ -109,6 +131,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RobotsDottxtRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/hatuna': {
+      id: '/hatuna'
+      path: '/hatuna'
+      fullPath: '/hatuna'
+      preLoaderRoute: typeof HatunaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/bar-mitzva': {
       id: '/bar-mitzva'
       path: '/bar-mitzva'
@@ -129,6 +158,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   BarMitzvaRoute: BarMitzvaRoute,
+  HatunaRoute: HatunaRoute,
   RobotsDottxtRoute: RobotsDottxtRoute,
   SabaSavtaRoute: SabaSavtaRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,

@@ -5,6 +5,7 @@ const PAGES = [
   { path: "/", priority: "1.0" },
   { path: "/bar-mitzva", priority: "0.8" },
   { path: "/saba-savta", priority: "0.8" },
+  { path: "/hatuna", priority: "0.8" },
 ];
 
 export const Route = createFileRoute("/sitemap.xml")({

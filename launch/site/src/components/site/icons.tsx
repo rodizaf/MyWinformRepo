@@ -19,6 +19,9 @@ export { default as GiftIcon } from "@material-symbols/svg-400/rounded/redeem.sv
 export { default as CakeIcon } from "@material-symbols/svg-400/rounded/cake.svg?react";
 export { default as FamilyIcon } from "@material-symbols/svg-400/rounded/groups.svg?react";
 export { default as HeartIcon } from "@material-symbols/svg-400/rounded/favorite.svg?react";
+export { default as CelebrationIcon } from "@material-symbols/svg-400/rounded/celebration.svg?react";
+export { default as MusicIcon } from "@material-symbols/svg-400/rounded/music_note.svg?react";
+export { default as CoffeeIcon } from "@material-symbols/svg-400/rounded/local_cafe.svg?react";
 
 /** WhatsApp brand glyph (Simple Icons, CC0). */
 export function WhatsAppGlyph(props: SVGProps<SVGSVGElement>) {
