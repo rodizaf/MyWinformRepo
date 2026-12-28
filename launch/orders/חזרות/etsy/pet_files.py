@@ -5,6 +5,8 @@
                                                          4800x6000 JPG, 300 DPI, under 20 MB. Mixes the approved
                                                          portrait back in, so details the upscaler invented fade
   python3 pet_files.py compare PHOTO ART OUT.jpg         buyer's photo next to the portrait, for the check
+  python3 pet_files.py compare PHOTO PHOTO [PHOTO] ART OUT.jpg
+                                                         several pets: all the photos in a column next to the portrait
   python3 pet_files.py frame   ART OUT.jpg               3:4 first frame for the video model
   python3 pet_files.py video   RAW.mp4 ART OUT.mov [text]
                                                          back to 4:5, colours of the portrait, no sound, still text.
@@ -14,7 +16,9 @@
   python3 pet_files.py check   FILE [FILE ...]           size, type and file name against the Etsy limits
 
 [text] = --name "Biscuit" --years "2011 - 2026" --line "Best hiking buddy"
+       Several pets go in one --name, in quotes: --name "Milo, Luna & Bean". Long names get smaller letters
        The letters are light on a dark painting and dark on paper. To choose yourself: --ink dark or --ink light
+       Paws where the name goes? --fade melts the bottom into the background. Use it in preview AND in final
 ART is the portrait WITHOUT any text: the image model never writes the name, this script does.
 Needs: pip install pillow numpy pillow-heif opencv-python-headless, and ffmpeg for the video.
 """
@@ -81,8 +85,24 @@ def pick_ink(im, a):
         a.ink = 'light' if np.asarray(band).mean() < 125 else 'dark'
 
 
+def fade(im, a):
+    """--fade: the bottom melts into the background, so a name is easy to read when paws reach the strip."""
+    x = np.asarray(im, np.float32); h = len(x)
+    band = x[round(h * .88):, ::4].reshape(-1, 3); lum = band.mean(1)
+    calm = band[lum <= np.percentile(lum, 30)] if a.ink == 'light' else band[lum >= np.percentile(lum, 70)]
+    k = np.clip((np.arange(h) / h - .84) / .08, 0, 1); k = (k * k * (3 - 2 * k) * .92)[:, None, None]
+    return Image.fromarray((x * (1 - k) + calm.mean(0) * k + .5).clip(0, 255).astype(np.uint8))
+
+
 def with_text(im, a):
-    pick_ink(im, a); im = im.convert('RGBA'); im.alpha_composite(draw_text(im.size, a)); return im.convert('RGB')
+    pick_ink(im, a)
+    if a.fade: im = fade(im, a)
+    text = draw_text(im.size, a); box = text.getbbox()
+    if box:                                       # only a warning, the picture stays as it is
+        lum = np.asarray(im.convert('L').crop(box)); near = lum > 135 if a.ink == 'light' else lum < 120
+        if near.mean() > .03: print('WARNING: the letters cross paws or a dark patch. Look at the name. '
+                                    'Hard to read? Try --fade (free), or make the portrait again with an empty strip.')
+    im = im.convert('RGBA'); im.alpha_composite(text); return im.convert('RGB')
 
 
 def save(im, out, limit, dpi, q=95):
@@ -120,6 +140,14 @@ def final(a):
 
 
 def compare(a):
+    if len(a.files) > 3:                          # 2 or 3 pets in one portrait
+        *photos, art = [load(p) for p in a.files[:-1]]
+        art = art.resize((round(art.width * 2400 / art.height), 2400), Image.LANCZOS); n = len(photos)
+        h = (2400 - 20 * (n - 1)) // n
+        photos = [ImageOps.contain(i, (1100, h), Image.LANCZOS) for i in photos]
+        col = max(i.width for i in photos); out = Image.new('RGB', (col + 20 + art.width, 2400), 'white')
+        for k, i in enumerate(photos): out.paste(i, ((col - i.width) // 2, k * (h + 20) + (h - i.height) // 2))
+        out.paste(art, (col + 20, 0)); save(out, a.files[-1], 2 * MB, 72, 90); return
     ims = [load(p) for p in a.files[:2]]
     ims = [i.resize((round(i.width * 1500 / i.height), 1500), Image.LANCZOS) for i in ims]
     out = Image.new('RGB', (sum(i.width for i in ims) + 20, 1500), 'white')
@@ -213,5 +241,6 @@ if __name__ == '__main__':
     for x in ('name', 'years', 'line'): ap.add_argument('--' + x, default='')
     ap.add_argument('--original', help='the approved portrait before the upscale')
     ap.add_argument('--cut', default='', help='video only: seconds to take out, for example 3.33-3.75')
+    ap.add_argument('--fade', action='store_true', help='preview and final: calm background under the name')
     ap.add_argument('--ink', choices=['auto', *INK], default='auto')
     a = ap.parse_args(); globals()[a.do](a)
