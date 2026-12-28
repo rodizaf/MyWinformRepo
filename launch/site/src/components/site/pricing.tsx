@@ -1,7 +1,8 @@
-import { WHATSAPP_URL } from "../../content";
+import { WHATSAPP_CLIP_URL, WHATSAPP_SONG_URL } from "../../content";
 import { ArrowIcon, BoltIcon, CheckIcon } from "./icons";
 
 const SONG_FEATURES = [
+  "בית ופזמון בכתב לפני התשלום",
   "מילים מהסיפור שלכם",
   "2 גרסאות לבחירה",
   "שיר באורך של עד כ-3 דקות",
@@ -34,7 +35,7 @@ function FeatureList({ items, className = "" }: { items: string[]; className?: s
 /** Main package CTA: a full-width bar; the arrow disc grows and nudges forward on hover. */
 function OrderSongButton() {
   return (
-    <a href={WHATSAPP_URL} className="prc-order-main" target="_blank" rel="noopener noreferrer">
+    <a href={WHATSAPP_SONG_URL} className="prc-order-main" target="_blank" rel="noopener noreferrer">
       <span>להזמנת שיר אישי</span>
       <span className="prc-order-disc" aria-hidden="true">
         <ArrowIcon />
@@ -46,7 +47,7 @@ function OrderSongButton() {
 /** Secondary package CTA: an outline that floods with a warm tint from the start edge. */
 function OrderClipButton() {
   return (
-    <a href={WHATSAPP_URL} className="prc-order-clip" target="_blank" rel="noopener noreferrer">
+    <a href={WHATSAPP_CLIP_URL} className="prc-order-clip" target="_blank" rel="noopener noreferrer">
       <span>להזמנת שיר וקליפ</span>
       <ArrowIcon aria-hidden="true" />
     </a>
@@ -63,7 +64,7 @@ export function Pricing() {
             שיר אישי, ואם תרצו גם קליפ
           </h2>
           <p className="lead">
-            לעשרת הלקוחות הראשונים, בשתי החבילות יחד, יש מחיר השקה. התשלום מראש, בביט.
+            לעשרת הלקוחות הראשונים, בשתי החבילות יחד, יש מחיר השקה, ובית ופזמון בכתב לפני התשלום. אהבתם? רק אז משלמים, בביט.
           </p>
         </div>
 

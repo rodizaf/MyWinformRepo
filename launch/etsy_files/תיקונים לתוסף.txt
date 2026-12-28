@@ -6,7 +6,7 @@ The 23 corrected files are attached to this chat, or they are in the folder "ets
 RULES
 - Work in this order: part 1, part 2, part 3, part 4, part 5. After each part, save it and tell me in one line that it is done.
 - Do NOT publish the two drafts. Save them as drafts only.
-- Do not touch prices, payments, billing, bank details, ads or account settings.
+- Do not touch payments, billing, bank details, ads or account settings. The only price you change is the one in part 1, step 5.
 - Upload the new photos first. Delete the old photos only after all the new ones are visible in the editor. If a file does not upload, keep the old photos and tell me.
 - If a new text is not accepted, put the old text back and tell me.
 - If Etsy asks whether an image or video was made with AI, answer yes. If Etsy refuses an image, keep the current photos and tell me the exact message.
@@ -47,7 +47,8 @@ This is a digital file. Nothing is shipped. Please upload only photos you took o
 - "This digital item is made to order" is checked.
 - How it's made: I did / A finished product / With an AI generator.
 - The buyer still chooses a style (Watercolor, Oil painting, Line art, Royal portrait), must upload a photo, and can add the pet's name. If one of these is missing, do not publish the changes and tell me.
-5. Do not change the title, tags, category or price. Publish the changes to this listing. This is allowed because the listing is already live.
+5. Price: change it from 109 ILS to 69 ILS (Israeli shekels), the same for every style. This is the new regular price: do not create a sale, a coupon or a crossed-out price. If the price is shown in another currency, or if the shop asks for something else, stop and ask me.
+6. Do not change the title, tags or category. Publish the changes to this listing. This is allowed because the listing is already live.
 
 ==================================================
 PART 2: DRAFT, CUSTOM SONG
