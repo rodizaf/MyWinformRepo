@@ -104,7 +104,7 @@ Add these photos with their captions:
    Caption: We start with your photos and make a first draft with AI tools. The pets in this example are invented.
 
    about_2_human_check.jpg
-   Caption: A person compares the draft with the photo. Here there was too little white fur around the eyes. Invented example, made with AI tools.
+   Caption: A person checks the draft against the photo. Too little white fur around the eyes. Invented, AI-made example.
 
    about_3_revision.jpg
    Caption: We correct it and send you a preview, with 1 free revision. Invented example, made with AI tools.
