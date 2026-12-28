@@ -1,4 +1,4 @@
-"""Builds the short vertical videos (reels) that go with the January posts.
+"""Builds the short vertical videos (reels) that go with the January posts (reels 6 to 14).
 
 Usage: python3 make_reel.py 6 reel_6.mp4                     full video, 1080x1920, 30 fps
        python3 make_reel.py 6 check.jpg --still 1.5 8 20     single frames, for a quick look
@@ -23,13 +23,19 @@ W, H, FPS, SR = 1080, 1920, 30, 48000
 # background, text, small title, AI line, sound bars, button. Every reel has its own background, so they do not look alike in the profile.
 LOOKS = dict(cream=('#F6F1EA', '#2B2622', '#8F4A33', '#4A4440', '#C9785B', '#B05A3A'), sand=('#F3E0CB', '#2B2622', '#8A4229', '#4A3F38', '#BF6745', '#B05A3A'),
              rose=('#F0D8D1', '#2E2220', '#8A3730', '#4B3A37', '#BC5F50', '#A44A3B'), olive=('#E2E5D0', '#282A20', '#84442C', '#42453A', '#B96B4B', '#B05A3A'),
-             evening=('#33261F', '#FCF5EB', '#F2C09D', '#E2D7CB', '#E39572', '#BF5E3B'))
+             evening=('#33261F', '#FCF5EB', '#F2C09D', '#E2D7CB', '#E39572', '#BF5E3B'), mint=('#D5E7DC', '#22302A', '#84442C', '#3B4A43', '#B96B4B', '#B05A3A'),
+             night=('#22304A', '#FBF5EA', '#F2C79A', '#D9DDE6', '#E39572', '#BF5E3B'), butter=('#F6E2B0', '#2B2622', '#86431F', '#4A4032', '#BF6745', '#B05A3A'),
+             sky=('#CFDDE8', '#22282E', '#84442C', '#3A444C', '#B96B4B', '#B05A3A'))
 SAFE = (130, 225, 950, 1520)                                                          # apps cover the rest of the screen
 CX, CY, PW, PH, BORDER = 540, 845, 912, 700, 16                                       # the photo print
 TILT = [-1.5, 1.3, -1.0, 1.6, -1.3, 1.0, -1.7]
 NOTE = 'שיר לדוגמה, השמות והסיפור בדויים.<br>המילים, המוזיקה, הקול והתמונות נוצרו בעזרת AI'
 SONGS_NOTE = 'שירים לדוגמה, השמות והסיפורים בדויים.<br>המילים, המוזיקה, הקול והתמונות נוצרו בעזרת AI'
 PHONE = '<bdi dir=ltr>055-281-2632</bdi>'
+MIC = '<svg viewBox="0 0 24 24" width=62 height=62><circle cx=12 cy=12 r=12 fill="#B05A3A"/><path d="M9.3 7.2v9.6l7.6-4.8z" fill="#fff"/></svg>'
+BARS = ''.join(f'<i style="height:{h}px"></i>' for h in (14, 24, 38, 30, 46, 26, 16, 34, 50, 40, 22, 30, 44, 28, 18, 36, 26, 42, 32, 20, 14, 28, 38, 24, 14))
+OK = '<svg viewBox="0 0 24 24" width=84 height=84><circle cx=12 cy=12 r=12 fill="#5B7F4F"/><path d="M6.5 12.4l3.7 3.7 7.3-7.6" fill="none" stroke="#fff" stroke-width=2.4 stroke-linecap=round stroke-linejoin=round /></svg>'
+NO = '<svg viewBox="0 0 24 24" width=84 height=84><circle cx=12 cy=12 r=12 fill="#A9A19A"/><path d="M8 8l8 8M16 8l-8 8" stroke="#fff" stroke-width=2.4 stroke-linecap=round /></svg>'
 LOGO = '<h1>שיר לרגע</h1><div class=s>שירים אישיים, מהסיפור שלכם</div>'
 
 
@@ -72,10 +78,6 @@ def reel_6():                                     # post 4: five questions for g
 def reel_7():                                     # post 5: yes, it is AI, and this is the way
     a, at = cut(('barmitzvah', 28.96, 57.2)); T = lambda t: at(0, t)
     b, c, d, e, f = T(32.02), T(36.10), T(39.94), T(47.41), T(52.61)
-    mic = '<svg viewBox="0 0 24 24" width=62 height=62><circle cx=12 cy=12 r=12 fill="#B05A3A"/><path d="M9.3 7.2v9.6l7.6-4.8z" fill="#fff"/></svg>'
-    bars = ''.join(f'<i style="height:{h}px"></i>' for h in (14, 24, 38, 30, 46, 26, 16, 34, 50, 40, 22, 30, 44, 28, 18, 36, 26, 42, 32, 20, 14, 28, 38, 24, 14))
-    ok = '<svg viewBox="0 0 24 24" width=84 height=84><circle cx=12 cy=12 r=12 fill="#5B7F4F"/><path d="M6.5 12.4l3.7 3.7 7.3-7.6" fill="none" stroke="#fff" stroke-width=2.4 stroke-linecap=round stroke-linejoin=round /></svg>'
-    no = '<svg viewBox="0 0 24 24" width=84 height=84><circle cx=12 cy=12 r=12 fill="#A9A19A"/><path d="M8 8l8 8M16 8l-8 8" stroke="#fff" stroke-width=2.4 stroke-linecap=round /></svg>'
     return dict(name='reel_7_yes_ai', title='כן, זה AI', audio=a, fade=1.0, cover=1.6,
         pile=[(0, 'sample-barmitzvah|reel_photo_barmitzvah.jpg|sample-barmitzvah.webp', (.5, .5, 1.0), (.55, .42, 1.14)), (b, 'paper'),
               (d, 'reel_yard_saba.jpg', (.38, .56, 1.12), (.42, .5, 1.02)), (T(43.80), 'reel_yard_saba.jpg', (.62, .42, 1.35), (.68, .38, 1.6)),
@@ -84,7 +86,7 @@ def reel_7():                                     # post 5: yes, it is AI, and t
         text=[(0, b, 'top', '<h1 class=big>כן, זה AI.</h1><div class=s>אז מה בעצם אנחנו עושים?</div>', ''),
               (0, b, 'low', 'ככה סיפור קטן<br>הופך לשיר', ''),
               (b, c, 'top', '<div class=n>1</div><h1>מתחילים<br>מהסיפור שלכם</h1>', ''),
-              (b + .08, d - .1, 'bub', f'<div class=vm>{mic}<span class=bars>{bars}</span></div><p>״הוא משחק כדורגל בחצר עד שמחשיך. וסבא? יושב על הספסל ומריע לו.״</p><small>סיפור לדוגמה, המצאנו אותו</small>', ''),
+              (b + .08, d - .1, 'bub', f'<div class=vm>{MIC}<span class=bars>{BARS}</span></div><p>״הוא משחק כדורגל בחצר עד שמחשיך. וסבא? יושב על הספסל ומריע לו.״</p><small>סיפור לדוגמה, המצאנו אותו</small>', ''),
               (b + .3, d - .1, 'lines', '<i></i><i></i>', ''),
               (c, d, 'top', '<div class=n>2</div><h1>הופכים אותו<br>למילים</h1><div class=s>בעזרת AI, ואנחנו עורכים</div>', ''),
               (c + .35, d - .1, 'words', '<div><b>כדורגל בחצר</b> עד שהשמש נעלמת,</div><div><b>סבא על הספסל,</b> <b>מריע לך</b> באמת.</div>', ''),
@@ -93,8 +95,8 @@ def reel_7():                                     # post 5: yes, it is AI, and t
               *lyric([(T(40.02), 'כדורגל בחצר'), (T(41.50), 'עד שהשמש נעלמת,')], T(43.62)),
               *lyric([(T(43.81), 'סבא על הספסל,'), (T(45.44), 'מריע לך באמת.')], e),
               (e, f, 'top', '<div class=n>4</div><h1>בודקים כל שם,<br>אחד אחד</h1>', ''),
-              (e + .12, f, 'names', f'<div class=nm>{no}<span class=x>שולמית</span></div>', 'pop'),
-              (e + .95, f, 'names two', f'<div class=nm>{ok}<span>שלומית</span></div>', 'pop'),
+              (e + .12, f, 'names', f'<div class=nm>{NO}<span class=x>שולמית</span></div>', 'pop'),
+              (e + .95, f, 'names two', f'<div class=nm>{OK}<span>שלומית</span></div>', 'pop'),
               (e + 1.9, f, 'low', 'ואתם בוחרים<br>מתוך שתי גרסאות', ''),
               (f, None, 'top', LOGO, ''),
               (f + .3, None, 'end', f'<div class=l>שאלות? כתבו לנו, נענה בשמחה</div><span class=btn>וואטסאפ {PHONE}</span>', '')])
@@ -171,7 +173,97 @@ def reel_10():                                    # post 9: one week to family d
               (z + .25, None, 'end', f'<div class=l>שלחו לנו ״שיר״ עוד הערב</div><span class=btn>וואטסאפ {PHONE}</span>', '')])
 
 
-REELS = {'6': reel_6, '7': reel_7, '8': reel_8, '9': reel_9, '10': reel_10}
+def reel_11():                                    # Tue 5.1: one WhatsApp message, and the same three sentences sung
+    a, at = cut(('wedding', 74.85, 105.2)); T = lambda t: at(0, t)
+    n, q, m, z = T(82.95), T(89.70), T(96.90), T(100.15)
+    msg = lambda k: '<div class="msg%s">%s</div>' % ('' if k is None else ' hot', '<br>'.join(f'<b>{x}</b>' if i == k else x for i, x in enumerate((
+        'פעם נתקענו בצפון.', 'בלי דלק, בלי קליטה.', 'אני בלחץ, והיא צוחקת.'))))
+    return dict(name='reel_11_from_message', title='הודעה אחת בוואטסאפ, ומה יצא ממנה', look='mint', audio=a, fade=.9, cover=1.0,
+        pile=[(0, 'paper'), (n, 'reel_north_car.jpg', (.5, .5, 1.12), (.5, .5, 1.42)), (q, 'reel_north_car.jpg', (.5, .43, 1.75), (.51, .42, 1.95)),
+              (T(93.50), 'reel_north_car.jpg', (.54, .42, 2.3), (.545, .40, 2.6)), (m, 'reel_north_car.jpg', (.44, .41, 2.6), (.46, .42, 2.2)), (z, 'reel_home_dog.jpg', (.5, .5, 1.0), (.56, .44, 1.16))],
+        wave=(0, z),
+        text=[(0, n, 'top', '<h1>הודעה אחת<br>בוואטסאפ</h1><div class=s>תקשיבו מה יצא ממנה</div>', ''),
+              (0, n, 'chat', msg(None), ''), (T(77.83), n, 'chat', msg(0), 'sung'),
+              (0, n, 'fine', 'הודעה לדוגמה, המצאנו אותה', ''),
+              (0, 0, 'low', 'מזה אפשר<br>לעשות שיר', 'cover'),
+              (n, z, 'top', '<h1>ככה היא נשמעת<br>בתור שיר</h1>', ''),
+              (T(83.35), q, 'mini', '״בלי דלק, בלי קליטה״', ''), (q + .15, m, 'mini', '״אני בלחץ, והיא צוחקת״', ''),
+              *lyric([(T(76.14), 'את זוכרת את הפעם'), (T(77.83), 'שנתקענו בצפון,')], T(82.80)),
+              *lyric([(T(83.40), 'בלי דלק ובלי קליטה,'), (T(85.06), 'רק אנחנו והחלון.')], T(88.40)),
+              *lyric([(T(89.87), 'גם כשהכל השתבש,'), (T(93.54), 'את רק צחקת.')], T(95.80)),
+              (T(97.05), z, 'low', 'ואני ידעתי:', 'sung'), (z, T(105), 'cap', 'אותי כבר לקחת.', 'sung'),
+              (z, None, 'top', '<h1>ומה הסיפור<br>שלכם?</h1><div class=s>שיר לרגע, שירים אישיים מהסיפור שלכם</div>', ''),
+              (z + .2, None, 'end', f'<div class=l>שלחו לנו ״שיר״ בהודעה</div><span class=btn>וואטסאפ {PHONE}</span>', '')])
+
+
+def reel_12():                                    # Tue 12.1: parents of children who celebrate in 2027
+    a, at = cut(('barmitzvah', 43.62, 60.97), ('barmitzvah', 64.28, 71.74), xf=.14); T = lambda t: at(0, t); U = lambda t: at(1, t)
+    b, c, d, e, z = T(47.50), T(50.50), T(57.40), U(64.90), U(68.31)
+    return dict(name='reel_12_barmitzvah_2027', title='בר או בת מצווה ב-2027?', look='night', audio=a, fade=.9, cover=1.0,
+        pile=[(0, 'hero-mitzvah-1080.webp|post_6_mitzvah.jpg', (.5, .42, 1.0), (.52, .36, 1.16)), (b, 'reel_balcony_stars.jpg', (.6, .5, 1.1), (.66, .42, 1.42)),
+              (c, 'reel_dad_skateboard.jpg', (.5, .55, 1.06), (.38, .42, 1.5)),
+              (d, 'sample-barmitzvah|reel_photo_barmitzvah.jpg|sample-barmitzvah.webp', (.5, .5, 1.0), (.54, .42, 1.15)),
+              (e, 'reel_first_shoes.jpg', (.42, .6, 1.5), (.45, .58, 1.2)), (z, 'reel_first_shoes.jpg', (.5, .55, 1.04), (.56, .56, 1.3))],
+        wave=(0, z),
+        text=[(0, b, 'top', '<h1>בר או בת מצווה<br>ב-2027?</h1><div class=s>מה שמים בשיר עליהם</div>', ''),
+              (0, b, 'low', 'ארבעה דברים קטנים<br>שעושים אותו שלהם', ''),
+              (b, c, 'top', '<div class=n>1</div><h1>שאלה שהם<br>תמיד שואלים</h1>', ''),
+              *lyric([(T(47.61), 'ובלילות שאלת'), (T(49.20), 'על הכוכבים,')], c),
+              (c, d, 'top', '<div class=n>2</div><h1>משהו שהם<br>לימדו אתכם</h1>', ''),
+              *lyric([(T(50.58), 'ואנחנו למדנו ממך'), (T(52.88), 'דברים חדשים.')], T(57.15)),
+              (d, e, 'top', '<div class=n>3</div><h1>השם שלהם,<br>בפזמון</h1>', ''),
+              *lyric([(T(57.51), 'היום אתה בר מצווה,'), (T(59.67), 'איתי')], U(64.50)),
+              (e, z, 'top', '<div class=n>4</div><h1>משהו שחשוב לכם<br>שהם יזכרו</h1>', ''),
+              (U(65.27), z, 'low', 'תזכור מאיפה באת,', 'sung'), (z, None, 'cap', 'ותלך בדרך שלך', 'sung'),
+              (z, None, 'top', LOGO, ''),
+              (z + .2, None, 'end', f'<div class=l>חוגגים השנה? ספרו לנו עליהם</div><span class=btn>וואטסאפ {PHONE}</span>', '')])
+
+
+def reel_13():                                    # Thu 14.1: what to send us (and what nobody needs)
+    a, at = cut(('wedding', 105.0, 135.38)); T = lambda t: at(0, t)
+    b, c, d, z = T(108.35), T(112.15), T(124.50), T(130.10)
+    no = lambda s: f'<div class=row>{NO}<span class=off>{s}</span></div>'
+    return dict(name='reel_13_send_us', title='מה שולחים לנו?', look='butter', audio=a, fade=1.0, cover=1.0,
+        pile=[(0, 'cta-hatuna.webp', (.5, .4, 1.0), (.52, .36, 1.14)), (b, 'paper'), (c, 'paper'),
+              (d, 'hero-hatuna-1080.webp', (.5, .42, 1.0), (.5, .36, 1.16)), (z, 'cta-hatuna.webp', (.52, .37, 1.2), (.5, .4, 1.02))],
+        wave=(0, z),
+        text=[(0, b, 'top', '<h1>לא יודעים<br>לכתוב שיר?</h1><div class=s>מצוין, לא צריך</div>', ''),
+              (0, b, 'low', 'מספיקות<br>כמה הודעות', ''),
+              (b, c, 'top', '<h1>מה לא צריך</h1><div class=s>כדי להתחיל</div>', ''),
+              (b + .12, c, 'r1', no('חרוזים'), 'pop'), (T(109.35), c, 'r2', no('מילים יפות'), 'pop'), (T(110.35), c, 'r3', no('ערב פנוי'), 'pop'),
+              (c, d, 'top', '<h1>מה כן שולחים</h1><div class=s>דוגמה, עם תשובות שהמצאנו</div>', ''),
+              (c + .12, d, 'q1', '<em>למי השיר?</em><div class=msg>לנועה, לחתונה שלנו</div>', 'pop'),
+              (T(113.90), d, 'q2', f'<em>איך אומרים את השם?</em><div class="msg vm">{MIC}<span class=bars>{BARS}</span></div>', 'pop'),
+              (T(116.05), d, 'q3', '<em>שלושה זיכרונות</em><div class=msg>ערב גשם בבית קפה</div>', 'pop'),
+              (T(117.40), d, 'q4', '<div class=msg>הבדיחה הגרועה שלי</div>', 'pop'), (T(118.75), d, 'q5', '<div class=msg>נתקענו בצפון בלי דלק</div>', 'pop'),
+              (T(112.40), T(119.30), 'low', 'גם הודעות קוליות<br>זה מצוין', ''),
+              *lyric([(T(119.47), 'נועה,'), (T(121.13), 'היום אני אומר לך כן,')], T(124.40)),
+              (d, z, 'top', '<h1>קודם מקבלים<br>בית ופזמון בכתב</h1><div class=s>לפני שמשלמים. לעשרת הלקוחות הראשונים</div>', ''),
+              *lyric([(T(124.70), 'מתחת לחופה,'), (T(127.58), 'מול כולם, אני מוכן.')], z),
+              (z, None, 'top', '<h1>על מי יהיה<br>השיר שלכם?</h1><div class=s>שיר לרגע, שירים אישיים מהסיפור שלכם</div>', ''),
+              (z + .2, None, 'end', f'<div class=l>שלחו לנו ״שיר״, ונתחיל</div><span class=btn>וואטסאפ {PHONE}</span>', '')])
+
+
+def reel_14():                                    # Tue 19.1: a gift for the grandfather who needs nothing
+    a, at = cut(('barmitzvah', 39.75, 47.36), ('barmitzvah', 64.44, 84.2)); T = lambda t: at(0, t); U = lambda t: at(1, t)
+    b, c, d, z = T(43.70), U(64.62), U(71.70), U(77.25)
+    fill = lambda s: f'<div class=fill><span>{s}</span><i></i></div>'
+    return dict(name='reel_14_grandpa', title='סבא אמר שהוא לא צריך כלום', look='sky', audio=a, fade=1.0, cover=1.0,
+        pile=[(0, 'reel_saba_chair.jpg', (.56, .5, 1.02), (.62, .42, 1.2)), (b, 'reel_yard_saba.jpg', (.55, .5, 1.12), (.68, .4, 1.5)), (c, 'paper'),
+              (d, 'post_7_saba.jpg', (.5, .42, 1.0), (.42, .36, 1.18)), (z, 'post_7_saba.jpg', (.36, .33, 1.5), (.42, .37, 1.2))],
+        wave=(0, z),
+        text=[(0, b, 'top', '<h1>סבא אמר שהוא<br>לא צריך כלום</h1>', ''), (0, b, 'low', 'כמו בכל<br>יום הולדת', ''),
+              (b, c, 'top', '<h1>בשיר לנכד<br>סבא קיבל שורה אחת</h1>', ''),
+              *lyric([(T(43.81), 'סבא על הספסל,'), (T(45.30), 'מריע לך באמת.')], T(47.25)),
+              (c, d, 'top', '<h1 class=big>מגיע לו שיר</h1><div class=s>תשלימו את השורות, ויש לנו התחלה</div>', ''),
+              (c + .12, d, 'r1', fill('הוא תמיד אומר'), 'pop'), (U(66.9), d, 'r2', fill('הוא מתקן לבד'), 'pop'), (U(68.7), d, 'r3', fill('בכל ארוחה הוא מספר'), 'pop'),
+              (d, z, 'top', '<h1>ומהשורות האלה<br>עושים שיר עליו</h1><div class=s>ברקע: השיר לבר מצווה של הנכד</div>', ''),
+              *lyric([(U(71.80), 'ותדע שתמיד'), (U(75.60), 'יש בית')], z), (z, U(80.70), 'cap', 'שמחכה לך.', 'sung'),
+              (z, None, 'top', '<h1>מה סבא שלכם<br>תמיד אומר?</h1><div class=s>כתבו לנו בתגובות</div>', ''),
+              (z + .2, None, 'end', f'<div class=l>רוצים שיר עליו?</div><span class=btn>וואטסאפ {PHONE}</span>', '')])
+
+
+REELS = {'6': reel_6, '7': reel_7, '8': reel_8, '9': reel_9, '10': reel_10, '11': reel_11, '12': reel_12, '13': reel_13, '14': reel_14}
 
 CSS = '''@font-face{font-family:R;src:url(file://FONTS/rubik-hebrew.woff2);font-weight:300 900;unicode-range:U+0590-05FF,U+20AA,U+FB1D-FB4F}
 @font-face{font-family:R;src:url(file://FONTS/rubik-latin.woff2);font-weight:300 900;unicode-range:U+0000-024F,U+2000-206F}
@@ -194,7 +286,16 @@ body>div{position:absolute;left:110px;right:110px;display:flex;flex-direction:co
 .names{top:560px;height:250px}.names.two{top:860px}.nm{display:flex;align-items:center;gap:40px;font-size:128px;font-weight:700;line-height:1.2}.nm .x{color:#A9A19A;text-decoration:line-through;text-decoration-thickness:9px}
 .r1{top:528px;height:200px}.r2{top:745px;height:200px}.r3{top:962px;height:200px}.row{width:100%;display:flex;align-items:center;gap:34px;padding-right:26px}.row b{flex:none;width:108px;height:108px;border-radius:50%;background:#B05A3A;color:#fff;font-size:66px;line-height:108px}.row span{font-size:70px;font-weight:700}
 .d1{top:512px;height:326px}.d2{top:858px;height:326px}.dt{width:780px;background:#F6E7DC;border-radius:34px;padding:22px 0 26px}.dt strong{display:block;font-size:98px;line-height:1.12;color:#A34E2F}.dt em{display:block;font-style:normal;font-size:46px;font-weight:500;line-height:1.3}
-.ex{top:512px;height:664px;gap:6px}.ex strong{font-size:90px;line-height:1.15;color:#A34E2F}.ex em{font-style:normal;font-size:48px;font-weight:500}.ex p{font-size:62px;font-weight:700;line-height:1.24;margin:38px 0}.ex small{font-size:40px;line-height:1.35;color:#4A4440}'''
+.ex{top:512px;height:664px;gap:6px}.ex strong{font-size:90px;line-height:1.15;color:#A34E2F}.ex em{font-style:normal;font-size:48px;font-weight:500}.ex p{font-size:62px;font-weight:700;line-height:1.24;margin:38px 0}.ex small{font-size:40px;line-height:1.35;color:#4A4440}
+.msg{background:#DDF1CF;border-radius:34px 34px 34px 8px;padding:16px 34px;font-size:46px;line-height:1.3;font-weight:500;color:#22302A;text-align:right}.msg.vm{width:auto;padding:12px 30px}
+.chat{top:560px;height:420px;left:130px!important;right:130px!important}.chat .msg{font-size:68px;line-height:1.5;padding:34px 44px;width:790px;border-radius:44px 44px 44px 10px}.chat .msg b{font-weight:500}
+.chat .msg.hot{background:none;color:transparent}.chat .msg.hot b{color:#22302A;background:#F7C9A8;border-radius:14px;box-shadow:0 0 0 9px #F7C9A8}
+.fine{top:1030px;height:60px;font-size:36px;color:#84442C;font-weight:500}.mini{top:1108px;height:82px;left:50%!important;right:auto!important;transform:translateX(-50%);padding:0 40px;border-radius:40px 40px 40px 10px;background:#DDF1CF;color:#22302A;font-size:46px;font-weight:500}
+.cap{top:1096px;height:96px;left:50%!important;right:auto!important;transform:translateX(-50%);padding:0 44px;border-radius:48px;background:#FFFDF8;color:#2B2622;font-size:62px;font-weight:700}
+.off{color:#9A928B;text-decoration:line-through;text-decoration-thickness:7px}
+.q1,.q2,.q3,.q4,.q5{left:150px!important;right:150px!important;align-items:flex-start!important;gap:6px;justify-content:flex-start!important}.q1 em,.q2 em,.q3 em{font-style:normal;font-size:40px;line-height:50px;font-weight:700;color:#8F4A33}
+.q1{top:514px;height:140px}.q2{top:660px;height:140px}.q3{top:808px;height:140px}.q4{top:970px;height:92px}.q5{top:1076px;height:92px}
+.fill{width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:62px;padding:0 34px}.fill span{font-size:62px;line-height:1.1;font-weight:700}.fill i{width:100%;height:4px;border-radius:2px;background:#C9B8A8}'''
 
 JS = '''const {chromium}=require('playwright');const fs=require('fs');const d=process.argv[2];const J=JSON.parse(fs.readFileSync(d+'/t.json'));
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});let i=0;const out=[];

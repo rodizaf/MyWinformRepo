@@ -27,7 +27,7 @@ A full song (about 3 minutes) takes about 4 to 5 minutes per version on 4 cores.
 
 ## Reels
 
-`make_reel.py` builds the short videos for the January posts (reels 6 to 10), 1080x1920, about 25 to 30 seconds each.
+`make_reel.py` builds the short videos for the January posts (reels 6 to 14), 1080x1920, about 25 to 30 seconds each.
 
     python3 make_reel.py 9 reel_9.mp4                     # one video, about a minute and a half
     python3 make_reel.py 9 check.jpg --still 1 7.6 27     # single frames first
@@ -46,3 +46,7 @@ A full song (about 3 minutes) takes about 4 to 5 minutes per version on 4 cores.
 - Covers sit a little lower than the video itself, because the profile page cuts them to 3:4 and would touch the title.
 - The end of every run prints length, loudness (goal -14 LUFS) and true peak (under -1.5 dB). Then watch it once with sound.
 - Reel 10 has fixed dates (31.1, 1.2, 7.2). Change them in `reel_10()` before using it for another holiday.
+- Reel 12 says 2027. Reel 13 says that the verse and chorus before payment are for the first ten customers: take that line out of `reel_13()` after the tenth.
+- Do not end a reel of the bar mitzvah song on "ותדע שתמיד": it is half a sentence. Reel 12 stops one line earlier, reel 14 goes on to "שמחכה לך".
+- Reels 12 and 14 join two places of the same song. The places were chosen where rhythm and harmony match (offsets 3.45 s and 17.28 s between the two). Move both sides together, or the join will be heard.
+- Text parts for a message: `chat` (big bubble, `hot` marks one line), `mini` (bubble on a photo), `cap` (a sung line on the last photo, above the button).
