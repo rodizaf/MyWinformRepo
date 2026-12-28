@@ -21,12 +21,13 @@ Do not fill empty dates. Nothing may be scheduled for 27 January 2027.
 ==================================================
 WHERE THE AI LABEL IS (FOUND IN THE FIRST ROUND)
 ==================================================
-Facebook Page: [[FACEBOOK]]
-Instagram: [[INSTAGRAM]]
-TikTok: [[TIKTOK]]
-If a line says "not found" or "from my phone", schedule nothing on that network. Only look at what is there (part 1) and go on with the other networks.
-If the Instagram line names videos that I already posted or scheduled from my phone, they are done. Do not schedule them again, also if you do not see them.
-If one of these three lines still has double square brackets, I forgot to fill it in. Then do only part 1, change nothing, and ask me.
+Facebook Page: "Add AI label" in the form for a new reel on facebook.com, as the Page שיר לרגע. Meta Business Suite has no AI label, so do not schedule there.
+Instagram: "Add AI label" on the last screen on instagram.com. The switch "Schedule content" is on the same screen.
+TikTok: "AI-generated content" in TikTok Studio, under "Show more".
+If a label is not there any more, schedule nothing on that network and tell me.
+In the first round, on 28 and 29 December, videos 1 to 6 were scheduled on all three networks. Videos E and F were too far ahead then.
+SOUND ON INSTAGRAM: in the first round Instagram often wrote "Video has no audio" at the first try, although the files have sound. If you see this, throw away the form, upload again, and schedule only when it says "Sound on". If it does not help after three tries, skip that video on Instagram and tell me.
+If TikTok offers to turn on automatic checks, press Cancel, because this is a setting of the account.
 
 ==================================================
 RULES
@@ -55,12 +56,12 @@ RULES
 PART 1: LOOK, CHANGE NOTHING
 ==================================================
 1. Meta Business Suite (business.facebook.com). Choose the Page שיר לרגע. Open Content, then Posts & reels, and look at Published, Scheduled and Drafts, for the Facebook Page and for Instagram. If Instagram shirlarega does not appear there, do not connect it. Tell me.
-2. Instagram (instagram.com): open the profile shirlarega and look at the published videos. Videos that I scheduled from my phone may not be visible here. If you see a list of scheduled content, look at it too.
+2. Instagram (instagram.com): open the profile shirlarega and look at the published videos. If you see a list of scheduled content, look at it too.
 3. TikTok Studio (tiktok.com/tiktokstudio): open Posts and look at the published and the scheduled videos.
 4. On each network write down: what is published, what is scheduled and for when, and if there are drafts.
 5. Compare with my nine videos. The same video has the same first line of the caption, or the same picture and title. The file names can be different from the first round, so do not compare file names. A draft does not count as scheduled, and a post in a Facebook group does not count as published on the Page. Leave both as they are. If a video is already published or scheduled on a network, do not schedule it there again. If its date or time is different from my list, do not change it, only tell me.
 6. If you cannot open the scheduled list of a network, you cannot know what is there. Then schedule nothing on that network, and tell me.
-7. Write me a short list: which videos are missing on which network. This is your work list. Schedule only what is on it and attached. A network whose line above says "not found" or "from my phone" stays in the list only so that I know what is missing. Schedule nothing there. Then go on without waiting for me.
+7. Write me a short list: which videos are missing on which network. This is your work list. Schedule only what is on it and attached. Then go on without waiting for me.
 
 ==================================================
 PART 2: HOW TO SCHEDULE ON EACH NETWORK
@@ -140,7 +141,7 @@ START
 
 ואם בא לכם לשמוע את הסיפורים האלה בתור שיר, ספרו לנו בוואטסאפ 055-281-2632.
 
-התמונות בסרטון נוצרו בעזרת AI, וכך גם השירים שלנו.
+המשפחה בסרטון מומצאת. התמונות שלה נוצרו בעזרת AI, וכך גם השירים שלנו.
 
 #סבאוסבתא #ארוחתשישי #סיפורימשפחה #שיראישי
 END
@@ -225,7 +226,7 @@ START
 
 שבת שלום וט"ו בשבט שמח!
 
-שיר לרגע, שירים אישיים מהסיפור שלכם. השירים והתמונות נוצרים בעזרת AI.
+שיר לרגע, שירים אישיים מהסיפור שלכם. השירים והתמונות נוצרים בעזרת AI, והאנשים בסרטון מומצאים.
 
 #שבתשירה #טובשבט #שבתשלום #שיראישי
 END
@@ -267,7 +268,7 @@ START
 
 לוולנטיין שולחים את הסיפור עד יום ראשון, 7.2, ומשלמים עד יום שני, 8.2. שלחו לנו "שיר" בהודעה, או בוואטסאפ 055-281-2632.
 
-השירים והתמונות נוצרים בעזרת AI, ואת המילים אתם מאשרים לפני כן.
+השירים והתמונות נוצרים בעזרת AI, והזוג בסרטון מומצא. את המילים שלכם אתם מאשרים לפני כן.
 
 #יוםנישואים #ולנטיין #מתנהלבןזוג #שיראישי
 END
