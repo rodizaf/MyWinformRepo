@@ -1,4 +1,5 @@
-import { WHATSAPP_CLIP_URL, WHATSAPP_SONG_URL } from "../../content";
+import { PRICES, SONG_READY, WHATSAPP_CLIP_URL, WHATSAPP_SONG_URL } from "../../content";
+import { ClipSample } from "./clip-sample";
 import { ArrowIcon, BoltIcon, CheckIcon } from "./icons";
 
 const SONG_FEATURES = [
@@ -8,7 +9,7 @@ const SONG_FEATURES = [
   "שיר באורך של עד כ-3 דקות",
   "תיקון אחד במילים",
   "קובץ MP3 ודף מילים",
-  "מוכן תוך 3 ימי עבודה מהתשלום ומקבלת כל הפרטים",
+  `מוכן ${SONG_READY}`,
 ];
 
 const CLIP_FEATURES = [
@@ -33,9 +34,9 @@ function FeatureList({ items, className = "" }: { items: string[]; className?: s
 }
 
 /** Main package CTA: a full-width bar; the arrow disc grows and nudges forward on hover. */
-function OrderSongButton() {
+function OrderSongButton({ href }: { href: string }) {
   return (
-    <a href={WHATSAPP_SONG_URL} className="prc-order-main" target="_blank" rel="noopener noreferrer">
+    <a href={href} className="prc-order-main" target="_blank" rel="noopener noreferrer">
       <span>להזמנת שיר אישי</span>
       <span className="prc-order-disc" aria-hidden="true">
         <ArrowIcon />
@@ -45,16 +46,21 @@ function OrderSongButton() {
 }
 
 /** Secondary package CTA: an outline that floods with a warm tint from the start edge. */
-function OrderClipButton() {
+function OrderClipButton({ href }: { href: string }) {
   return (
-    <a href={WHATSAPP_CLIP_URL} className="prc-order-clip" target="_blank" rel="noopener noreferrer">
+    <a href={href} className="prc-order-clip" target="_blank" rel="noopener noreferrer">
       <span>להזמנת שיר וקליפ</span>
       <ArrowIcon aria-hidden="true" />
     </a>
   );
 }
 
-export function Pricing() {
+type PricingProps = { songUrl?: string; clipUrl?: string };
+
+export function Pricing({
+  songUrl = WHATSAPP_SONG_URL,
+  clipUrl = WHATSAPP_CLIP_URL,
+}: PricingProps) {
   return (
     <section className="prc" id="prices" aria-labelledby="prices-title">
       <div className="wrap">
@@ -64,7 +70,8 @@ export function Pricing() {
             שיר אישי, ואם תרצו גם קליפ
           </h2>
           <p className="lead">
-            לעשרת הלקוחות הראשונים, בשתי החבילות יחד, יש מחיר השקה, ובית ופזמון בכתב לפני התשלום. אהבתם? רק אז משלמים, בביט.
+            לעשרת הלקוחות הראשונים, בשתי החבילות יחד, יש מחיר השקה, ובית ופזמון בכתב לפני התשלום.
+            אהבתם? רק אז משלמים, בביט.
           </p>
         </div>
 
@@ -79,13 +86,14 @@ export function Pricing() {
             </p>
             <div className="prc-price">
               <span className="prc-now prc-now--xl">
-                <span className="prc-cur">₪</span>199
+                <span className="prc-cur">₪</span>
+                {PRICES.song.launch}
               </span>
-              <span className="prc-was">אחר כך ₪249</span>
+              <span className="prc-was">אחר כך ₪{PRICES.song.regular}</span>
             </div>
             <p className="prc-launch">מחיר השקה לעשרת הלקוחות הראשונים</p>
             <FeatureList items={SONG_FEATURES} />
-            <OrderSongButton />
+            <OrderSongButton href={songUrl} />
           </article>
 
           <article className="prc-card" aria-labelledby="pkg-clip">
@@ -95,15 +103,20 @@ export function Pricing() {
             <p className="prc-desc">השיר האישי, וקליפ מתמונות משפחתיות שחלק מהן מתעוררות לחיים.</p>
             <div className="prc-price">
               <span className="prc-now">
-                <span className="prc-cur">₪</span>379
+                <span className="prc-cur">₪</span>
+                {PRICES.clip.launch}
               </span>
-              <span className="prc-was">אחר כך ₪449</span>
+              <span className="prc-was">אחר כך ₪{PRICES.clip.regular}</span>
             </div>
-            <span className="prc-soon">בקרוב: דוגמה לקליפ</span>
+            <a href="#clip-sample" className="prc-watch">
+              לצפות בדוגמה לקליפ
+            </a>
             <FeatureList items={CLIP_FEATURES} />
-            <OrderClipButton />
+            <OrderClipButton href={clipUrl} />
           </article>
         </div>
+
+        <ClipSample />
 
         <div className="prc-express">
           <p className="prc-express-text">
@@ -114,7 +127,7 @@ export function Pricing() {
               מגיע תוך 4 ימי עבודה.
             </span>
           </p>
-          <span className="prc-express-tag">+₪100</span>
+          <span className="prc-express-tag">+₪{PRICES.express}</span>
         </div>
       </div>
     </section>

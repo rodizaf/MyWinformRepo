@@ -1,17 +1,23 @@
-import { WHATSAPP_LABEL, WHATSAPP_URL } from "../../content";
+import { CLOSING_OFFER, WHATSAPP_LABEL, WHATSAPP_URL } from "../../content";
 import { WhatsAppGlyph } from "./icons";
 
 /** Closing CTA: the brand terracotta pill, larger than elsewhere; lifts on hover, presses on tap. */
-function ClosingWhatsApp() {
+function ClosingWhatsApp({ href }: { href: string }) {
   return (
-    <a href={WHATSAPP_URL} className="cta-btn" target="_blank" rel="noopener noreferrer">
+    <a href={href} className="cta-btn" target="_blank" rel="noopener noreferrer">
       <WhatsAppGlyph className="cta-btn-glyph" />
       <span>{WHATSAPP_LABEL}</span>
     </a>
   );
 }
 
-export function FinalCta() {
+type FinalCtaProps = { title?: string; text?: string; whatsappUrl?: string };
+
+export function FinalCta({
+  title = "יש לכם סיפור? בואו נהפוך אותו לשיר.",
+  text = `ספרו לנו למי השיר ולאיזה אירוע. ${CLOSING_OFFER}`,
+  whatsappUrl = WHATSAPP_URL,
+}: FinalCtaProps) {
   return (
     <section className="cta" id="contact" aria-labelledby="cta-title">
       <div className="wrap">
@@ -29,12 +35,10 @@ export function FinalCta() {
           </div>
           <div className="cta-copy">
             <h2 id="cta-title" className="cta-title">
-              יש לכם סיפור? בואו נהפוך אותו לשיר.
+              {title}
             </h2>
-            <p className="cta-sub">
-              ספרו לנו למי השיר ולאיזה אירוע. תקבלו בית ופזמון בכתב, ורק אם אהבתם תשלמו.
-            </p>
-            <ClosingWhatsApp />
+            <p className="cta-sub">{text}</p>
+            <ClosingWhatsApp href={whatsappUrl} />
           </div>
         </div>
       </div>

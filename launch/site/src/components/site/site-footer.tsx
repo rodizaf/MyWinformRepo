@@ -1,14 +1,16 @@
 import { AI_DISCLOSURE } from "../../content";
-import { Brand, NAV } from "./site-header";
+import { Brand, NAV, type NavItem } from "./site-header";
 
-export function SiteFooter() {
+type SiteFooterProps = { nav?: NavItem[]; homeHref?: string };
+
+export function SiteFooter({ nav = NAV, homeHref = "#top" }: SiteFooterProps) {
   return (
     <footer className="ftr">
       <div className="wrap">
         <div className="ftr-top">
-          <Brand />
+          <Brand href={homeHref} />
           <nav className="ftr-nav" aria-label="קישורים בתחתית העמוד">
-            {NAV.map((item) => (
+            {nav.map((item) => (
               <a key={item.href} href={item.href} className="ftr-link">
                 {item.label}
               </a>

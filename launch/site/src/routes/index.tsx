@@ -1,30 +1,20 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { FAQ } from "../content";
+import { canonicalHead } from "../page-head";
 import { SiteHeader } from "../components/site/site-header";
 import { Hero } from "../components/site/hero";
 import { SamplePlayers } from "../components/site/sample-players";
 import { HowItWorks } from "../components/site/how-it-works";
 import { Pricing } from "../components/site/pricing";
 import { Occasions } from "../components/site/occasions";
-import { Faq } from "../components/site/faq";
+import { Faq, FaqJsonLd } from "../components/site/faq";
 import { FinalCta } from "../components/site/final-cta";
 import { SiteFooter } from "../components/site/site-footer";
 import { StickyWhatsApp } from "../components/site/sticky-whatsapp";
 
 export const Route = createFileRoute("/")({
   // Title, description and social tags come from the root route (app-meta.json).
+  head: () => canonicalHead("/"),
   component: Index,
-});
-
-const faqJsonLd = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  inLanguage: "he",
-  mainEntity: FAQ.map((item) => ({
-    "@type": "Question",
-    name: item.q,
-    acceptedAnswer: { "@type": "Answer", text: item.a },
-  })),
 });
 
 function Index() {
@@ -45,7 +35,7 @@ function Index() {
       </main>
       <SiteFooter />
       <StickyWhatsApp />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqJsonLd }} />
+      <FaqJsonLd />
     </>
   );
 }

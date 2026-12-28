@@ -130,26 +130,34 @@ function TrackCard({
   );
 }
 
-export function SamplePlayers() {
+type SamplePlayersProps = { tracks?: SampleTrack[]; title?: string; lead?: string };
+
+export function SamplePlayers({
+  tracks = SAMPLE_TRACKS,
+  title = "איך זה נשמע",
+  lead = "שלושה שירים שהכנו כדוגמה, כל אחד לרגע אחר. לחצו על הכפתור והקשיבו.",
+}: SamplePlayersProps) {
   const [activeId, setActiveId] = useState<string | null>(null);
+  const single = tracks.length === 1;
 
   return (
     <section className="smp" id="samples" aria-labelledby="samples-title">
       <div className="wrap">
         <div className="sec-head">
           <h2 id="samples-title" className="h2">
-            איך זה נשמע
+            {title}
           </h2>
-          <p className="lead">שלושה שירים שהכנו כדוגמה, כל אחד לרגע אחר. לחצו על הכפתור והקשיבו.</p>
+          <p className="lead">{lead}</p>
         </div>
-        <ul className="smp-grid">
-          {SAMPLE_TRACKS.map((track) => (
+        <ul className={`smp-grid${single ? " smp-grid--single" : ""}`}>
+          {tracks.map((track) => (
             <TrackCard key={track.id} track={track} activeId={activeId} onActivate={setActiveId} />
           ))}
         </ul>
         <p className="smp-note">
-          * אלה שירים לדוגמה. השמות והסיפורים בהם בדויים, והמילים, המוזיקה, השירה והתמונות נוצרו
-          בעזרת כלי AI.
+          {single
+            ? "* זה שיר לדוגמה. השמות והסיפור בו בדויים, והמילים, המוזיקה, השירה והתמונה נוצרו בעזרת כלי AI."
+            : "* אלה שירים לדוגמה. השמות והסיפורים בהם בדויים, והמילים, המוזיקה, השירה והתמונות נוצרו בעזרת כלי AI."}
         </p>
       </div>
     </section>

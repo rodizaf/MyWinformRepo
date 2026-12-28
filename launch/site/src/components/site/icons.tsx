@@ -13,6 +13,13 @@ export { default as ForumIcon } from "@material-symbols/svg-400/rounded/forum.sv
 export { default as EditNoteIcon } from "@material-symbols/svg-400/rounded/edit_note.svg?react";
 export { default as FavoriteIcon } from "@material-symbols/svg-400/rounded/favorite-fill.svg?react";
 
+export { default as DoorIcon } from "@material-symbols/svg-400/rounded/door_open.svg?react";
+export { default as SlideshowIcon } from "@material-symbols/svg-400/rounded/slideshow.svg?react";
+export { default as GiftIcon } from "@material-symbols/svg-400/rounded/redeem.svg?react";
+export { default as CakeIcon } from "@material-symbols/svg-400/rounded/cake.svg?react";
+export { default as FamilyIcon } from "@material-symbols/svg-400/rounded/groups.svg?react";
+export { default as HeartIcon } from "@material-symbols/svg-400/rounded/favorite.svg?react";
+
 /** WhatsApp brand glyph (Simple Icons, CC0). */
 export function WhatsAppGlyph(props: SVGProps<SVGSVGElement>) {
   return (

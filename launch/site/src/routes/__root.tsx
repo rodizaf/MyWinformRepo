@@ -10,7 +10,6 @@ import { useEffect, type ReactNode } from "react";
 
 import siteCss from "../site.css?url";
 import { reportHiggsfieldError } from "../lib/higgsfield-error-reporting";
-import { SITE_URL } from "../content";
 // Page metadata (browser <title>/favicon + social og: tags) committed into the
 // repo and read at BUILD time, with no runtime fetch.
 import appMetaJson from "../app-meta.json";
@@ -53,6 +52,7 @@ function toOwnAssetUrl(value: string | null | undefined): string | null {
   }
 }
 
+/** Shared head. Each route adds its own og:url and canonical link (see page-head.ts). */
 function buildHead(meta: AppMeta) {
   const ogTitle = meta.og_title ?? DEFAULT_TITLE;
   const title = `${ogTitle} | ${TAB_TAGLINE}`;
@@ -75,7 +75,6 @@ function buildHead(meta: AppMeta) {
       { property: "og:title", content: ogTitle },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: `${SITE_URL}/` },
       { name: "twitter:card", content: ogImage ? "summary_large_image" : "summary" },
       { name: "twitter:title", content: ogTitle },
       { name: "twitter:description", content: description },
@@ -104,7 +103,6 @@ function buildHead(meta: AppMeta) {
       { rel: "icon", href: "/favicon-16.png", type: "image/png", sizes: "16x16" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
       { rel: "manifest", href: "/site.webmanifest" },
-      { rel: "canonical", href: `${SITE_URL}/` },
     ],
   };
 }

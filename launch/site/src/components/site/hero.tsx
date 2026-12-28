@@ -1,12 +1,18 @@
-import { HERO_POINTS, SAMPLE_TRACKS, WHATSAPP_LABEL, WHATSAPP_URL } from "../../content";
+import { Fragment } from "react";
+import {
+  FIRST_TEN_NOTE,
+  HERO_POINTS,
+  HOME_HERO,
+  WHATSAPP_LABEL,
+  WHATSAPP_URL,
+  type HeroContent,
+} from "../../content";
 import { ArrowIcon, CheckIcon, PlayIcon, WhatsAppGlyph } from "./icons";
 
-const FEATURED = SAMPLE_TRACKS[1];
-
 /** Hero primary CTA: a filled terracotta pill; the glyph tilts on hover, the pill presses on tap. */
-function HeroWhatsApp() {
+function HeroWhatsApp({ href }: { href: string }) {
   return (
-    <a href={WHATSAPP_URL} className="hero-wa" target="_blank" rel="noopener noreferrer">
+    <a href={href} className="hero-wa" target="_blank" rel="noopener noreferrer">
       <WhatsAppGlyph className="hero-wa-glyph" />
       <span>{WHATSAPP_LABEL}</span>
     </a>
@@ -24,7 +30,7 @@ function HeroHowLink() {
 }
 
 /** A "now playing" card on the photo that jumps to the sample players. */
-function HeroSampleChip() {
+function HeroSampleChip({ title }: { title: string }) {
   return (
     <a href="#samples" className="hero-chip">
       <span className="hero-chip-play" aria-hidden="true">
@@ -32,7 +38,7 @@ function HeroSampleChip() {
       </span>
       <span className="hero-chip-text">
         <span className="hero-chip-kicker">האזינו לשיר לדוגמה</span>
-        <span className="hero-chip-title">{FEATURED.title}</span>
+        <span className="hero-chip-title">{title}</span>
       </span>
       <span className="hero-chip-wave" aria-hidden="true">
         {[9, 16, 11, 20, 13, 18, 8, 15, 10].map((h, i) => (
@@ -43,37 +49,57 @@ function HeroSampleChip() {
   );
 }
 
-export function Hero() {
+type HeroProps = {
+  content?: HeroContent;
+  whatsappUrl?: string;
+  /** Inner pages have longer headlines, set a size smaller. */
+  compact?: boolean;
+};
+
+export function Hero({
+  content = HOME_HERO,
+  whatsappUrl = WHATSAPP_URL,
+  compact = false,
+}: HeroProps) {
+  const { eyebrow, title, sub, image, track } = content;
+
   return (
     <section className="hero" id="top" aria-labelledby="hero-title">
       <div className="hero-grid">
         <div className="hero-media">
           <img
-            src="/assets/photos/hero-savta-1200.webp"
-            srcSet="/assets/photos/hero-savta-720.webp 720w, /assets/photos/hero-savta-1200.webp 1200w"
+            src={image.src}
+            srcSet={image.srcSet}
             sizes="(min-width: 960px) 46vw, 100vw"
-            width={1200}
-            height={1500}
-            alt="סבתא שומעת שיר שנוצר בשבילה, יד על הלב, ולצידה הבת והנכד מחייכים"
+            width={image.width}
+            height={image.height}
+            alt={image.alt}
             fetchPriority="high"
             decoding="async"
             className="hero-img"
+            style={image.position ? { objectPosition: image.position } : undefined}
           />
-          <HeroSampleChip />
+          <HeroSampleChip title={track.title} />
         </div>
 
         <div className="hero-copy">
-          <p className="hero-eyebrow">שיר מקורי, רק בשבילכם</p>
-          <h1 id="hero-title" className="hero-title">
-            לסיפור שלכם <br />
-            מגיע שיר משלו
+          <p className="hero-eyebrow">{eyebrow}</p>
+          <h1 id="hero-title" className={`hero-title${compact ? " hero-title--compact" : ""}`}>
+            {title.map((line, i) => (
+              <Fragment key={line}>
+                {i > 0 ? (
+                  <>
+                    {" "}
+                    <br />
+                  </>
+                ) : null}
+                {line}
+              </Fragment>
+            ))}
           </h1>
-          <p className="hero-sub">
-            ספרו לנו על מי שאתם אוהבים, ואנחנו נהפוך את זה לשיר אישי עם השם, הזיכרונות והמשפטים שרק
-            אצלכם אומרים.
-          </p>
+          <p className="hero-sub">{sub}</p>
           <div className="hero-actions">
-            <HeroWhatsApp />
+            <HeroWhatsApp href={whatsappUrl} />
             <HeroHowLink />
           </div>
           <ul className="hero-points">
@@ -84,6 +110,7 @@ export function Hero() {
               </li>
             ))}
           </ul>
+          <p className="hero-note">{FIRST_TEN_NOTE}</p>
         </div>
       </div>
     </section>

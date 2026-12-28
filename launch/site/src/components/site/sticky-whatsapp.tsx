@@ -8,7 +8,7 @@ import { WhatsAppGlyph } from "./icons";
  * never doubles a WhatsApp button already on screen. No slide animation: the
  * page is static by design.
  */
-export function StickyWhatsApp() {
+export function StickyWhatsApp({ href = WHATSAPP_URL }: { href?: string }) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -38,7 +38,7 @@ export function StickyWhatsApp() {
       aria-hidden={visible ? undefined : true}
     >
       <a
-        href={WHATSAPP_URL}
+        href={href}
         className="sticky-wa-btn"
         target="_blank"
         rel="noopener noreferrer"
