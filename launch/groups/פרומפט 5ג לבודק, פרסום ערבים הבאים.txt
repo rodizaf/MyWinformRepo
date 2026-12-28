@@ -88,17 +88,17 @@ POST 2
 GROUP: חתונות * בר/ת מצווה * חינות - הקבוצה הרשמית | facebook.com/groups/1499550833684335
 NOT BEFORE: Tuesday, 29 December 2026
 VIDEO: 02_reel_1_barmitzvah.mp4
-THE RULE: "חובה לצרף מספר טלפון לפוסט. * פרסום אחד ביומיים בלבד. * לא מפרסמים משהו שלא קשור לבר מצווה/בת מצווה."
+THE RULE: "חובה לצרף מספר טלפון לפוסט. * פרסום אחד ביומיים בלבד. * לא מפרסמים משהו שלא קשור לבר מצווה/בת מצווה." And also: "יש עדיפות לתוכן מקורי בקבוצה ולא שיתופים מדפים אחרים. אנחנו רוצים דף עם תוכן איכותי, טיפים ללקוחות, מבצעים בלעדיים ולא לוח מודעות."
 START
-עוד לא בחרתם שיר לכניסה לאולם?
+שני דברים שכדאי לבדוק לפני שבוחרים שיר לכניסה לאולם:
 
-אפשר להיכנס עם שיר על הילד או הילדה: השם בפזמון, ובבתים הדברים שרק אתם מכירים, כמו השאלות לפני השינה, הכדורגל בחצר וסבא שמריע מהספסל.
+כמה זמן לוקח ללכת מהדלת עד הרחבה. אם זו חצי דקה, בקשו מהתקליטן להתחיל מהפזמון.
 
-מספרים לי בוואטסאפ, גם בהודעה קולית, ואני מכין מזה שיר לבר או בת מצווה. עשרת הלקוחות הראשונים מקבלים קודם בית ופזמון בכתב, ומשלמים 199 ש"ח רק אם אהבו. אחריהם המחיר יהיה 249.
+ומה עונים שלושה אנשים במשפחה, כל אחד לבד, על השאלה "מה הכי מזכיר לכם את הילד או הילדה?". תשובה שחוזרת פעמיים שייכת לפזמון.
 
-השיר נוצר בעזרת AI. אני עורך את המילים ומקשיב לו לפני שהוא נשלח. את איתי מהסרטון ואת הסיפור שלו המצאתי.
+רוצים שיר שנכתב מהתשובות האלה? שלחו לי אותן בוואטסאפ, 055-281-2632, ואכין מהן שיר לבר או בת מצווה. עשרת הלקוחות הראשונים מקבלים קודם בית ופזמון בכתב, ומשלמים 199 ש"ח רק אם אהבו. אחריהם המחיר יהיה 249.
 
-וואטסאפ: 055-281-2632
+השיר נוצר בעזרת AI, ואני עורך את המילים. את איתי מהסרטון ואת הסיפור שלו המצאתי.
 END
 
 ------------------------------------------------------------
@@ -124,7 +124,7 @@ END
 POST 4
 ------------------------------------------------------------
 GROUP: חגיגה בהפתעה - מתנות, אטרקציות, נופשים ורעיונות מיוחדים ומקוריים לכל אירוע | facebook.com/groups/1016359855136059
-NOT BEFORE: Sunday, 3 January 2027
+NOT BEFORE: Tuesday, 29 December 2026
 VIDEO: 04_reel_11_from_message.mp4
 THE RULE: "פרסום רעיונות מקוריים למתנות ימי הולדת ובכלל"
 START
@@ -143,7 +143,7 @@ END
 POST 5
 ------------------------------------------------------------
 GROUP: אמהות מתכננות בר מצווה | facebook.com/groups/1161939582440056
-NOT BEFORE: Tuesday, 5 January 2027
+NOT BEFORE: Sunday, 3 January 2027
 VIDEO: 05_reel_12_barmitzvah_2027.mp4
 THE RULE: On 28 December no rule about businesses was visible, and suppliers posted there all the time. Skip only if you now see a rule that forbids it, or a rule for women only.
 START
@@ -181,7 +181,7 @@ END
 POST 7
 ------------------------------------------------------------
 GROUP: אמהות רחובותיות ממליצות | facebook.com/groups/596482554208406
-NOT BEFORE: Thursday, 7 January 2027
+NOT BEFORE: Tuesday, 5 January 2027
 VIDEO: 07_reel_5_clip_savta80.mp4
 THE RULE: On 28 December no rule about businesses was visible, and almost only businesses posted there. Skip only if you now see a rule that forbids it, or a rule for women only.
 START
@@ -220,7 +220,7 @@ END
 POST 9
 ------------------------------------------------------------
 GROUP: רק_ברחובות | facebook.com/groups/Advertisingsurroundingstreets
-NOT BEFORE: Sunday, 10 January 2027
+NOT BEFORE: Thursday, 7 January 2027
 VIDEO: 09_reel_13_send_us.mp4
 THE RULE: On 28 December no rule about businesses was visible, and businesses posted there all the time. Skip only if you now see a rule that forbids it.
 START

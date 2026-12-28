@@ -3,7 +3,7 @@ You are helping me with my Facebook page, "שיר לרגע" (personal songs in H
 A post that did not go up is a small problem. A wrong post, a second post or a post from my personal profile is a big one. If you are not sure, do not click. Write to me in simple Hebrew, short, without long dashes. If you need my approval to work on facebook.com, ask me now.
 
 WHEN: 29, 30 or 31 December 2026, between 18:30 and 22:30, Israel time. On another day or at another hour publish nothing and tell me. If you cannot tell the date or the hour in Israel, ask me.
-FILE: 02_reel_1_barmitzvah.mp4, attached to this chat. It belongs only to POST B. A small addition to the name, such as (1), is fine. If the file is missing, tell me at once, so that I can attach it while you do POST A. Still missing when POST A is done? Skip POST B.
+FILES, attached to this chat: 02_reel_1_barmitzvah.mp4 belongs only to POST A, and 04_reel_11_from_message.mp4 belongs only to POST B. A small addition to the name, such as (1), is fine. If a file is missing, tell me at once, so that I can attach it. If it is still missing when you need it, skip that post.
 
 RULES FOR THE WHOLE RUN
 - Switch to the page first: the small round picture at the top right, the list of profiles, "שיר לרגע". If you cannot switch, stop. Another page may be active when you start. Do nothing with it, only switch away from it, and back to it at the end.
@@ -22,10 +22,10 @@ STEPS FOR EACH POST
 2. Never twice. Skip this post if the group already has a post of "שיר לרגע", of any kind. Look in both places: search the group for the name, and open the list of the page's own content in the group (usually "Your content", in Hebrew התוכן שלך): published, waiting for approval, declined and removed. Comments do not count. If one of the two places does not open and the other shows no post, ask me: "האם כבר שלחנו פוסט לקבוצה הזאת?" and wait. To this question "לא" means go on, and "כן" means skip this post. If neither place opens, skip the post.
 3. Read the rules, the description and the pinned post again, now. Under each post I wrote the rule that we rely on. Skip the post if the rules changed and no longer allow it, allow it only on another day or in a special thread, ask for something that the post does not have, do not let pages publish, or forbid content made with AI.
 4. Open the box for a new post in the group itself. Choose an ordinary post. If the group offers only a form for selling an item, close it and skip. Paste the text exactly as written, with the empty lines. Do not translate, shorten or correct it, and do not use a writing tool of Facebook.
-5. POST B needs the video. POST A has no video and no picture. Do not add one. Wait until the upload is complete. If the file is missing or does not upload after two tries, do not publish without it: skip the post. If Facebook turns the video into a reel and wants to show it also on our page, in a story or in other groups, turn that off. If you cannot, skip.
-6. AI label: if Facebook offers an AI label for the video, or asks if it was made with AI, turn it on or answer yes. If there is no label, go on, because the text and the video say it, and write that in the report. A post without a video needs no label. Compare the whole text with the text here. Remove a preview, a tag, a location, a background color or another group, if Facebook added one.
-7. Show me the post. Write: "הפוסט מוכן. קבוצה: [the name]. שם על הפוסט: שיר לרגע. סרטון: [the file, or בלי]. לפרסם?" and wait. Only the word "כן", written by me in this chat, is an approval. Each of the two posts needs its own "כן". If I write "לא", throw the draft away and go on. If I ask for a change, make it and show me again.
-8. Just before the click check again: it is still the right day and before 22:30, the name on the post is "שיר לרגע", the group is right, the text is complete, and the right video is attached if the post has one. If you see the name of a private person or "anonymous", close it and stop everything.
+5. Attach the video of this post, and only this one. Wait until the upload is complete. If the file is missing or does not upload after two tries, do not publish without it: skip the post. If Facebook turns the video into a reel and wants to show it also on our page, in a story or in other groups, turn that off. If you cannot, skip.
+6. AI label: if Facebook offers an AI label for the video, or asks if it was made with AI, turn it on or answer yes. If there is no label, go on, because the text and the video say it, and write that in the report. Compare the whole text with the text here. Remove a preview, a tag, a location, a background color or another group, if Facebook added one.
+7. Show me the post. Write: "הפוסט מוכן. קבוצה: [the name]. שם על הפוסט: שיר לרגע. סרטון: [the file]. לפרסם?" and wait. Only the word "כן", written by me in this chat, is an approval. Each of the two posts needs its own "כן". If I write "לא", throw the draft away and go on. If I ask for a change, make it and show me again.
+8. Just before the click check again: it is still the right day and before 22:30, the name on the post is "שיר לרגע", the group is right, the text is complete, and the right video is attached. If you see the name of a private person or "anonymous", close it and stop everything.
 9. Click Post ONE time. If you are not sure that it worked, do not click again. Reload the group and look for the post there and among the posts that wait for approval.
 10. Write me one line: "פורסם", "ממתין לאישור מנהל" or "לא פורסם", and the hour.
 
@@ -33,43 +33,41 @@ BETWEEN THE TWO POSTS
 After a post went up or was sent for approval, let about 10 minutes pass before the next click on Post. Use the time for steps 1 to 6 of the second post. If I write "כן" too early, wait until the 10 minutes are over. If you cannot wait by yourself, tell me at what hour to write "המשך".
 
 ============================================================
-POST A: the community post, without video
+POST A: with the video 02_reel_1_barmitzvah.mp4
 ============================================================
-GROUP: איך אתה יודע שאתה רחובותי | facebook.com/groups/16509128653
-THE RULE: We know this sentence from the rules: "הפרסום בקבוצה הוא אך ורק האישור ותיאום מראש". It speaks about advertising. This post sells nothing: it has no price, no phone number and no link. So this sentence alone is not a reason to skip. Skip if the rules say that also a post that is not advertising needs coordination first, that a page may not write posts, or that AI is not allowed.
+GROUP: חתונות * בר/ת מצווה * חינות - הקבוצה הרשמית | facebook.com/groups/1499550833684335
+THE RULE: "חובה לצרף מספר טלפון לפוסט. * פרסום אחד ביומיים בלבד. * לא מפרסמים משהו שלא קשור לבר מצווה/בת מצווה." And also: "יש עדיפות לתוכן מקורי בקבוצה ולא שיתופים מדפים אחרים. אנחנו רוצים דף עם תוכן איכותי, טיפים ללקוחות, מבצעים בלעדיים ולא לוח מודעות." Our post has a phone number, a tip, and speaks only about bar and bat mitzvah. It is a new post with its own video, not a share from our page.
 
 TEXT, between START and END, without these two words:
 START
-השם של הקבוצה הזאת הוא שאלה. בואו נענה עליה בשיר.
+שני דברים שכדאי לבדוק לפני שבוחרים שיר לכניסה לאולם:
 
-כתבו כאן זיכרון אחד מרחובות, משפט או שניים. למשל:
+כמה זמן לוקח ללכת מהדלת עד הרחבה. אם זו חצי דקה, בקשו מהתקליטן להתחיל מהפזמון.
 
-מה היה בסוף הרחוב שלכם לפני שבנו שם.
-מה חשבתם בגיל שש שיש בתוך הביצה של מכון ויצמן.
-איך הסברתם לשליח בטלפון שאתם גרים ברחוב ברחובות.
+ומה עונים שלושה אנשים במשפחה, כל אחד לבד, על השאלה "מה הכי מזכיר לכם את הילד או הילדה?". תשובה שחוזרת פעמיים שייכת לפזמון.
 
-רק בלי שמות של שכנים. חלקם עוד גרים שם.
+רוצים שיר שנכתב מהתשובות האלה? שלחו לי אותן בוואטסאפ, 055-281-2632, ואכין מהן שיר לבר או בת מצווה. עשרת הלקוחות הראשונים מקבלים קודם בית ופזמון בכתב, ומשלמים 199 ש"ח רק אם אהבו. אחריהם המחיר יהיה 249.
 
-גילוי נאות: אני גר ליד רחובות, לא בתוכה, ומכין שירים בעזרת AI. את המילים אני עורך בעצמי. אם יתאספו מספיק זיכרונות, אכין מהם שיר אחד על העיר ואביא אותו לכאן, במתנה לקבוצה.
+השיר נוצר בעזרת AI, ואני עורך את המילים. את איתי מהסרטון ואת הסיפור שלו המצאתי.
 END
 
 ============================================================
-POST B: with the video 02_reel_1_barmitzvah.mp4
+POST B: with the video 04_reel_11_from_message.mp4
 ============================================================
-GROUP: חתונות * בר/ת מצווה * חינות - הקבוצה הרשמית | facebook.com/groups/1499550833684335
-THE RULE: "חובה לצרף מספר טלפון לפוסט. * פרסום אחד ביומיים בלבד. * לא מפרסמים משהו שלא קשור לבר מצווה/בת מצווה." Our post has a phone number and speaks only about bar and bat mitzvah.
+GROUP: חגיגה בהפתעה - מתנות, אטרקציות, נופשים ורעיונות מיוחדים ומקוריים לכל אירוע | facebook.com/groups/1016359855136059
+THE RULE: "פרסום רעיונות מקוריים למתנות ימי הולדת ובכלל"
 
 TEXT, between START and END, without these two words:
 START
-עוד לא בחרתם שיר לכניסה לאולם?
+רעיון להפתעה לבן או לבת הזוג: שיר על הפעם שבה הכול השתבש.
 
-אפשר להיכנס עם שיר על הילד או הילדה: השם בפזמון, ובבתים הדברים שרק אתם מכירים, כמו השאלות לפני השינה, הכדורגל בחצר וסבא שמריע מהספסל.
+בסרטון יש הודעת וואטסאפ אחת, על נסיעה בלי דלק ובלי קליטה, ומה שיצא ממנה בתור שיר. את הסיפור ואת הזוג המצאתי.
 
-מספרים לי בוואטסאפ, גם בהודעה קולית, ואני מכין מזה שיר לבר או בת מצווה. עשרת הלקוחות הראשונים מקבלים קודם בית ופזמון בכתב, ומשלמים 199 ש"ח רק אם אהבו. אחריהם המחיר יהיה 249.
+ספרו לי סיפור כזה שלכם, ואכין ממנו שיר בעזרת AI. ככה זה אצלי: אני עורך את המילים, אתם מאשרים אותן, ורק אז אני מכין את השיר, בשתי גרסאות לבחירה.
 
-השיר נוצר בעזרת AI. אני עורך את המילים ומקשיב לו לפני שהוא נשלח. את איתי מהסרטון ואת הסיפור שלו המצאתי.
+כמה זה עולה? 199 ש"ח לעשרת הלקוחות הראשונים, שמקבלים עוד לפני התשלום בית ופזמון בכתב, ו-249 לבאים אחריהם.
 
-וואטסאפ: 055-281-2632
+גם לכם הייתה נסיעה כזאת? ספרו כאן, או בוואטסאפ 055-281-2632.
 END
 
 ============================================================
