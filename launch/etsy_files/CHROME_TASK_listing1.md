@@ -1,3 +1,5 @@
+NOTE: old task from 27.12.2026. Do not run it again. The price below (109 ILS) is no longer correct: from 28.12.2026 the regular price is 69 ILS. The current task is "תיקונים לתוסף.txt".
+
 You are helping me finish my first Etsy listing. The listing editor is open in the current tab (etsy.com/your/shops/me/listing-editor/create). My shop is MomentKeepsakeCo. I already uploaded 6 photos. Fill in the form exactly as described below.
 
 Rules:

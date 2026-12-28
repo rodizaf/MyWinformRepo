@@ -1,4 +1,4 @@
-NOTE: this task was already run on 27.12.2026. Do not run it again, it would create duplicate drafts. This file is kept only as the source of the current listing texts.
+NOTE: this task was already run on 27.12.2026. Do not run it again, it would create duplicate drafts. This file is kept only as the source of the current titles, tags and buyer questions. The corrected descriptions and the new pet portrait price (69 ILS from 28.12.2026) are in "תיקונים לתוסף.txt".
 
 You are helping me improve my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser.
 

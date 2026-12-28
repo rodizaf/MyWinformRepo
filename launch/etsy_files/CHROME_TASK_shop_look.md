@@ -1,3 +1,5 @@
+NOTE: old task from 27.12.2026. Do not run it again. The current shop texts are in launch/etsy_shop/shop_texts.md.
+
 You are helping me set up the look of my Etsy shop, MomentKeepsakeCo. I am logged in to Etsy in this browser. The files shop_icon.png and shop_banner.jpg are in my Downloads folder.
 
 Rules:
