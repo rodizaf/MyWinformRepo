@@ -8,7 +8,7 @@ About ASK ME: "NO" counts only after a first evening that went well. If STATUS s
 
 A post that did not go up is a small problem. A wrong post, a second post or a post from my personal profile is a big one. If you are not sure, do not click. Write to me in simple Hebrew, short, without long dashes. If you need my approval to work on facebook.com, ask me now.
 
-WHEN: from 3 to 25 January 2027, between 18:30 and 22:30, Israel time. Never from Friday 12:00 until Saturday 20:00, and never on 27 January. Never before the date that is written next to the post. Post 3 only on a Sunday. If only one of tonight's posts may not go up today, skip it and do the other one. Never more than two posts of the page in groups in one day, also if some of them went up earlier today. At another time publish nothing and tell me. If you cannot tell the date or the hour in Israel, ask me.
+WHEN: from 3 to 25 January 2027, best at 17:00 to 18:00, never before 16:45 and never after 20:00, Israel time. Never from Friday 12:00 until Saturday 20:00, and never on 27 January. Never before the date that is written next to the post. Post 3 only on a Sunday. If only one of tonight's posts may not go up today, skip it and do the other one. Never more than two posts of the page in groups in one day, also if some of them went up earlier today. At another time publish nothing and tell me. If you cannot tell the date or the hour in Israel, ask me.
 FILES: tonight's videos are attached to this chat. The file name starts with the number of the post. A small addition to the name, such as (1), is fine. Never use the video of another post. If a video is missing, tell me at once, so that I can attach it.
 
 RULES FOR THE WHOLE RUN
@@ -37,7 +37,7 @@ STEPS FOR EACH POST
 5. Attach the file that is written next to the post. Post 1 has no video and no picture. Do not add one. Wait until the upload is complete. If the file is missing or does not upload after two tries, do not publish without it: skip the post. If Facebook turns the video into a reel and wants to show it also on our page, in a story or in other groups, turn that off. If you cannot, skip.
 6. AI label: if Facebook offers an AI label for the video, or asks if it was made with AI, turn it on or answer yes. If there is no label, go on, because the text and the video say it, and write that in the report. A post without a video needs no label. Compare the whole text with the text here. Remove a preview, a tag, a location, a background color or another group, if Facebook added one.
 7. If the line ASK ME BEFORE EACH POST says NO: I approved the texts and the groups in advance, so go on without asking, but only if everything is exactly as written here. If something is different, skip the post and tell me. If the line says YES: write "הפוסט מוכן. קבוצה: [the name]. שם על הפוסט: שיר לרגע. סרטון: [the file, or בלי]. לפרסם?" and wait. Then only the word "כן", written by me in this chat after you showed me the filled post, is an approval. Each post needs its own "כן".
-8. Just before the click check again: it is still the right day and before 22:30, the name on the post is "שיר לרגע", the group is right, the text is complete, and the right video is attached if the post has one. If you see the name of a private person or "anonymous", close it and stop everything.
+8. Just before the click check again: it is still the right day and before 20:00, the name on the post is "שיר לרגע", the group is right, the text is complete, and the right video is attached if the post has one. If you see the name of a private person or "anonymous", close it and stop everything.
 9. Click Post ONE time. If you are not sure that it worked, do not click again. Reload the group and look for the post there and among the posts that wait for approval.
 10. Write me one line: "פורסם", "ממתין לאישור מנהל" or "לא פורסם", and the hour.
 
@@ -65,7 +65,7 @@ Paste only what is between START and END, without these two words.
 POST 1
 ------------------------------------------------------------
 GROUP: איך אתה יודע שאתה רחובותי | facebook.com/groups/16509128653
-NOT BEFORE: Wednesday, 30 December 2026
+NOT BEFORE: Thursday, 31 December 2026
 VIDEO: none
 THE RULE: We know this sentence from the rules: "הפרסום בקבוצה הוא אך ורק האישור ותיאום מראש". It speaks about advertising. This post sells nothing: it has no price, no phone number and no link. So this sentence alone is not a reason to skip. Skip if the rules say that also a post that is not advertising needs coordination first, that a page may not write posts, or that AI is not allowed.
 START
@@ -86,7 +86,7 @@ END
 POST 2
 ------------------------------------------------------------
 GROUP: חתונות * בר/ת מצווה * חינות - הקבוצה הרשמית | facebook.com/groups/1499550833684335
-NOT BEFORE: Tuesday, 29 December 2026
+NOT BEFORE: Wednesday, 30 December 2026
 VIDEO: 02_reel_1_barmitzvah.mp4
 THE RULE: "חובה לצרף מספר טלפון לפוסט. * פרסום אחד ביומיים בלבד. * לא מפרסמים משהו שלא קשור לבר מצווה/בת מצווה." And also: "יש עדיפות לתוכן מקורי בקבוצה ולא שיתופים מדפים אחרים. אנחנו רוצים דף עם תוכן איכותי, טיפים ללקוחות, מבצעים בלעדיים ולא לוח מודעות." Our post opens with two tips, and it is a new post with its own video, not a share from our page. The special offers are advice and not a condition, so they are not a reason to skip.
 START
@@ -124,7 +124,7 @@ END
 POST 4
 ------------------------------------------------------------
 GROUP: חגיגה בהפתעה - מתנות, אטרקציות, נופשים ורעיונות מיוחדים ומקוריים לכל אירוע | facebook.com/groups/1016359855136059
-NOT BEFORE: Tuesday, 29 December 2026
+NOT BEFORE: Wednesday, 30 December 2026
 VIDEO: 04_reel_11_from_message.mp4
 THE RULE: "פרסום רעיונות מקוריים למתנות ימי הולדת ובכלל"
 START
