@@ -1,9 +1,10 @@
 You are helping me with my Facebook page, "שיר לרגע" (personal songs in Hebrew, made with AI tools and edited by me). I am logged in to Facebook in this browser. In this chat you publish tonight's posts in Facebook groups, one after the other, as the PAGE, each of them at most once.
 
 TONIGHT: posts 3 and 5 (Sunday, 3 January 2027)
+SPARE: post 6, only if post 3 is not possible. On 30 December the page was a member in the group of post 3, but had no box for writing there. Still no box? Skip post 3 and publish post 6 instead.
 ASK ME BEFORE EACH POST: NO
 
-About TONIGHT: these are numbers from the list at the end. Publish only these, and never more than two. If only one number is written, publish one post. If the line has no numbers, I forgot to fill it in. Then do the part STATUS, propose the first two posts from the list that may go up today, that did not go up yet and whose group accepted the page, tell me which videos to attach, and wait for my "כן".
+About TONIGHT: these are numbers from the list at the end. Publish only these (or the spare post, as written there), and never more than two. If only one number is written, publish one post. If the line has no numbers, I forgot to fill it in. Then do the part STATUS, propose the first two posts from the list that may go up today, that did not go up yet and whose group accepted the page, tell me which videos to attach, and wait for my "כן".
 About ASK ME: "NO" counts only after a first evening that went well. If STATUS shows that the page has no post yet in any of the 13 groups, visible or waiting, or if you could not check it, work as if the line says YES.
 
 A post that did not go up is a small problem. A wrong post, a second post or a post from my personal profile is a big one. If you are not sure, do not click. Write to me in simple Hebrew, short, without long dashes. If you need my approval to work on facebook.com, ask me now.
@@ -22,7 +23,7 @@ Stop at once, do not try again, and tell me the exact message, if Facebook shows
 
 SKIP ONE POST AND GO ON WITH THE OTHER
 If only one post is not possible, throw away its draft, write me one line with the reason, and do the other one. No waiting is needed after a post that did not go up.
-Do not choose another post instead of it. It moves to another evening.
+Only the spare post in the line SPARE may replace a post. Otherwise the post moves to another day.
 
 STATUS, READ ONLY, BEFORE YOU PUBLISH
 1. As the page, open the list of its groups (usually facebook.com/groups/joins). Compare it with the 13 groups in the list at the end: accepted, waiting, or not there. If the page is a member but its right to write still waits for an admin ("Your request to participate is pending approval."), that is also "waiting". If you do not see such a list, open only the groups of tonight's posts.
@@ -162,7 +163,7 @@ END
 POST 6
 ------------------------------------------------------------
 GROUP: פרסום חינם - יבנה, קרית מלאכי,גדרה,רחובות,נס ציונה והסביבה (the name goes on after these words) | facebook.com/groups/282665738459852
-NOT BEFORE: Tuesday, 5 January 2027
+NOT BEFORE: Sunday, 3 January 2027
 VIDEO: 06_reel_2_savta80.mp4
 THE RULE: The name of the group says "פרסום חינם", and the pinned post says: "שיניתי את הגדרות הפרסום בקבוצה וכל פרסום דורש אישור". So the post will probably wait for an admin. That is fine.
 START
