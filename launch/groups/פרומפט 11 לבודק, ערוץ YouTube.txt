@@ -55,7 +55,7 @@ END
 PART 3: HOW TO UPLOAD EACH VIDEO
 ==================================================
 Go in the order of the numbers. Finish one video before you start the next one. Before each upload check that the active channel is שיר לרגע.
-1. Create, then Upload videos. Add one file and wait until the upload is finished. The videos are vertical and shorter than one minute, so YouTube makes them Shorts by itself.
+1. Create, then Upload videos. Add one file and wait until the upload is finished. If a file is too big for your upload tool, you may make a smaller copy with the same sound and the same full picture, use it, and write that in the report. The videos are vertical and shorter than one minute, so YouTube makes them Shorts by itself.
 2. Title and description from part 4. YouTube may write the file name in the title. Replace it.
 3. Thumbnail: leave what YouTube suggests, or choose the suggestion where the text on the picture is complete. Upload no picture.
 4. Playlist: none. Audience: "No, it's not made for kids". No age restriction.
