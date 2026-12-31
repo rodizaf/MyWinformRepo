@@ -65,22 +65,7 @@ Paste only what is between START and END, without these two words.
 POST 1
 ------------------------------------------------------------
 GROUP: איך אתה יודע שאתה רחובותי | facebook.com/groups/16509128653
-NOT BEFORE: Thursday, 31 December 2026
-VIDEO: none
-THE RULE: We know this sentence from the rules: "הפרסום בקבוצה הוא אך ורק האישור ותיאום מראש". It speaks about advertising. This post sells nothing: it has no price, no phone number and no link. So this sentence alone is not a reason to skip. Skip if the rules say that also a post that is not advertising needs coordination first, that a page may not write posts, or that AI is not allowed.
-START
-השם של הקבוצה הזאת הוא שאלה. בואו נענה עליה בשיר.
-
-כתבו כאן זיכרון אחד מרחובות, משפט או שניים. למשל:
-
-מה היה בסוף הרחוב שלכם לפני שבנו שם.
-מה חשבתם בגיל שש שיש בתוך הביצה של מכון ויצמן.
-איך הסברתם לשליח בטלפון שאתם גרים ברחוב ברחובות.
-
-רק בלי שמות של שכנים. חלקם עוד גרים שם.
-
-גילוי נאות: אני גר ליד רחובות, לא בתוכה, ומכין שירים בעזרת AI. את המילים אני עורך בעצמי. אם יתאספו מספיק זיכרונות, אכין מהם שיר אחד על העיר ואביא אותו לכאן, במתנה לקבוצה.
-END
+CLOSED. An admin declined this post on 31 December. Never publish it, never edit it, never send it again, and never propose it.
 
 ------------------------------------------------------------
 POST 2
