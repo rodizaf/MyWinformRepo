@@ -1,0 +1,442 @@
+<title>מדריך ההקמה של זכרון חי</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;900&family=Heebo:wght@400;500;700&display=swap">
+<style>
+/* Layout: one phone-first column of numbered steps; each step = checkbox + instructions + the real asset or copy box right there. */
+:root{
+  --bg:#FBF7F0; --surface:#FFFFFF; --sunk:#F2EBDF; --fg:#222222; --muted:#5E574F; --line:#E4DACB;
+  --accent:#E8735A; --accent-ink:#9E3D27; --ok:#2F7D4F;
+  --display:"Rubik","Heebo",system-ui,sans-serif; --body:"Heebo",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1C1A18; --surface:#262320; --sunk:#2F2B27; --fg:#F3EEE6; --muted:#B9B0A5; --line:#3D3833;
+  --accent:#F08A72; --accent-ink:#F6A893; --ok:#6CC08F; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1C1A18; --surface:#262320; --sunk:#2F2B27; --fg:#F3EEE6; --muted:#B9B0A5; --line:#3D3833;
+  --accent:#F08A72; --accent-ink:#F6A893; --ok:#6CC08F; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+.wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.2}
+h1{font-size:30px;font-weight:900}
+h2{font-size:22px;font-weight:900;display:flex;align-items:center;gap:10px}
+h2 .tag{font:700 13px var(--body);background:var(--accent);color:#222;border-radius:999px;padding:3px 12px}
+p{margin:0}
+.intro{display:flex;flex-direction:column;gap:10px}
+.intro p{color:var(--muted)}
+.progress{display:flex;align-items:center;gap:12px;font-weight:700}
+.bar{flex:1;height:10px;background:var(--sunk);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+.part{display:flex;flex-direction:column;gap:14px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.step.done{border-color:var(--ok)}
+.head{display:flex;align-items:flex-start;gap:12px}
+.head input{width:26px;height:26px;accent-color:var(--ok);flex:none;margin-top:2px}
+.head label{display:flex;flex-direction:column;gap:2px;cursor:pointer;min-width:0}
+.head h3{font-size:19px;font-weight:700}
+.time{font-size:13px;color:var(--muted)}
+ol.do{margin:0;padding-inline-start:22px;display:flex;flex-direction:column;gap:8px}
+ol.do li::marker{font-weight:700;color:var(--accent-ink)}
+.tap{font-weight:700}
+.copy{background:var(--sunk);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.copy .lbl{font-size:13px;font-weight:700;color:var(--muted)}
+.copy pre{margin:0;white-space:pre-wrap;word-break:break-word;font:15px/1.55 var(--body);user-select:all}
+.copy pre[dir="ltr"]{text-align:left}
+.copy button{align-self:flex-start;font:700 14px var(--body);border:0;border-radius:10px;padding:8px 14px;background:var(--fg);color:var(--bg);cursor:pointer}
+.copy button.ok{background:var(--ok);color:#fff}
+.media{display:flex;flex-direction:column;gap:6px}
+.media img,.media video{max-width:100%;border-radius:12px;border:1px solid var(--line);background:var(--sunk)}
+.media.small img{width:160px}
+.media.tall img,.media.tall video{max-height:420px;width:auto}
+.media .cap{font-size:13px;color:var(--muted)}
+.warn{border-inline-start:4px solid var(--accent);background:var(--sunk);border-radius:8px;padding:10px 12px;font-weight:500}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.row .media{flex:1 1 140px;min-width:0}
+code{font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--sunk);padding:1px 6px;border-radius:6px;direction:ltr;unicode-bidi:isolate}
+a{color:var(--accent-ink)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+
+<div class="wrap" dir="rtl" lang="he">
+
+<header class="intro">
+  <h1>מדריך ההקמה של זכרון חי</h1>
+  <p>עוברים לפי הסדר. כל מה שצריך להעתיק נמצא בתוך הצעד עם כפתור ״העתקה״, וכל תמונה וסרטון מופיעים בדיוק במקום שבו משתמשים בהם. מסמנים ✓ בכל צעד שהסתיים.</p>
+  <p>לשמירת תמונה בטלפון: לחיצה ארוכה על התמונה ← ״שמירה בתמונות״. אם זה לא עובד כאן, אותם קבצים נשלחו גם בצ׳אט.</p>
+  <div class="progress"><span id="pc">0 מתוך 0</span><div class="bar"><i id="pb"></i></div></div>
+</header>
+
+<!-- ===================== PART A ===================== -->
+<section class="part">
+  <h2>חלק א׳ <span class="tag">עכשיו, מהטלפון</span></h2>
+
+  <!-- 1 -->
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s1"><label for="s1"><h3>1. להשלים את פרופיל האינסטגרם</h3><span class="time">5 דקות · אינסטגרם</span></label></div>
+    <div class="media small"><img src="profile.jpg" alt="תמונת הפרופיל של זכרון חי: עיגול קורל עם טבעת סרט צילום ולב עם כפתור פליי"><span class="cap">תמונת הפרופיל. שומרים אותה קודם בטלפון.</span></div>
+    <ol class="do">
+      <li>פותחים את אינסטגרם. אם פתוח החשבון האישי: לוחצים על <span class="tap">שם המשתמש למעלה</span> ובוחרים <code>zikaronhaisheli</code>.</li>
+      <li>לוחצים <span class="tap">״עריכת פרופיל״</span> ← <span class="tap">״עריכת תמונה״</span> ← בוחרים את התמונה ששמרתם.</li>
+      <li>לוחצים על <span class="tap">״שם״</span> ומדביקים:</li>
+    </ol>
+    <div class="copy"><span class="lbl">שם</span><pre>זכרון חי | תמונות שחוזרות לחיים</pre><button type="button">העתקה</button></div>
+    <ol class="do" start="4">
+      <li>לוחצים על <span class="tap">״ביוגרפיה״</span> ומדביקים:</li>
+    </ol>
+    <div class="copy"><span class="lbl">ביו</span><pre>📸 תמונות ישנות של המשפחה חוזרות לחיים
+🎁 מתנה מרגשת לסבא, לסבתא ולאירועים
+💬 תצוגה מקדימה בחינם בוואטסאפ 👇</pre><button type="button">העתקה</button></div>
+    <ol class="do" start="5">
+      <li>לוחצים <span class="tap">״קישורים״</span> ← <span class="tap">״הוספת קישור חיצוני״</span> ← מדביקים את הכתובת, ובכותרת כותבים ״להזמנה ודוגמאות״:</li>
+    </ol>
+    <div class="copy"><span class="lbl">קישור</span><pre dir="ltr">https://zikaronhai.higgsfield.app</pre><button type="button">העתקה</button></div>
+    <ol class="do" start="6">
+      <li>שומרים. חוזרים לפרופיל ← <span class="tap">☰</span> למעלה ← <span class="tap">״סוג חשבון וכלים״</span> ← <span class="tap">״מעבר לחשבון מקצועי״</span>.</li>
+      <li>בוחרים קטגוריה <span class="tap">״צלם״</span> (Photographer) ← סוג <span class="tap">״עסק״</span>. אפשר לדלג על שאר השלבים.</li>
+    </ol>
+  </article>
+
+  <!-- 2 -->
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s2"><label for="s2"><h3>2. חימום אינסטגרם</h3><span class="time">10–15 דקות · כל יום בשבוע הראשון</span></label></div>
+    <ol class="do">
+      <li>לוחצים על <span class="tap">🔍 Search</span> ומקלידים תגית <b>עם סולמית</b>, למשל <code>#photorestoration</code>. ברשימה שנפתחת בוחרים את השורה שמתחילה ב-<b>#</b>, או את הלשונית <span class="tap">Tags</span>. מעבר בין <span class="tap">Top</span> ל-<span class="tap">Reels</span> מציג את הסרטונים.</li>
+      <li>התגיות, לפי נושא. בכל יום בוחרים 2–3 נושאים:
+        <br>📷 <b>צילום:</b> <code>#צילום</code> <code>#צלם</code> <code>#photography</code> <code>#filmphotography</code> <code>#analogphotography</code> <code>#portraitphotography</code>
+        <br>🖼️ <b>תמונות ישנות:</b> <code>#תמונותישנות</code> <code>#oldphotos</code> <code>#vintagephotos</code> <code>#familyalbum</code> <code>#photorestoration</code> <code>#restoredphotos</code>
+        <br>📜 <b>היסטוריה:</b> <code>#היסטוריה</code> <code>#ארץישראל</code> <code>#ישראלשלפעם</code> <code>#history</code> <code>#historicalphotos</code> <code>#colorizedhistory</code>
+        <br>✨ <b>תמונות חיות:</b> <code>#photoanimation</code> <code>#animatedphoto</code> <code>#livingphotos</code> <code>#oldphotoanimation</code> <code>#aianimation</code>
+        <br>📼 <b>נוסטלגיה:</b> <code>#נוסטלגיה</code> <code>#nostalgia</code> <code>#throwback</code> <code>#90snostalgia</code> <code>#80s</code>
+        <br>❤️ <b>זיכרונות ומשפחה:</b> <code>#זכרונות</code> <code>#זכרונותילדות</code> <code>#memories</code> <code>#familymemories</code> <code>#grandparents</code> <code>#familyhistory</code></li>
+      <li>אפשר גם להקליד בחיפוש משפט באנגלית, למשל <code>old photo restoration</code> או <code>bring old photos to life</code>, ולעבור ללשונית <span class="tap">Reels</span>.</li>
+      <li>עוקבים אחרי <b>15–20</b> חשבונות שמעלים תמונות ישנות, שחזורים או תוכן משפחתי. לא יותר מ-30 ביום. בחשבון חדש לגמרי החיפוש מציג בהתחלה פחות תוצאות, וזה משתפר אחרי יום או יומיים.</li>
+      <li>עוברים ללשונית <span class="tap">הרילס</span> וגוללים כ-10 דקות. כל סרטון בנושא: לייק, ואת הטובים שומרים 🔖.</li>
+      <li>כותבים <b>3–5 תגובות אמיתיות</b>, במילים שלכם, על מה שבאמת נגע בכם. לא תגובות קבועות שמעתיקים.</li>
+    </ol>
+    <p class="warn">לא עושים: מעקב והסרה בכמויות, הודעות פרטיות לזרים, אפליקציות אוטומציה, קניית עוקבים, VPN.</p>
+  </article>
+
+  <!-- 3 -->
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s3"><label for="s3"><h3>3. לפתוח טיקטוק</h3><span class="time">10 דקות, ועוד 10 דקות גלילה פעם אחת</span></label></div>
+    <ol class="do">
+      <li>מורידים את <b>TikTok</b> מה-App Store ← <span class="tap">״הרשמה״</span> ← <span class="tap">״המשך עם Google״</span> ← בוחרים את <code>zikaronhaisheli@gmail.com</code>.</li>
+      <li>פרופיל ← <span class="tap">״עריכת פרופיל״</span> ← <span class="tap">״שם משתמש״</span> ← <code>zikaronhaisheli</code>.</li>
+      <li>תמונה: אותה תמונת פרופיל. שם: <code>זכרון חי</code>.</li>
+      <li>בביו מדביקים (בטיקטוק יש מגבלה של 80 תווים):</li>
+    </ol>
+    <div class="copy"><span class="lbl">ביו לטיקטוק</span><pre>תמונות של המשפחה חוזרות לחיים 🎁 תצוגה מקדימה בחינם: 055-281-2632</pre><button type="button">העתקה</button></div>
+    <ol class="do" start="5">
+      <li><b>משאירים חשבון רגיל, לא עסקי.</b> בחשבון עסקי אין גישה לשירים הפופולריים, והמוזיקה היא חלק גדול ממה שמביא צפיות. כדי לבדוק: פרופיל ← <span class="tap">☰</span> ← <span class="tap">Settings and privacy</span> ← <span class="tap">Account</span>. אם כתוב <span class="tap">Switch to Personal Account</span>, לוחצים עליו כדי לחזור לחשבון רגיל.</li>
+      <li>אם קופץ מסך <span class="tap">Business registration</span> שמבקש מסמכי חברה: לא ממלאים ולא לוחצים Submit. יוצאים בחץ למעלה.</li>
+      <li>פעם אחת, לפני הפוסט הראשון: כ-10 דקות גלילה בלשונית <span class="tap">For You</span>, עם לייק לסרטונים של נוסטלגיה, משפחה ושחזור תמונות. זו המלצה מקובלת, לא חובה.</li>
+    </ol>
+  </article>
+
+  <!-- 4 -->
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s4"><label for="s4"><h3>4. לפתוח דף פייסבוק</h3><span class="time">5 דקות · אפליקציית פייסבוק</span></label></div>
+    <ol class="do">
+      <li><span class="tap">☰ תפריט</span> ← <span class="tap">״דפים״</span> ← <span class="tap">״+ יצירה״</span>.</li>
+      <li>שם הדף: <code>זכרון חי</code>. קטגוריה: מקלידים <code>צלם</code> ובוחרים.</li>
+      <li>בתיאור (״ביוגרפיה״) מדביקים:</li>
+    </ol>
+    <div class="copy"><span class="lbl">תיאור הדף</span><pre>מי מחכה בתמונה שלכם? תמונות המשפחה חוזרות לחיים 🎁 תצוגה מקדימה בחינם בוואטסאפ 055-281-2632</pre><button type="button">העתקה</button></div>
+    <ol class="do" start="4">
+      <li>אתר: מדביקים את הקישור מצעד 1. תמונת פרופיל: אותה תמונה.</li>
+      <li>בהגדרות הדף ← <span class="tap">״שם משתמש״</span> ← <code>zikaronhaisheli</code>.</li>
+      <li>בהגדרות הדף ← <span class="tap">״חשבונות מקושרים״</span> ← <span class="tap">״אינסטגרם״</span> ← <span class="tap">״חיבור״</span> ← מתחברים עם שם המשתמש <code>zikaronhaisheli</code> (לא עם מייל).</li>
+      <li>אם מופיע ״אירעה שגיאה״ או ״Something went wrong״: לא מנסים שוב ושוב. מחברים מחר, או בבית מהמחשב בצעד 9א. החיבור לא עוצר את שאר הצעדים.</li>
+    </ol>
+  </article>
+
+  <!-- 5 -->
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s5"><label for="s5"><h3>5. WhatsApp Business</h3><span class="time">15 דקות</span></label></div>
+    <ol class="do">
+      <li>מורידים את <b>WhatsApp Business</b> (אייקון ירוק עם B) ← <span class="tap">״הסכמה והמשך״</span> ← <span class="tap">״השתמש במספר אחר״</span> ← ישראל +972 ← <code>552812632</code> (המספר העסקי החדש, בלי 0). הוואטסאפ הרגיל שלך נשאר על המספר האישי.</li>
+      <li>שם העסק: <code>זכרון חי</code>. קטגוריה: <span class="tap">״צלם״</span> או ״אמנות ובידור״. תמונה: אותה תמונת פרופיל. שעות פעילות: <span class="tap">״שעות מותאמות״</span>: א׳–ה׳ 08:00–22:00 · ו׳ 08:00–14:00 · שבת סגור.</li>
+      <li><span class="tap">הגדרות</span> ← <span class="tap">״כלים לעסקים״</span> ← <span class="tap">״פרופיל עסקי״</span>. בתיאור מדביקים:</li>
+    </ol>
+    <div class="copy"><span class="lbl">תיאור העסק</span><pre>זכרון חי: תמונות ישנות וחדשות של המשפחה חוזרות לחיים. שחזור, צבע ותנועה. תצוגה מקדימה בחינם, משלמים רק אם אהבתם.
+עברית · Русский · English</pre><button type="button">העתקה</button></div>
+    <ol class="do" start="4">
+      <li>באותו מסך, באתר: <code>https://zikaronhai.higgsfield.app</code></li>
+      <li><span class="tap">״כלים לעסקים״</span> ← <span class="tap">״קטלוג״</span> ← <span class="tap">״הוספת פריט״</span>. יוצרים 3 פריטים:</li>
+    </ol>
+    <div class="copy"><span class="lbl">פריט 1 · מחיר 49 ₪</span><pre>רגע אחד
+תמונה אחת: שחזור, צבע וסרטון קצר שבו התמונה חוזרת לחיים. תצוגה מקדימה בחינם.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">פריט 2 · מחיר 149 ₪</span><pre>המשפחתית
+5 תמונות וסרטון מונטאז׳ עם מוזיקה. הכי משתלם.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">פריט 3 · מחיר 249 ₪</span><pre>אלבום זיכרון
+10 תמונות וסרטון של 1 עד 2 דקות עם שמות ותאריכים, מוכן להקרנה באירוע.</pre><button type="button">העתקה</button></div>
+    <ol class="do" start="6">
+      <li><span class="tap">״כלים לעסקים״</span> ← <span class="tap">״הודעת פתיחה״</span> ← מפעילים ומדביקים:</li>
+    </ol>
+    <div class="copy"><span class="lbl">הודעת פתיחה</span><pre>היי, טוב שכתבתם ❤️
+מי מחכה בתמונה שלכם? סבתא? אבא? אולי אתם, בגיל חמש?
+שלחו לי אותה כאן (מספיק לצלם אותה בטלפון), וספרו לי במשפט או שניים על מי שבתמונה.
+תוך 24 שעות אשלח לכם תצוגה מקדימה, בחינם.
+ותראו אותם שוב, זזים, כמעט כאן איתכם.
+דוגמאות: zikaronhai.higgsfield.app
+מחירים: wa.me/c/972552812632</pre><button type="button">העתקה</button></div>
+    <ol class="do" start="7">
+      <li><span class="tap">״הודעת היעדרות״</span> ← מפעילים ← <span class="tap">״מחוץ לשעות הפעילות״</span> ← מדביקים:</li>
+    </ol>
+    <div class="copy"><span class="lbl">הודעת היעדרות</span><pre>אני לא ליד הטלפון כרגע ❤️ אחזור אליכם בהקדם.
+אם עוד לא שלחתם, שלחו את התמונה וספרו לי מי בה. ככה אוכל להתחיל לעבוד עליה מיד כשאחזור.</pre><button type="button">העתקה</button></div>
+    <ol class="do" start="8">
+      <li><span class="tap">״תשובות מהירות״</span> ← <span class="tap">+</span>. לכל אחת: בשדה ״הודעה״ מדביקים את הטקסט, ובשדה ״קיצור״ את המילה שמופיעה בכותרת.</li>
+    </ol>
+    <div class="copy"><span class="lbl">קיצור: קיבלתי</span><pre>קיבלתי 🙏 תודה שאתם סומכים עליי עם תמונה כזאת.
+אטפל בה בעדינות, ותוך 24 שעות תקבלו ממני תצוגה מקדימה.
+אם יש משהו שחשוב לכם שאשים לב אליו (החיוך שלה, הידיים שלו), כתבו לי.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: מחירים</span><pre>יש שלוש דרכים לעשות את זה:
+
+📸 רגע אחד · 49 ₪
+תמונה אחת חוזרת לחיים: שחזור, צבע וכמה שניות של תנועה.
+
+👨‍👩‍👧 המשפחתית · 149 ₪ (הכי משתלם)
+5 תמונות בסרטון אחד עם מוזיקה. כמו לדפדף באלבום, רק שכולם זזים.
+
+📖 אלבום זיכרון · 249 ₪
+10 תמונות בסרטון של דקה-שתיים, עם שמות ותאריכים. לאירוע משפחתי, לבר מצווה או ליום הולדת עגול.
+
+ולפני הכל, תראו תצוגה מקדימה בחינם. משלמים רק אם זה נגע בכם.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: תצוגה</span><pre>הנה 👆
+תנו לזה רגע.
+אם זה נגע בכם, אשלח לכם את הסרטון המלא, באיכות גבוהה ובלי סימן מים.
+ואם משהו לא בדיוק כמו שאתם זוכרים, כתבו לי ואתקן.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: דוגמה (מצרפים גם את הסרטון post_01)</span><pre>ככה זה נראה 👆
+תמונה שעמדה שנים בלי לזוז, ופתאום מי שבתמונה זז ומחייך.
+רוצים לראות את זה עם התמונה שלכם? שלחו אותה כאן. התצוגה המקדימה עליי.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: תשלום</span><pre>איזה כיף ❤️
+אפשר לשלם בביט למספר 054-549-2399.
+מיד אחרי התשלום אשלח לכם את הסרטון המלא, שלכם לשמור ולשתף עם כל המשפחה.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: תודה</span><pre>תודה ששיתפתם אותי ברגע הזה ❤️
+אם תרצו לספר לי מה הרגשתם כשראיתם, אשמח לשמוע. רק אם בא לכם.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: привет (ברוסית)</span><pre dir="ltr">Здравствуйте! Хорошо, что вы написали ❤️
+Кто ждёт на вашей фотографии? Бабушка? Папа? Может быть, вы сами в пять лет?
+Пришлите фото сюда (достаточно сфотографировать его на телефон) и напишите пару слов о человеке на снимке.
+В течение 24 часов пришлю вам бесплатный предпросмотр.
+И вы снова увидите их: в движении, почти рядом с вами.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: цены (ברוסית)</span><pre dir="ltr">Есть три варианта:
+
+📸 Одно мгновение · 49 ₪
+Одна фотография оживает: реставрация, цвет и несколько секунд движения.
+
+👨‍👩‍👧 Семейный · 149 ₪ (выгоднее всего)
+5 фотографий в одном видео с музыкой. Как листать альбом, только все в нём двигаются.
+
+📖 Альбом памяти · 249 ₪
+10 фотографий в видео на минуту-две, с именами и датами. Для семейного праздника, бар-мицвы или юбилея.
+
+И главное: сначала вы бесплатно увидите предпросмотр. Платите, только если он вас тронул.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: просмотр (ברוסית)</span><pre dir="ltr">Вот 👆
+Дайте себе минутку.
+Если вас это тронуло, пришлю полное видео в высоком качестве и без водяного знака.
+А если что-то не совсем так, как вы помните, напишите, и я поправлю.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: оплата (ברוסית)</span><pre dir="ltr">Как здорово ❤️
+Оплатить можно через Bit на номер 054-549-2399.
+Сразу после оплаты пришлю полное видео: оно ваше, можно хранить и делиться со всей семьёй.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: спасибо (ברוסית)</span><pre dir="ltr">Спасибо, что поделились со мной этим моментом ❤️
+Если захотите рассказать, что вы почувствовали, мне будет очень приятно. Только если хочется.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: hi (באנגלית)</span><pre dir="ltr">Hi, so glad you wrote ❤️
+Who's waiting in your photo? Grandma? Dad? Maybe you, at five?
+Send it here (a phone snapshot of the print is fine) and tell me a sentence or two about who's in it.
+Within 24 hours I'll send you a free preview.
+And you'll see them again, moving, almost here with you.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: prices (באנגלית)</span><pre dir="ltr">There are three ways to do it:
+
+📸 One Moment · ₪49
+One photo comes back to life: restoration, color and a few seconds of motion.
+
+👨‍👩‍👧 The Family · ₪149 (best value)
+5 photos in one video with music. Like flipping through an album, except everyone moves.
+
+📖 Memory Album · ₪249
+10 photos in a one-to-two minute video, with names and dates. For a family event, a bar mitzvah or a milestone birthday.
+
+And before anything else, you'll see a free preview. You only pay if it moved you.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: preview (באנגלית)</span><pre dir="ltr">Here it is 👆
+Give it a moment.
+If it touched you, I'll send the full video in high quality, without the watermark.
+And if anything isn't quite how you remember them, tell me and I'll fix it.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: pay (באנגלית)</span><pre dir="ltr">Wonderful ❤️
+In Israel you can pay by Bit to 054-549-2399. From abroad I'll send you a secure payment link.
+Right after payment I'll send the full video, yours to keep and share with the whole family.</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">קיצור: thanks (באנגלית)</span><pre dir="ltr">Thank you for sharing this moment with me ❤️
+If you'd like to tell me how it felt to see it, I'd love to hear. Only if you feel like it.</pre><button type="button">העתקה</button></div>
+    <ol class="do" start="9">
+      <li><span class="tap">״תוויות״</span> ← יוצרים 4 תוויות: <code>הזמנה חדשה</code> · <code>תצוגה נשלחה</code> · <code>שולם</code> · <code>נמסר</code>.</li>
+      <li>חוזרים לאינסטגרם ← <span class="tap">״עריכת פרופיל״</span> ← <span class="tap">״אפשרויות יצירת קשר״</span> ← <span class="tap">״וואטסאפ״</span> ← מזינים 055-281-2632.</li>
+    </ol>
+  </article>
+
+  <!-- 6 -->
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s6"><label for="s6"><h3>6. קבוצות בפייסבוק: גל 1 (היום)</h3><span class="time">מהפרופיל האישי · הצטרפות עכשיו, הודעות למנהלים ב-20:00–22:00</span></label></div>
+    <ol class="do">
+      <li>בפייסבוק: <span class="tap">🔍</span> ← מקלידים את השם ← לשונית <span class="tap">״קבוצות״</span> ← <span class="tap">״הצטרפות״</span>. עונים בכנות על שאלות ההצטרפות, כולל שיש לך עסק. בין קבוצה לקבוצה מחכים כמה דקות.</li>
+      <li><code>איך אתה יודע שאתה רחובותי?</code> · הקבוצה הגדולה ברחובות. המנהלים: אודליה דהן ויניב עבדי. שולחים <b>הודעה ב׳</b>.</li>
+      <li><code>זכרונות ילדות רחובות</code> · נוסטלגיה. שולחים <b>הודעה א׳</b>.</li>
+      <li><code>קבוצת חובבי היסטוריה</code> · ארצית (לא הגרסה עם VIP). שולחים <b>הודעה א׳</b>.</li>
+      <li><code>זיכרונות ילדות בת ים</code> · facebook.com/groups/1953095061645246 · מנהל אחד, יעקב אביגדול. שולחים <b>הודעה א׳</b>.</li>
+      <li><code>Израиль, 90-е. Как это было</code> · ברוסית. שולחים <b>הודעה ג׳</b>.</li>
+      <li><code>עסקים ועצמאים ברחובות</code> · קבוצה לפרסום עסקים. רק מצטרפים, בלי הודעה. אם יש בה פוסטים מהשבועיים האחרונים, אשלח פוסט ליום ג׳ 1.12 בערב.</li>
+      <li><code>שיח נשי</code> · קבוצה לנשים בעלות עסקים, יום הפרסום הוא חמישי. רק אם היא מתאימה לך: מצטרפים בלי הודעה, ואשלח פוסט ליום ה׳ 3.12 ב-20:00.</li>
+      <li>אחרי שאישרו אותך, 10 שניות בכל קבוצה: (1) זו קבוצה ולא דף; (2) יש פוסטים מהשבוע האחרון; (3) ב״אודות״ ובפוסט הנעוץ מחפשים ״פרסום״, ״עסקים״, ״יום״. אם כתוב יום לעסקים, לא שולחים הודעה, ורק כותבים לי איזה יום.</li>
+      <li>בהודעה: מחליפים את מה שבסוגריים. ב[פרט אמיתי] כותבים משהו שראית בקבוצה, כדי שכל הודעה תהיה שונה. שולחים <b>פעם אחת בלבד</b>, ולא כותבים שוב אם אין תשובה.</li>
+    </ol>
+    <div class="copy"><span class="lbl">הודעה א׳ · קבוצת נוסטלגיה</span><pre>שלום [שם],
+הצטרפתי השבוע ל״[שם הקבוצה]״, והתמונות של [פרט אמיתי שראיתם בקבוצה] ריגשו אותי מאוד.
+קצת עליי: שמי [שם], ופתחתי לאחרונה עסק קטן לשחזור תמונות משפחתיות ישנות: ניקוי, צבע, וכמה שניות של תנועה עדינה, חיוך או מבט.
+לפני שאפרסם משהו בקבוצה, רציתי לשאול קודם.
+כמתנה לקבוצה, אשמח לשחזר ולצבוע בחינם 3 תמונות שכבר עלו כאן ושהחברים הכי אוהבים. הבחירה שלך, וכמובן רק באישור מי שהעלה אותן ועם קרדיט.
+אם זה מתאים, אשמח גם לספר לחברי הקבוצה על יוזמה קטנה לחנוכה: 10 משפחות יקבלו בחינם שחזור של תמונה משפחתית, לפי הסיפור שמאחוריה. באיזה יום או באיזה שרשור עדיף? אשלח קודם את הנוסח המלא לאישורך.
+ואם זה לא מתאים לקבוצה, אבין לגמרי ולא אפרסם דבר.
+תודה על הקבוצה הזו,
+[שם]</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">הודעה ב׳ · קבוצת קהילה (רחובות, ירושלים, הוד השרון)</span><pre>שלום [שם],
+שמי [שם], ופתחתי לאחרונה עסק קטן לשחזור תמונות משפחתיות ישנות: ניקוי, צבע, וכמה שניות של תנועה עדינה.
+קראתי את כללי הקבוצה ולא מצאתי אם יש יום או שרשור לעסקים מקומיים, אז העדפתי לשאול לפני שאפרסם.
+לחנוכה פתחתי יוזמה קטנה: 10 משפחות יקבלו בחינם שחזור של תמונה משפחתית, לפי הסיפור שמאחוריה. בלי הגרלה ובלי תשלום. אשמח לשתף את זה בקבוצה, אם זה בסדר, ביום ובמקום שנוחים לך.
+ומשהו לקבוצה עצמה: אם יש תמונה ישנה של [העיר] שחברי הקבוצה אוהבים, אשמח לשחזר ולצבוע אותה בחינם, באישור מי שהעלה אותה.
+אשלח קודם את הנוסח לאישורך. ואם התשובה היא לא, אכבד את זה לגמרי.
+תודה,
+[שם]</pre><button type="button">העתקה</button></div>
+    <div class="copy"><span class="lbl">הודעה ג׳ · ברוסית</span><pre dir="ltr">Здравствуйте, [имя]!
+Меня зовут [имя], я из [город]. С большим интересом читаю «Израиль, 90-е. Как это было», особенно истории про [конкретная деталь].
+Я занимаюсь восстановлением старых семейных фотографий: убираю повреждения, возвращаю цвет и добавляю очень бережное движение, улыбку или взгляд.
+Ваш проект собирает именно такие снимки, поэтому хочу предложить группе небольшой подарок: бесплатно восстановить 3 фотографии, которые участники уже публиковали. Выбор за вами, и только с согласия авторов, с указанием их имён.
+Если это уместно, можно ли также рассказать участникам о небольшой инициативе к Хануке? 10 семей получат бесплатное восстановление одной семейной фотографии. Выбираем по истории, это не розыгрыш. Текст пришлю заранее на согласование.
+Если для группы это не подходит, я всё пойму и ничего публиковать не буду.
+Спасибо за ваш проект!
+[имя]</pre><button type="button">העתקה</button></div>
+    <p class="warn">לא מפרסמים בשום קבוצה לפני שמנהל אישר. על כל תשובה של מנהל שולחים לי צילום מסך, ואני מחזיר פוסט מותאם לאותה קבוצה. גל 2 (מחר): Secret Tel Aviv, זכרונות ילדות ירושלים, זכרונות ילדות הוד השרון, סבא סבתא הסיפור האמיתי, קבוצת החתונות והבר מצוות, אמהות רחובות הצעירה.</p>
+  </article>
+
+  <!-- 7 -->
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s7"><label for="s7"><h3>7. סטורי חנוכה</h3><span class="time">2 דקות · מהיום ועד 1.12</span></label></div>
+    <div class="row">
+      <div class="media tall"><img src="story_he.jpg" alt="סטורי חנוכה בעברית: מזמינים עד יום ג׳ 1.12"><span class="cap">עברית: לאינסטגרם ולסטטוס בוואטסאפ</span></div>
+      <div class="media tall"><img src="story_ru.jpg" alt="סטורי חנוכה ברוסית"><span class="cap">רוסית: לקבוצות ולטלגרם</span></div>
+      <div class="media tall"><img src="story_en.jpg" alt="סטורי חנוכה באנגלית"><span class="cap">אנגלית: ל-Bn4es</span></div>
+    </div>
+    <ol class="do">
+      <li>שומרים את התמונה בעברית (לחיצה ארוכה ← שמירה).</li>
+      <li>באינסטגרם: <span class="tap">+</span> למטה ← <span class="tap">״סטורי״</span> ← בוחרים את התמונה ← <span class="tap">״הסטורי שלך״</span>.</li>
+      <li>בוואטסאפ ביזנס: לשונית <span class="tap">״עדכונים״</span> ← <span class="tap">״הוספת סטטוס״</span> ← בוחרים את התמונה ← שליחה.</li>
+    </ol>
+  </article>
+
+  <!-- 8 -->
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s8"><label for="s8"><h3>8. הפוסט הראשון</h3><span class="time">הערב · טיקטוק ב-18:30, אינסטגרם ופייסבוק ב-20:30</span></label></div>
+    <div class="media tall"><video src="post_01.mp4" controls playsinline preload="metadata"></video><span class="cap">הסרטון. לשמירה בטלפון: לחיצה ארוכה עליו בצ׳אט ← שמירה.</span></div>
+    <div class="copy"><span class="lbl">הכיתוב (אותו טקסט לכל הרשתות)</span><pre>הם חיכו 100 שנה כדי לחייך שוב ❤️
+שולחים לנו תמונה ישנה, ותוך 24 שעות היא חוזרת לחיים.
+תצוגה מקדימה בחינם, הקישור בביו.
+שוחזר והונפש בבינה מלאכותית · תמונות היסטוריות
+#זכרוןחי #תמונותישנות #נוסטלגיה #סבאוסבתא</pre><button type="button">העתקה</button></div>
+    <ol class="do">
+      <li><b>טיקטוק, 18:30:</b> <span class="tap">+</span> ← <span class="tap">״העלאה״</span> ← בוחרים את הסרטון ← <span class="tap">״הבא״</span> ← מדביקים את הכיתוב ← <span class="tap">״אפשרויות נוספות״</span> ← מדליקים <span class="tap">״תוכן שנוצר ב-AI״</span> ← <span class="tap">״פרסום״</span>.</li>
+      <li><b>אינסטגרם, 20:30:</b> <span class="tap">+</span> ← <span class="tap">״רילס״</span> ← בוחרים את הסרטון ← <span class="tap">״הבא״</span> ← מדביקים את הכיתוב ← <span class="tap">״הגדרות מתקדמות״</span> ← מדליקים <span class="tap">״הוספת תווית AI״</span> ← מדליקים <span class="tap">״שיתוף לפייסבוק״</span> (כך הסרטון עולה גם לדף) ← <span class="tap">״שיתוף״</span>.</li>
+      <li>אחרי ההעלאה: מעלים את הרילס גם לסטטוס בוואטסאפ.</li>
+    </ol>
+  </article>
+</section>
+
+<!-- ===================== PART B ===================== -->
+<section class="part">
+  <h2>חלק ב׳ <span class="tag">בבית, מהמחשב</span></h2>
+
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s9a"><label for="s9a"><h3>9א. לחבר את האינסטגרם לדף הפייסבוק</h3><span class="time">5 דקות · רק אם לא הצליח מהטלפון</span></label></div>
+    <ol class="do">
+      <li>נכנסים ל-<a href="https://business.facebook.com" target="_blank" rel="noopener">business.facebook.com</a> עם הפייסבוק האישי ← בוחרים את הדף <b>זכרון חי</b>.</li>
+      <li><span class="tap">הגדרות</span> (גלגל שיניים למטה) ← <span class="tap">חשבונות אינסטגרם</span> (Instagram accounts) ← <span class="tap">חיבור</span>.</li>
+      <li>מתחברים עם <code>zikaronhaisheli</code> והסיסמה ← מאשרים.</li>
+    </ol>
+  </article>
+
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s9"><label for="s9"><h3>9. לחבר את Metricool, כדי שאוכל לפרסם בעצמי</h3><span class="time">10 דקות · פעם אחת</span></label></div>
+    <ol class="do">
+      <li>נכנסים ל-<a href="https://app.metricool.com" target="_blank" rel="noopener">app.metricool.com</a> עם החשבון הקיים, זה שבו מנוהלים heylucybella ו-Paradise deli.</li>
+      <li>למעלה משמאל לוחצים על <span class="tap">שם המותג</span> ← <span class="tap">״+ הוספת מותג״</span> (Add brand) ← שם: <code>זכרון חי</code>.</li>
+      <li>בעמוד המותג החדש לוחצים <span class="tap">״Connect״</span> ליד <b>Instagram</b> ← מתחברים דרך פייסבוק ← בוחרים את הדף <b>זכרון חי</b> ואת <b>zikaronhaisheli</b> ← מאשרים את כל ההרשאות.</li>
+      <li><span class="tap">״Connect״</span> ליד <b>Facebook</b> ← בוחרים את הדף <b>זכרון חי</b>.</li>
+      <li><span class="tap">״Connect״</span> ליד <b>TikTok</b> ← מתחברים עם <code>zikaronhaisheli</code> ← מאשרים.</li>
+      <li>הגדרות המותג ← אזור זמן: <code>Asia/Jerusalem</code>.</li>
+    </ol>
+    <p class="warn">אם בשלב 2 מופיעה דרישת תשלום: לא משלמים. עוצרים, ועוברים לצעד 10.</p>
+  </article>
+
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s10"><label for="s10"><h3>10. רק אם Metricool ביקש תשלום</h3><span class="time">5 דקות</span></label></div>
+    <ol class="do">
+      <li><b>טיקטוק:</b> כותבים לי בצ׳אט ״חבר טיקטוק״. אשלח קישור אישור, לוחצים עליו ומאשרים. אחרי זה אני מפרסם בטיקטוק בעצמי.</li>
+      <li><b>אינסטגרם ופייסבוק:</b> נכנסים ל-<a href="https://business.facebook.com" target="_blank" rel="noopener">business.facebook.com</a> ← <span class="tap">״מתכנן״</span> (Planner). אני שולח פעם בשבוע את כל הסרטונים, הטקסטים והשעות, ואתה מתזמן אותם שם. כ-10 דקות בשבוע.</li>
+    </ol>
+  </article>
+
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s11"><label for="s11"><h3>11. לא חובה</h3><span class="time">מתי שנוח</span></label></div>
+    <ol class="do">
+      <li><b>יוטיוב:</b> ב-youtube.com מתחברים עם zikaronhaisheli@gmail.com ← יוצרים ערוץ בשם ״זכרון חי״. מעלים לשם את אותם סרטונים כשורטס.</li>
+      <li><b>PayPal:</b> ב-paypal.com פותחים חשבון עסקי, לתשלומים מלקוחות בחו״ל. מספיק כשתגיע הזמנה ראשונה מחו״ל.</li>
+    </ol>
+  </article>
+
+  <article class="step">
+    <div class="head"><input type="checkbox" id="s12"><label for="s12"><h3>12. לכתוב לי ״סיימתי״</h3><span class="time">דקה</span></label></div>
+    <p>כותבים בצ׳אט ״סיימתי״, ומה עבד ומה לא. משם אני מקים משימה יומית שמכינה ומתזמנת פוסט כל יום, מטפל בקמפיין ״10 משפחות, 10 סיפורים״, ושולח לך סיכום בכל יום א׳ ב-22:00.</p>
+  </article>
+</section>
+
+<!-- ===================== PART C ===================== -->
+<section class="part">
+  <h2>חלק ג׳ <span class="tag">כל יום, 15–20 דקות</span></h2>
+  <article class="step">
+    <ol class="do">
+      <li>5–10 דקות בשבוע הראשון, באינסטגרם ובטיקטוק יחד: לענות לכל תגובה והודעה על הפוסטים שלנו, וקצת לייקים בנישה. אחרי השבוע הראשון מספיק לענות לתגובות.</li>
+      <li>לענות בוואטסאפ עם התשובות המהירות (מקלידים <code>/</code> ואת הקיצור).</li>
+      <li>כל הזמנה: שולחים לי בצ׳אט את התמונה עם המילים ״הזמנה חדשה״, ואני מחזיר תצוגה מקדימה עם סימן מים.</li>
+      <li>לקוח שילם בביט: כותבים לי ״שולם״, ואני שולח את הקובץ הנקי.</li>
+    </ol>
+    <p class="warn">יום א׳ 6.12 ב-22:00: ההרשמה ל״10 משפחות״ נסגרת, ושולחים לי את כל מה שהגיע. התוצאות יוצאות עד יום ג׳ 8.12. יום ג׳ 1.12: ההזמנה האחרונה בהתחייבות לנר הראשון.</p>
+  </article>
+</section>
+
+</div>
+
+<script>
+(function(){
+  // copy buttons
+  document.querySelectorAll('.copy button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pre = btn.parentElement.querySelector('pre'); var text = pre.innerText;
+      function done(){ btn.textContent = 'הועתק ✓'; btn.classList.add('ok'); setTimeout(function(){ btn.textContent='העתקה'; btn.classList.remove('ok'); }, 1800); }
+      function fallback(){ var r = document.createRange(); r.selectNodeContents(pre); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = 'סומן, העתיקו ידנית'; }
+      try { navigator.clipboard.writeText(text).then(done, fallback); } catch(e){ fallback(); }
+    });
+  });
+  // progress, remembered per viewer
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('.head input'));
+  var KEY = 'zk-guide-v1';
+  var saved = {}; try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e){}
+  function update(){
+    var n = 0; boxes.forEach(function(b){ if (b.checked) n++; b.closest('.step').classList.toggle('done', b.checked); });
+    document.getElementById('pc').textContent = n + ' מתוך ' + boxes.length;
+    document.getElementById('pb').style.width = (100 * n / boxes.length) + '%';
+  }
+  boxes.forEach(function(b){
+    b.checked = !!saved[b.id];
+    b.addEventListener('change', function(){ saved[b.id] = b.checked; try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e){} update(); });
+  });
+  update();
+})();
+</script>

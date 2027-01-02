@@ -1,0 +1,72 @@
+[
+ {
+  "provider": "Bit",
+  "who": "לקוחות בישראל",
+  "fee": "0% עד ₪25,000 בשנה, אחר כך 0.8%, ומינואר 2027 1.1%",
+  "note": "הכי פשוט להתחלה",
+  "url": "https://www.poenta.co.il/article/bit-fee-increase-2027.md"
+ },
+ {
+  "provider": "Grow",
+  "who": "קישורי תשלום ואשראי בישראל",
+  "fee": "0.75% לעסקה ועוד ₪59-69 בחודש",
+  "note": "מתאים לתשלומים ולחשבוניות",
+  "url": "https://www.chargeflow.io/payment-processors/grow"
+ },
+ {
+  "provider": "PayPal",
+  "who": "לקוחות בחו״ל",
+  "fee": "3.4% ועוד עמלה קבועה, 1%-2% נוספים על עסקה בינלאומית, ומע״מ על העמלה",
+  "note": "יקר יחסית",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/IL/en/il-en-merchant-fees-13-october-2026.pdf"
+ },
+ {
+  "provider": "Payhip",
+  "who": "מוצרים דיגיטליים לחו״ל",
+  "fee": "5% בתוכנית החינמית, ועוד עיבוד תשלום",
+  "note": "חנות מוכנה בלי דמי מנוי",
+  "url": "https://payhip.com/payhip-vs-gumroad"
+ },
+ {
+  "provider": "Paddle",
+  "who": "מוצרים דיגיטליים לחו״ל",
+  "fee": "5% ועוד 50 סנט, כולל טיפול במס ובמע״מ של הקונים",
+  "note": "Lemon Squeezy נסגרת במרץ 2027",
+  "url": "https://beancount.io/blog/2026/11/22/paddle-vs-lemon-squeezy-vs-gumroad-merchant-of-record-guide"
+ },
+ {
+  "provider": "Gumroad",
+  "who": "מוצרים דיגיטליים",
+  "fee": "10% ועוד 50 סנט ועוד עיבוד תשלום",
+  "note": "יקר כשהמכירות גדלות",
+  "url": "https://flaviocopes.com/payment-provider-fees/"
+ },
+ {
+  "provider": "Etsy",
+  "who": "קונים בכל העולם",
+  "fee": "6.5% עסקה, 4.5% ועוד ₪2 עיבוד, $0.20 לכל מודעה",
+  "note": "הכסף נכנס לבנק ישראלי כל שבוע",
+  "url": "https://help.etsy.com/hc/articles/115015628847"
+ },
+ {
+  "provider": "Fiverr",
+  "who": "שירותים בכל העולם",
+  "fee": "20%",
+  "note": "כ-3.1 מיליון קונים פעילים",
+  "url": "https://climbtheladder.com/what-percentage-does-fiverr-take-from-sellers/"
+ },
+ {
+  "provider": "Payoneer",
+  "who": "משיכת דולרים לישראל",
+  "fee": "$1.50 למשיכה, המרה 1.2%-4%",
+  "note": "קיבל רישיון בישראל בספטמבר 2026",
+  "url": "https://www.payoneer.com/pricing/"
+ },
+ {
+  "provider": "Stripe",
+  "who": "",
+  "fee": "לא זמין לעסקים ישראליים",
+  "note": "בגלל זה צריך את האחרים",
+  "url": "https://ozsheri.substack.com/p/why-cant-israeli-substack-writers"
+ }
+]

@@ -1,0 +1,137 @@
+[
+ {
+  "id": "reach_small",
+  "group": "lesson",
+  "label": "אנשים שרואים פוסט בדף פייסבוק קטן (חציון)",
+  "value": 21,
+  "unit": "לפוסט",
+  "source": "Apaya",
+  "url": "https://apaya.com/blog/social-media-benchmarks-facebook"
+ },
+ {
+  "id": "reach_pct",
+  "group": "lesson",
+  "label": "חשיפה ממוצעת לפוסט, מתוך העוקבים של הדף",
+  "value": 1.37,
+  "unit": "%",
+  "source": "Swydo",
+  "url": "https://www.swydo.com/blog/facebook-organic-metrics/"
+ },
+ {
+  "id": "meta_cpm_il",
+  "group": "ads",
+  "label": "עלות 1,000 חשיפות ב-Meta בישראל (חציון)",
+  "value": 9.15,
+  "unit": "$",
+  "source": "Superads",
+  "url": "https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille/israel"
+ },
+ {
+  "id": "gift_cpc",
+  "group": "ads",
+  "label": "עלות קליק בקטגוריית מתנות, ממוצע עולמי",
+  "value": 0.34,
+  "unit": "$",
+  "source": "WordStream",
+  "url": "https://www.wordstream.com/blog/facebook-ads-benchmarks-2025"
+ },
+ {
+  "id": "roas",
+  "group": "ads",
+  "label": "החזר חציוני לחנות מקוונת על כל שקל פרסום ב-Meta",
+  "value": 1.9,
+  "unit": "₪",
+  "source": "Billo, לפי Triple Whale",
+  "url": "https://billo.app/blog/what-is-a-good-roas/"
+ },
+ {
+  "id": "etsy_buyers",
+  "group": "markets",
+  "label": "קונים פעילים ב-Etsy, רבעון 3 2026",
+  "value": 87.5,
+  "unit": "מיליון",
+  "source": "Etsy, דוח רבעוני",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001370637/000137063726000092/etsy-20260930.htm"
+ },
+ {
+  "id": "fiverr_buyers",
+  "group": "markets",
+  "label": "קונים פעילים ב-Fiverr",
+  "value": 3.1,
+  "unit": "מיליון",
+  "source": "Backlinko",
+  "url": "https://backlinko.com/fiverr-users"
+ },
+ {
+  "id": "births",
+  "group": "markets",
+  "label": "לידות בישראל בשנה",
+  "value": 182,
+  "unit": "אלף",
+  "source": "Times of Israel",
+  "url": "https://www.timesofisrael.com/liveblog_entry/more-than-69000-israelis-left-israel-in-2025-as-population-reached-10-18-million/"
+ },
+ {
+  "id": "olim",
+  "group": "markets",
+  "label": "עולים חדשים ב-2025",
+  "value": 22522,
+  "unit": "איש",
+  "source": "Ynet",
+  "url": "https://www.ynetnews.com/jewish-world/article/syrcnnczmg"
+ },
+ {
+  "id": "over65",
+  "group": "markets",
+  "label": "בני 65 ומעלה בישראל",
+  "value": 1.25,
+  "unit": "מיליון",
+  "source": "הלמ״ס",
+  "url": "https://www.cbs.gov.il/he/mediarelease/doclib/2024/311/11_24_311e.pdf"
+ },
+ {
+  "id": "us_jewish_kids",
+  "group": "markets",
+  "label": "ילדים יהודים בארה״ב",
+  "value": 1.8,
+  "unit": "מיליון",
+  "source": "Pew",
+  "url": "https://www.pewresearch.org/religion/2021/05/11/the-size-of-the-u-s-jewish-population/"
+ },
+ {
+  "id": "pets_us",
+  "group": "markets",
+  "label": "הוצאה על חיות מחמד בארה״ב, 2025",
+  "value": 158,
+  "unit": "מיליארד $",
+  "source": "APPA",
+  "url": "https://americanpetproducts.org/news/u.s.-pet-industry-reaches-158-billion-in-2025-poised-for-continued-growth-in-2026"
+ },
+ {
+  "id": "mebook",
+  "group": "competition",
+  "label": "ספרי ילדים אישיים ש-MeBook מכרה בישראל",
+  "value": 25,
+  "unit": "אלף",
+  "source": "mako",
+  "url": "https://www.mako.co.il/nexter-news/Article-20837e8e29cb891027.htm"
+ },
+ {
+  "id": "yt_kids_rpm",
+  "group": "competition",
+  "label": "הכנסה מ-1,000 צפיות בתוכן ילדים ב-YouTube (חציון)",
+  "value": 0.33,
+  "unit": "$",
+  "source": "AIR Media-Tech",
+  "url": "https://air.io/es/monetization/how-to-monetize-a-kids-youtube-channel-safely-in-2026"
+ },
+ {
+  "id": "patur",
+  "group": "tax",
+  "label": "תקרת המחזור של עוסק פטור, 2026",
+  "value": 122833,
+  "unit": "₪ בשנה",
+  "source": "חשבונית ירוקה",
+  "url": "https://www.greeninvoice.co.il/magazine/%D7%AA%D7%A7%D7%A8%D7%AA-%D7%A2%D7%95%D7%A1%D7%A7-%D7%A4%D7%98%D7%95%D7%A8/"
+ }
+]

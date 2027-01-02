@@ -1,0 +1,103 @@
+חזרה, הזמנות ה ו-ו. הפרומפטים מהחזרה, לשימוש העוזר בהזמנות של 2 או 3 חיות.
+כל החיות כאן מומצאות. את השמות, הסימנים, המקומות והגודל מחליפים לפי ההזמנה.
+
+הגדרות: Higgsfield, מודל auto, יחס 4:5, רזולוציה 2k. כל תמונה מצורפת בתפקיד image, לפי הסדר שבפרומפט.
+
+======================================================================
+1. דיוקן ראשון, 0.75 קרדיט. תמונות: Moose, Olive, Bean, ובסוף דוגמת הסגנון
+   (זה הנוסח מהחזרה, אחרי מה שלמדנו: לאיזה צד הגוף פונה, באיזה צד הכתם, וגודל מול הגוף.
+   במבנה הזה יצאו טוב שני חתולים שחורים ב-Line art וב-Royal portrait, חלק 4 כאן.
+   ב-Watercolor כל משפט עבד באחד הניסיונות, אבל הנוסח השלם עוד לא רץ)
+======================================================================
+
+One watercolor painting of exactly three pets sitting together: two dogs and one cat. Each pet comes from its own photo and keeps only its own marks.
+
+Image 1 is MOOSE, the big dog. Long-haired black and white. Ear on the left side of the picture folds over, ear on the right side stands up. Wide white stripe from forehead to nose, small dark freckles on the white muzzle, orange-brown eyes, open mouth with pink tongue, white ruff, dark red collar.
+Image 2 is OLIVE, the cat. Brown-gray tabby with black stripes. Green eyes, pink nose, white chin, white chest and white paws. White patch on the left half of the nose bridge, tan on the right half. No collar.
+Image 3 is BEAN, the small dog. Short smooth coat. The face is split down the middle: left half solid brown with a dark brown eye, right half pure white with a pale blue eye. Both ears brown and folded. The ear on the right side of the picture has a deep V-shaped notch missing from its lower edge. Thin yellow collar. White body and all-white tail, one brown patch on the hip that faces the right side of the picture, like in the photo.
+Image 4 is for the painting style only: transparent watercolor on white textured paper, soft washes, loose edges. Do not copy its cat, its plant or its window.
+
+Who sits where: Moose in the middle, behind the other two. Olive in front on the left side of the picture. Bean in front on the right side of the picture, body turned the same way as in his photo.
+Real size: Moose is by far the biggest. The top of Bean's head reaches only the middle of Moose's chest. The tips of Olive's ears reach Bean's mouth.
+Full bodies visible, all paws on the ground. One shared soft background of pale green and warm beige washes, no room, no furniture, no grass. Do not mirror any pet. Do not repair the notched ear. Do not add marks or collars that are not in the photos. It must look like a painting, not a cut-out photo.
+Leave the bottom 15 percent of the picture as empty paper for a name. No text, no letters, no signature.
+
+----------------------------------------------------------------------
+סגנונות אחרים: מחליפים את השורה הראשונה, את שורת תמונת הסגנון (תמיד התמונה האחרונה) ואת שורת הרקע.
+תמונת הסגנון משפיעה גם על הפרווה, הגודל והמקום. לכן כותבים בכל חיה גם מה אין בה,
+למשל solid black all over, no stripes.
+אין שמות? במקום שורת ה-15 percent כותבים: Full bodies visible, all paws inside the picture.
+----------------------------------------------------------------------
+
+Oil painting
+Image 4 is for the painting style only: classic oil painting, visible brush strokes, dark olive and brown background. Do not copy its dog or its cat.
+Keep the bottom 15 percent of the picture calm and dark, with no paws or faces there, for a name.
+(בניסיון כתבנו 12 percent, והכפות בכל זאת הגיעו לשם. --fade פתר את זה בלי קרדיטים)
+
+Royal portrait. הנוסח המלא בחלק 4, עם תמונת הסגנון portrait_royal_frenchie.jpg
+(שלוש חיות יצאו טוב גם עם portrait_royal_pair.jpg. עם שני חתולים היא קלקלה: החתול השחור קיבל פסים
+מהחתול שבדוגמה, והקטן יצא גבוה מהגדול. סימן בחזה? לכתוב שהגלימה לא מכסה אותו)
+
+Line art
+Image 4 is for the drawing style only: black ink lines with some black areas and hatching on cream paper, one soft coral circle behind the pets, no other colour. Do not copy its dog or its cat.
+The pets are drawn in black ink only: no brown, no orange, no coloured collar. The coral circle is the only colour in the picture.
+(בלי השורה הזאת יצאו חיות צבעוניות. עם השורה הזאת מההתחלה זה הצליח בניסיון הראשון, הזמנה ו)
+
+ב-Oil painting וב-Royal portrait כדאי להוסיף לכלב מבוגר, אבל זה עוד לא נבדק:
+Keep the fur colour as pale and gray as in the photo. Do not make it more orange or younger.
+
+======================================================================
+2. תיקון סימן לפני התצוגה, 0.75 קרדיט. תמונות: הדיוקן, ואז התמונה של החיה
+======================================================================
+
+Edit image 1, a watercolor painting of three pets. Change only the small brown and white dog in front on the left side of the picture. Image 2 is his photo.
+1. His tail is completely white, also at the base. Remove the brown at the base of the tail.
+2. Remove the brown patch on his back. On this side of his body the coat is plain white.
+3. The V-shaped notch in the ear on the right side of the picture is a little bigger and deeper, like in his photo.
+Keep everything else exactly as it is: the big black and white dog, the cat, all faces, eyes, collars, sizes, places, background, paper and the empty strip at the bottom. Same watercolor brushwork. No text.
+
+======================================================================
+3. הקונה ביקשה להעביר ולהקטין את החתולה. 3 עריכות, 0.75 קרדיט כל אחת
+======================================================================
+
+עריכה 1, החלפת מקומות. תמונות: הדיוקן, החתולה, הכלב הקטן
+
+Edit image 1, a watercolor painting of three pets. The cat and the small dog trade places. The big black and white dog in the middle stays exactly as he is.
+OLIVE, the cat (her photo is image 2), now sits in front on the left side of the picture. White patch on the left half of the nose bridge, tan on the right half, white chest and paws, no collar.
+BEAN, the small dog (his photo is image 3), now sits in front on the right side of the picture, same size as before. His body is turned the same way as in his photo: tail and hip toward the right edge of the picture. On that hip he has one brown patch, like in his photo. Brown half and brown eye on the left, white half and pale blue eye on the right, notch in the ear on the right side of the picture. Thin yellow collar.
+Keep the background, the paper, the shadows, the empty strip at the bottom and the watercolor brushwork as they are. Exactly three pets. No text.
+
+עריכה 2, גודל. תמונות: התוצאה הקודמת, החתולה, הכלב הקטן
+
+Edit image 1, a watercolor painting of three pets. Only two things change.
+1. The cat on the left side of the picture. Paint her again in the same place, from her photo in image 2, about 25 percent smaller. The tips of her ears are now level with the small dog's mouth, and her paws stay on the same ground line. Fill the freed space with the same background washes and with the big dog's fur behind her.
+2. The small dog on the right side of the picture. His ear on the right side of the picture has a deep V-shaped notch, a missing piece in the lower edge, exactly like in his photo, image 3. Do not repair the ear.
+Keep everything else exactly as it is. Same watercolor brushwork. Exactly three pets. No text.
+
+עריכה 3, האף של החתולה יצא הפוך. "must not be mirrored" לא עזר. תיאור של הצבע בכל צד עזר. תמונות: התוצאה הקודמת, החתולה
+
+Edit image 1. Change only the colours on the cat's nose and muzzle. Image 2 is the cat's photo.
+Now, in image 1, the white spot above the pink nose is to the right of the middle, and the tan fur is to the left. That is wrong. Swap these colours:
+- White spot on the nose bridge, just above the pink nose: to the LEFT of the middle, toward the left edge of the picture.
+- White fur on the muzzle to the LEFT of the pink nose.
+- Tan brown fur on the nose bridge and on the muzzle: to the RIGHT of the pink nose, toward the big dog.
+Keep everything else exactly as it is: the cat's eyes, ears, stripes, body, size and place, both dogs, the background, the paper and the empty strip at the bottom. Same watercolor brushwork. No text.
+
+אחרי העריכה הזאת הפס הלבן יצא ארוך מדי למעלה. קיצרנו אותו בלי קרדיטים, על ידי מיזוג של חלק קטן מהגרסה הקודמת.
+
+======================================================================
+4. הזמנה ו: שני חתולים שחורים, Royal portrait, בלי שמות. 0.75 קרדיט, יצא טוב
+   תמונות: החתול הרזה, החתול הגדול, ובסוף portrait_royal_frenchie.jpg
+======================================================================
+
+One royal portrait oil painting of exactly two pets sitting together: two cats. Each pet comes from its own photo and keeps only its own marks.
+
+Image 1 is CAT ONE, the slim cat. Solid black all over, no stripes, short sleek coat, slim face. Yellow-gold eyes. The ear on the left side of the picture has a flat, straight cut tip, the ear on the right side is whole and pointed. Small round white spot on the chest. No gray hairs. No collar. Body turned toward the right side of the picture.
+Image 2 is CAT TWO, the big old cat. Solid black all over, no stripes, plain black tail, thick fur, wide round face, heavy body. Pale green eyes. Both ears whole and pointed. A few gray hairs around the mouth, more on the left side. No white spot on the chest.
+Image 3 is for the painting style and the kind of costume only: classic oil painting, velvet robes with fur trim, gold clasps, a small gold crown, dark palace background with a curtain and a column. Do not copy its dog. No real coat of arms, no flag, no brand.
+
+Who sits where: cat one on the left side of the picture. Cat two on the right side of the picture. Both sit on the same level.
+Real size: cat two is clearly bigger. The tips of cat one's ears reach only cat two's eyes.
+One green robe for cat one, one dark red robe for cat two. The crowns do not cover the ears or the marks. The robes cover the necks but not the white spot on cat one's chest. No pet collars.
+One shared background for both, no people. Do not mirror any pet. Do not repair the cut ear. Do not add marks that are not in the photos. Keep the fur colour as in the photos. Do not make the old cat younger. It must look like a painting, not a cut-out photo.
+Full bodies visible, all paws inside the picture. No text, no letters, no signature.
